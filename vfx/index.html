@@ -589,10 +589,10 @@ setInterval(tick,300);
 const opts={
  5:[['13','碰撞輪廓'],['12','大雨滴水'],['12z','傘緣特寫']],
  6:[['06','微風'],['07','陣風'],['08','逆風']],
- 7:[['15','微風'],['17','陣風']],
+ 7:[['16','微風'],['17','陣風']],
  8:[['09','小雨'],['10','中雨'],['11','大雨']],
  9:[['14','光影關'],['15','光影開']],
- 10:[['18','關霧'],['15','開霧']],
+ 10:[['18','關霧'],['19','開霧']],
  11:[['01','基準'],['02','場景光'],['03','後製關'],['04','只開 Bloom'],['05','完整後製']]
 };
 function tabs(j){return opts[j]?'<div class="tabs">'+opts[j].map(([k,t])=>'<button data-k="'+k+'" onclick="showClip(this.dataset.k,true)">'+t+'</button>').join('')+'</div>':''}
@@ -615,7 +615,7 @@ function go(n){
  else{let portrait=i===3,head='<h2>'+h+'</h2>',buttons=tabs(i);
  sec.innerHTML=(portrait?'':head)+'<div class="grid '+(portrait?'portrait':'')+'"><div>'+v+'<small>'+cap+'</small></div><article>'+(portrait?head:'')+buttons+ps.map(([q,a])=>'<b>'+q+'</b><p>'+a+'</p>').join('')+lab+'</article></div>'}
  if(i===3)sec.querySelector('article').insertAdjacentHTML('beforeend','　<button class="lab" onclick="exhibit(3)">同幀對照 ↗</button>');
- if(!i)sec.querySelector('article').insertAdjacentHTML('beforeend',links);showClip(({6:"06",7:"15",8:"10",9:"15",10:"15",11:"05"})[i]||key)
+ if(!i)sec.querySelector('article').insertAdjacentHTML('beforeend',links);showClip(({6:"06",7:"16",8:"10",9:"15",10:"19",11:"05"})[i]||key)
 }
 function pause(){if(i===2)return $('#anim').click();let v=$('video');if(!v)return;if(v.paused)v.play();else v.pause()}
 async function full(el){if(!el.requestFullscreen){if(el.webkitEnterFullscreen)el.webkitEnterFullscreen();else if(el.src)window.open(el.src,'_blank','noopener');return}if(document.fullscreenElement===el)return document.exitFullscreen();await el.requestFullscreen()}
