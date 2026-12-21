@@ -175,9 +175,9 @@
  #box.sg .close{font-size:.9em}
 }
 
-header,footer{z-index:8}#topic{display:flex;align-items:center;gap:1.4cqw}#topic strong{font:800 2.8cqw/1 Arial,sans-serif;letter-spacing:-.03em;color:#ffce82}header:has(#topic strong){top:1.6cqw}#topic span{font-size:1.05cqw;letter-spacing:.05em}.links{display:flex;gap:1em;flex-wrap:wrap;margin-top:1.4em;font-size:1.15em}.links a{color:#8ef3de;border-bottom:1px solid #65a79d;padding:.24em 0}.hero .links{font-size:1.25cqw}.hero article{z-index:1}#box .item{padding-block:.35em}#box .links{margin:0 0 1em}footer div{gap:1.05cqw}.credits{display:flex;gap:4cqw;margin:4cqw 0 2cqw}.credits div{flex:1;border-top:2px solid #83ddcc;padding-top:1.5cqw}.credits b{font-size:2.6cqw}.credits p{font-size:1.72cqw;line-height:2;color:white}section:has(.credits) .wash{background:#04101dc9}</style><main><header><strong>PROJECT　KAGURA</strong><span id="topic"></span></header><section></section><footer><span id="num"></span><div><button onclick="go(i-1)">← 上頁</button><button onclick="go(i+1)">下頁 →</button><button onclick="menu()">O 總覽</button><button onclick="notes()">N 講者</button><a href="../">美術設定集 ↗</a><button onclick="pause()">空白鍵 暫停</button><button onclick="full(document.documentElement)">F 全螢幕</button></div><button id="timer" onclick="clock()" title="點擊開始或暫停，按 Shift + T 歸零">▷ 開始計時</button></footer><div id="bar"></div></main><dialog id="box"></dialog>
+header,footer{z-index:8}#topic{display:flex;align-items:center;gap:1.4cqw}#topic strong{font:800 2.8cqw/1 Arial,sans-serif;letter-spacing:-.03em;color:#ffce82}header:has(#topic strong){top:1.6cqw}#topic span{font-size:1.05cqw;letter-spacing:.05em}.links{display:flex;gap:1em;flex-wrap:wrap;margin-top:1.4em;font-size:1.15em}.links a{color:#8ef3de;border-bottom:1px solid #65a79d;padding:.24em 0}.hero .links{font-size:1.25cqw}.hero article{z-index:1}#box .item{padding-block:.35em}#box .links{margin:0 0 1em}footer div{gap:1.05cqw}.credits{display:flex;gap:4cqw;margin:4cqw 0 2cqw}.credits div{flex:1;border-top:2px solid #83ddcc;padding-top:1.5cqw}.credits b{font-size:2.6cqw}.credits p{font-size:1.72cqw;line-height:2;color:white}section:has(.credits) .wash{background:#04101dc9}section .tabs{display:flex;flex-wrap:wrap;gap:.4cqw}section .tabs button{font-size:1.22cqw;padding:.35cqw .6cqw}</style><main><header><strong>PROJECT　KAGURA</strong><span id="topic"></span></header><section></section><footer><span id="num"></span><div><button onclick="go(i-1)">← 上頁</button><button onclick="go(i+1)">下頁 →</button><button onclick="menu()">O 總覽</button><button onclick="notes()">N 講者</button><a href="../">美術設定集 ↗</a><button onclick="pause()">空白鍵 暫停</button><button onclick="full(document.documentElement)">F 全螢幕</button></div><button id="timer" onclick="clock()" title="點擊開始或暫停，按 Shift + T 歸零">▷ 開始計時</button></footer><div id="bar"></div></main><dialog id="box"></dialog>
 <script>
-const slides=[["雨夜神社",15,"hero","雨夜神社","D 區森林參道　／　Unity 實機錄影",[],[],""],["Shader Graph　＋　DOTween",35,"idle","一張立繪，怎麼做出呼吸感？","九尾 v007 待機測試　／　Unity 錄影",[["時間交給 DOTween","用 InOutSine 讓吸氣和吐氣在轉折處放慢，中間留一小段停頓。"],["變形範圍交給 Shader Graph","自訂函式讀取遮罩和權重，分別計算每個頂點的位移，做出類似 Live2D 的待機動作。"]],["breath","deform"],"","呼吸節奏","對照線性與正弦緩動"],["Particle System　／　櫻花",30,"sakura","同一陣風，為什麼花瓣先後飄動？","E 區鳥居　／　櫻花微風測試",[["風力有兩種節奏","C# 把兩個頻率不同的正弦波疊加，再用平滑插值調整強弱。"],["風沿著畫面移動","每片花瓣依水平位置計算時間差。上風處先動，下風處稍後才跟上。"]],["wind","petal"],"","風場傳播","拖動位置，比較風抵達的時間"],["Particle System　／　落葉",30,"leaves","怎麼讓陣風比微風更明顯？","上方為微風，下方為陣風　／　v006 同步錄影",[["固定上限會削平陣風","當速度一直碰到上限，強風和微風的節奏就很接近。"],["讓速度逐漸接近上限","基礎橫速超過 40 px/s 後，用 tanh 逐漸靠近 75 px/s，再加上短暫的陣風推力。"],["沒有風時也會漂移","每片葉子用不同的頻率和起始相位擺動，避免落成一排直線。"]],["soft","gust","drift"],"","落葉限速","比較硬上限與平滑上限"],["Particle System　／　雨水",25,"Medium","雨勢變了，石板上的水花也要跟著變","R07 三段雨量　／　點影片放大觀察腳邊",[["雨絲和水花成對出現","同一顆雨滴共用顯示判斷。從小雨到大雨，地面水花的尺寸和透明度一起調整。"],["落點決定水的反應","屋瓦和燈籠頂蓋會飛濺，屋簷與樹冠會滴水。手水舍水鉢的漣漪避開石緣和水杓。"]],["rain","depth","basin"],"","水花分級","比較尺寸倍率與透明度倍率"],["環境光影　／　C78",30,"on","樹影要看得見，燈火要穩定","D 區同一段模擬　／　只切換 C78 環境光影",[["森林保留 C 版強度","加大樹冠投影範圍，讓樹幹上的斑駁光影在遊戲尺寸下也看得清楚。"],["額外暖光保留 78%","燈籠周圍的暖光和濕石板反光一起變化。降低增幅後，光圈看起來不再大幅縮放。"]],["glow","cast"],"","燈籠暖光","改變暖光倍率，保留森林強度"],["景深與前景霧　／　F01–F05",25,"fog","霧放在角色前方，才會掠過腳踝","F01–03 的林間霧與散射在後方。F04 越過角色，F05 偶爾飄過鏡頭。",[],["blend","near"],"","前景透明混合","調整 Alpha，看前景如何影響對比"],["Unity Play Mode　／　Post Processing",20,"walk","最後回到 Unity，對照場景光與相機後製","R74 中雨實機行走。後製對照採用先前的待機測試，錄製時間不同。",[["場景中的光","移動角色，觀察角色與九尾的冷暖變化，再看腳底的接觸陰影。"],["相機的後製","展示工具台以 Volume 權重控制後製強度。比較 Bloom 的燈火光暈、色彩調整和暗角。"]],["volume","post"],"","後製權重","比較 Volume 與場景光"]];
+const slides=[["雨夜神社",15,"hero","雨夜神社","D 區森林參道　／　Unity 實機錄影",[],[],""],["Shader Graph　＋　DOTween",35,"idle","一張立繪，怎麼做出呼吸感？","九尾 v007 待機測試　／　Unity 錄影",[["時間交給 DOTween","用 InOutSine 讓吸氣和吐氣在轉折處放慢，中間留一小段停頓。"],["變形範圍交給 Shader Graph","自訂函式讀取遮罩和權重，分別計算每個頂點的位移，做出類似 Live2D 的待機動作。"]],["breath","deform"],"","呼吸節奏","對照線性與正弦緩動"],["Particle System　／　櫻花",30,"sakura","同一陣風，為什麼花瓣先後飄動？","E 區鳥居　／　切換風力，觀察花瓣的水平位移。",[["風力有兩種節奏","C# 把兩個頻率不同的正弦波疊加，再用平滑插值調整強弱。"],["風沿著畫面移動","每片花瓣依水平位置計算時間差。上風處先動，下風處稍後才跟上。"]],["wind","petal"],"","風場傳播","拖動位置，比較風抵達的時間"],["Particle System　／　落葉",30,"leaves","怎麼讓陣風比微風更明顯？","D 區同路徑切換風力，雨絲也會隨風偏移。",[["固定上限會削平陣風","當速度一直碰到上限，強風和微風的節奏就很接近。"],["讓速度逐漸接近上限","基礎橫速超過 40 px/s 後，用 tanh 逐漸靠近 75 px/s，再加上短暫的陣風推力。"],["沒有風時也會漂移","每片葉子用不同的頻率和起始相位擺動，避免落成一排直線。"]],["soft","gust","drift"],"","落葉限速","比較硬上限與平滑上限"],["Particle System　／　雨水",25,"Medium","雨勢變了，石板上的水花也要跟著變","R07 三段雨量　／　點影片放大觀察腳邊",[["雨絲和水花成對出現","同一顆雨滴共用顯示判斷。從小雨到大雨，地面水花的尺寸和透明度一起調整。"],["落點決定水的反應","屋瓦和燈籠頂蓋會飛濺，屋簷與樹冠會滴水。手水舍水鉢的漣漪避開石緣和水杓。"]],["rain","depth","basin"],"","水花分級","比較尺寸倍率與透明度倍率"],["環境光影　／　C78",30,"on","樹影要看得見，燈火要穩定","C78 與 R02 同步切換，關閉時也會少掉背景霧 F01–03。",[["森林保留 C 版強度","加大樹冠投影範圍，讓樹幹上的斑駁光影在遊戲尺寸下也看得清楚。"],["額外暖光保留 78%","燈籠周圍的暖光和濕石板反光一起變化。降低增幅後，光圈看起來不再大幅縮放。"]],["glow","cast"],"","燈籠暖光","改變暖光倍率，保留森林強度"],["景深與前景霧　／　F01–F05",25,"fog","霧放在角色前方，才會掠過腳踝","F01–03 的林間霧與散射在後方。F04 越過角色，F05 偶爾飄過鏡頭。",[],["blend","near"],"","前景透明混合","調整 Alpha，看前景如何影響對比"],["Unity Play Mode　／　Post Processing",20,"walk","最後回到 Unity，對照場景光與相機後製","基準保留角色光與腳底陰影。後三段共用完整環境，暫停後切換比較。",[["場景中的光","移動角色，觀察角色與九尾的冷暖變化，再看腳底的接觸陰影。"],["相機的後製","展示工具台以 Volume 權重控制後製強度。比較 Bloom 的燈火光暈、色彩調整和暗角。"]],["volume","post"],"","後製權重","比較 Volume 與場景光"]];
 const roles=j=>j<6?'A・角色':j<12?'B・環境':'共同報告';
 const pages=[["像素取樣、拆件與遮罩",40,"","先分區，再決定哪裡要拆開","",[],["deform","flex"],"","部位資料"],["Shader Graph　／　網格變形",60,"","呼吸時，哪些頂點跟著動？","",[],["mix","budget","vertex","deform"],"","頂點運算"]];
 slides.splice(1,0,...pages);
@@ -185,19 +185,19 @@ slides.splice(1,0,...pages);
 slides[3][0]='DOTween　／　次級動態';
 slides[3][3]='讓九尾跟上呼吸的節奏';
 slides[3][5]=[['每分鐘 16 次呼吸','DOTween 把 3.75 秒分成吸氣、停頓、吐氣與休息。InOutSine 讓動作在轉折時放慢。'],['尾根跟著骨盆，尾尖稍後才動','九條尾巴共用呼吸節奏，各自調整幅度和延遲。眼睛則用局部貼圖切換，讓眨眼跟著頭部移動。']];
-slides[8][4]='左側關霧，右側開霧。對照遠處的樹幹與角色腳踝。';
+slides[8][4]='切換五層霧，觀察遠處的樹幹與角色腳踝。';
 slides.splice(4,0,
 ['R74　／　像素動畫',25,'','走路和開傘共用一個腳底基準','',[],['sprite','snap'],'前面是立繪待機。移動版用固定視角的穿衣模型投影，配合像素圖層修整。比較兩段動作，注意靴底位置。透明 PNG 保留輪廓，Point 避免相鄰顏色混合。動作狀態決定顯示哪一格。','逐幀貼圖'],
 ['R74　／　雨傘碰撞',30,'','撐傘後，哪些雨滴還會打到角色？','',[],['impact','rim'],'紅線是傘面，青線是身體。只有角色所在景深的可見雨滴參與碰撞。命中後截斷雨滴，產生水花並累積水量。固定位置的中雨測試，各取 5.5 秒，身體命中從 86 次降到 5 次。接著由同學說明環境如何產生風雨。','雨滴命中']);
 slides.push(['分工',10,'','分工','',[],[],'我負責角色，同學負責環境。謝謝老師，歡迎提問。']);
 [10,25,45,35,25,30,20,20,25,25,20,30,10].forEach((t,j)=>slides[j][1]=t);
 slides[0][7]='今天從 D 區雨林走到 E 區鳥居。我先示範立繪呼吸與撐傘動作，再由同學說明風雨、燈光和後製。';
-slides[6][7]='這是 E 區鳥居的櫻花微風測試。請看花瓣開始偏移的時間。每片花瓣依所在位置取樣，陣風經過時，前後兩側會有時間差。';
+slides[6][7]='這是 E 區鳥居的櫻花風場測試。請看花瓣開始偏移的時間。每片花瓣依所在位置取樣，陣風經過時，前後兩側會有時間差。';
 slides[11][7]='場景光決定角色哪些位置變亮，後製調整相機輸出。比較後製關與開，再切到 Unity。先在 D 區操作呼吸、傘面碰撞與後製，最後切 E 區展示逆風。回簡報按方向鍵 → 看分工。';
 function extra(){
  if(i===12){sec.innerHTML='<img src="'+media.gate+'" style="position:absolute;inset:0;width:100%;height:100%;opacity:.55"><div class="wash"></div><article style="position:relative;padding-top:3cqw"><h2>製作分工</h2><div class="credits"><div><b>A　角色</b><span style="margin-left:1.6cqw;font-size:1.8cqw;color:#fff">石大倫　411306245</span><p>角色造型、服裝與像素素材<br>拆件、權重遮罩與 Shader Graph 變形<br>DOTween 呼吸、行走與開收傘動作</p></div><div><b>B　環境</b><span style="margin-left:1.6cqw;font-size:1.8cqw;color:#fff">蔡詠竣　411206131</span><p>雨林與鳥居場景、落葉與櫻花風場<br>雨滴碰撞、濺水與傘緣滴水<br>燈籠受光、分層霧與 URP 後製</p></div></div><p>共同完成　／　Unity 整合、互動測試與成果展示</p></article>';return}
  let a=i===4;
- sec.innerHTML='<h2>'+slides[i][3]+'</h2><div class="grid"><div><img id="pose" onclick="full(this)" style="width:100%;height:31cqw;object-fit:contain;image-rendering:pixelated;cursor:zoom-in"><small>'+(a?'D 區實機重播　／　點選姿勢跳到對應片段　／　點圖可全螢幕':'D 區碰撞輪廓　／　紅色為傘面，青色為身體')+'</small></div><article>'+(a?'<div class="tabs"><button onclick="posePic(0)">收傘行走</button><button onclick="posePic(1)">撐傘行走</button></div><b>從模型到像素圖</b><p>固定視角投影，逐層修整輪廓。1,885 張透明 PNG 共用腳底原點。</p><b>每秒 30 格</b><p>Sprite-Lit-Default 接受場景燈光。Point 取樣保留像素邊界，移動時對齊貼圖格點。</p>':'<b>沿著輪廓攔下雨滴</b><p>每格讀取角色輪廓，檢查雨滴移動路徑。傘面命中會濺水，水量累積後沿傘緣滴落。</p><b>身體命中次數　86 → 5</b><p>同位置、中雨、微風，各測 5.5 秒。撐傘後身體受雨減少約 94%。</p>')+'<button class="lab" onclick="tech()">＋ 技術細節 ↗</button></article></div>';if(a){$('#pose').outerHTML='<video muted loop playsinline id="pose" style="width:100%;height:31cqw;object-fit:contain"></video>';showClip('walk')}posePic(0)
+ sec.innerHTML='<h2>'+slides[i][3]+'</h2><div class="grid"><div><img id="pose" onclick="full(this)" style="width:100%;height:31cqw;object-fit:contain;image-rendering:pixelated;cursor:zoom-in"><small>'+(a?'D 區實機重播　／　點選姿勢跳到對應片段　／　點圖可全螢幕':'紅線為傘面，青線為身體。滴水與特寫為大雨，輪廓為中雨。')+'</small></div><article>'+(a?'<div class="tabs"><button onclick="posePic(0)">收傘行走</button><button onclick="posePic(1)">撐傘行走</button></div><b>從模型到像素圖</b><p>固定視角投影，逐層修整輪廓。1,885 張透明 PNG 共用腳底原點。</p><b>每秒 30 格</b><p>Sprite-Lit-Default 接受場景燈光。Point 取樣保留像素邊界，移動時對齊貼圖格點。</p>':'<b>沿著輪廓攔下雨滴</b><p>每格讀取角色輪廓，檢查雨滴移動路徑。傘面命中會濺水，水量累積後沿傘緣滴落。</p><b>身體命中次數　86 → 5</b><p>同位置、中雨、微風，各測 5.5 秒。撐傘後身體受雨減少約 94%。</p>')+'<button class="lab" onclick="tech()">＋ 技術細節 ↗</button></article></div>';if(!a){$('#pose').outerHTML='<video muted loop playsinline style="width:100%;height:31cqw;object-fit:contain"></video>';sec.querySelector('article').insertAdjacentHTML('afterbegin',tabs(5));showClip('13');return}if(a){$('#pose').outerHTML='<video muted loop playsinline id="pose" style="width:100%;height:31cqw;object-fit:contain"></video>';showClip('walk')}posePic(0)
 }
 function posePic(n){if(i===5)$('#pose').src=media.rim;else{let w=$('#pose');w.currentTime=n?19:1;w.play().catch(()=>{})}sec.querySelectorAll('.tabs button').forEach((b,j)=>b.classList.toggle('active',n===j))}
 const lines=["我們用兩個場景展示神樂。先在 D 區雨林看角色怎麼呼吸、走路和撐傘，最後到 E 區鳥居看風如何帶動櫻花。", "移動袖子時，原本被遮住的地方會露出來，所以先補畫底圖。這是早期八尾拆件測試，正式版有九尾。彩色圖的 38 個編號標記部位，權重則決定交界處要跟著哪邊動。", "這一頁是用真實遮罩做的教學模擬，刻意放大位移。控制器先算各部位的移動量。頂點透過 UV 查部位和權重，一個頂點最多混合四組位移。假如胸口往上 10 像素，腰帶不動，胸口占六成，這個點就上移 6 像素。固定區保護能讓鞋底保持穩定。Graph 裡 KgDeformVertex 的輸出接到 Vertex Position，片元階段再處理顏色與透明度。", "這是 Unity 的實際待機錄影。DOTween Sequence 串起吸氣、停留、吐氣和休息，一直循環。InOutSine 讓轉折處慢下來。呼吸值送進角色模擬，再透過 Shader 變形。看尾根和尾尖，它們不會同一瞬間到頂。", "移動版從固定視角的穿衣模型投影開始，搭配像素圖層修整。原始 1,885 張透明 PNG 共用腳底基準。按鍵改變動作狀態，再選出當下的影格。Unity 用 Point 取樣保留輪廓，用 Sprite-Lit-Default 接受燈光。", "雨滴經過角色所在的景深時，程式會檢查這一小段路徑有沒有碰到當前影格的輪廓。雨滴碰到傘就停止，產生水花並累積水量。中雨微風下，同一站位各測 5.5 秒，身體命中從 86 次降到 5 次。接下來由同學說明環境中的風雨。", "請看鳥居旁的花瓣。風速由兩組頻率不同的波疊加，再依花瓣的水平位置加入時間差。風吹過來的時候，個別花瓣有先後和擺動，畫面會比較自然。", "落葉要保留重量感。我們發現，硬性限制速度會把強風的變化削平，所以接近上限時讓速度平滑變化，再加入短暫的陣風推力。觀察陣風過去後的減速。", "降雨分成遠景、角色前後和近景。程式逐幀更新粒子，再交給 Particle System 顯示。步道雨滴與落地水花共用顯示判斷，雨勢變強時，水花大小與透明度也跟著調整。命中傘面的雨滴就不再落地一次。", "背景用遮罩限制亮度變化的範圍。樹冠投影跟著風移動，燈籠的暖光緩慢起伏。這一版保留樹影強度，把額外暖光調為原測試的 78%，減少光圈忽大忽小的感覺。角色另外由三盞 2D 點光照亮。", "遠處用遮罩決定林間霧的分布，燈籠附近加入暖色散射。把一層霧排到角色前面，霧就能掠過腳踝。D 區正式展示已經整合五層，採用較淡的近景霧。", "前面談的是場景怎麼受光，這裡看相機輸出。Bloom 讓亮部向外擴散，Color Adjustments 控制曝光、對比和飽和度，Vignette 壓暗四角。接下來我們切到 Unity，在同一場景直接調整控制項，先請組員示範角色。", "我們的分工是 A 負責角色，B 負責環境。謝謝老師，歡迎提問。"];
@@ -205,6 +205,9 @@ slides[11][3]='場景光與相機後製，差別在哪裡？';
 slides[0][4]='D 區雨林　／　R74 行走與開傘實機重播';
 slides[3][0]='Tween　／　DOTween 呼吸與次級動態';
 slides[11][0]='Post Processing　／　URP Volume';
+slides[10][5]=[['背景霧 F01–F03','樹幹的遠近明暗與燈籠暖色散射，建立森林深度。'],['前景霧 F04–F05','低霧掠過角色腳踝，近鏡薄霧短暫遮住輪廓。']];
+slides[7][5].length=2;
+slides[11][5]=[['環境對照','先看基準與場景光。兩段都停雨、關霧，保留角色受光。'],['相機後製','後製關 → 只開 Bloom → 完整後製。先看燈火光暈，再看色彩和四角。']];
 const subjects={2:'Shader Graph',3:'Tween',5:'Particle System',6:'Particle System',7:'Particle System',8:'Particle System',11:'Post Processing'};
 const links='<div class="links"><a href="A.html" target="_blank" rel="noopener">A 角色講稿 ↗</a><a href="B.html" target="_blank" rel="noopener">B 環境講稿 ↗</a><a href="../r74/" target="_blank" rel="noopener">R74 試玩 ↗</a></div>';
 function notes(){
@@ -583,20 +586,36 @@ function stamp(s){return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
 function clock(reset=false){if(reset){elapsed=since=0}else if(since){elapsed+=performance.now()-since;since=0}else since=performance.now();tick()}
 function tick(){let t=Math.floor((elapsed+(since?performance.now()-since:0))/1000),b=$('#timer');b.textContent=(since?'Ⅱ ':elapsed?'▷ ':'▷ 開始 ')+stamp(t)+(t<170?' / A 2:50':t<310?' / B 5:10':t<400?'　Unity':t<460?'　問答':'　收尾');b.style.color=t>=310?'#ffb875':''}
 setInterval(tick,300);
-const opts={6:[['Light','小雨'],['Medium','中雨'],['Heavy','大雨']],7:[['off','原始光影'],['on','C78 開啟']],9:[['walk','R74 行走'],['postOff','後製關'],['postOn','後製開']]};
-function showClip(k,keep=false){let v=$('video'),t=keep&&i!==11?v.currentTime:0,p=keep&&v.paused;v.muted=true;v.poster='';v.src=media[k];v.currentTime=t;v.onclick=()=>full(v);if(!p)v.play().catch(()=>{});sec.querySelectorAll('[data-k]').forEach(b=>b.classList.toggle('active',b.dataset.k===k))}
+const opts={
+ 5:[['13','碰撞輪廓'],['12','大雨滴水'],['12z','傘緣特寫']],
+ 6:[['06','微風'],['07','陣風'],['08','逆風']],
+ 7:[['15','微風'],['17','陣風']],
+ 8:[['09','小雨'],['10','中雨'],['11','大雨']],
+ 9:[['14','光影關'],['15','光影開']],
+ 10:[['18','關霧'],['15','開霧']],
+ 11:[['01','基準'],['02','場景光'],['03','後製關'],['04','只開 Bloom'],['05','完整後製']]
+};
+function tabs(j){return opts[j]?'<div class="tabs">'+opts[j].map(([k,t])=>'<button data-k="'+k+'" onclick="showClip(this.dataset.k,true)">'+t+'</button>').join('')+'</div>':''}
+function showClip(k,keep=false){
+ const v=sec.querySelector('video'),stopped=keep&&v.paused,old=v.dataset.key;
+ let t=keep?v.currentTime:0;
+ if(i===5&&keep&&old!==k)t=Math.max(0,t+(k==='13'?2:old==='13'?-2:0));
+ if(opts[i])t=Math.max(.4,Math.min(t,k==='13'?11.94:9.94));
+ v.muted=true;v.dataset.key=k;v.src=media[k]||'media/r74/'+k+'.mp4';v.onloadedmetadata=()=>{if(t>0)v.currentTime=t};
+ v.onclick=()=>full(v);if(!stopped)v.play().catch(()=>{});
+ sec.querySelectorAll('[data-k]').forEach(b=>b.classList.toggle('active',b.dataset.k===k))
+}
 function go(n){
  i=Math.max(0,Math.min(12,Math.trunc(n)||0));let [topic,time,key,h,cap,ps,keys,note,title]=slides[i];$('#topic').innerHTML=subjects[i]?'<strong>'+subjects[i]+'</strong><span>'+roles(i)+'　／　'+topic.split('／').pop().trim()+'</span>':roles(i)+'　／　'+topic;$('#num').textContent=String(i+1).padStart(2,'0')+' / 13　·　'+time+' 秒';$('#bar').style.width=((i+1)*100/13)+'%';history.replaceState(null,'','#p'+(i+1))
  let lab='<button class="lab" onclick="tech()">＋ 技術細節　'+(title||'')+'　↗</button>',v='<video muted loop playsinline></video>';
  if($('video')){$('video').pause();$('video').removeAttribute('src');$('video').load()}
- sec.className=i===0?'hero':i===10?'fog':'';
+ sec.className=i===0?'hero':i===10?'mist':'';
  if(i===4||i===5||i===12)return extra();if(i===1)return galleryPage();if(i===2)return meshPage();
  if(!i)sec.innerHTML=v+'<div class="wash"></div><article><b>Unity 即時環境特效</b><h1>'+h+'</h1><p>D 區雨林與 E 區鳥居</p><small>'+cap+'</small></article>';
- else if(i===10)sec.innerHTML='<h2>'+h+'</h2>'+v+'<article><div><p>'+cap+'</p><small>F01–F03 拉開森林景深，F04 掠過角色，F05 偶爾飄過鏡頭。</small></div>'+lab+'</article>';
- else{let portrait=i===3||i===7,head='<h2>'+h+'</h2>',buttons=opts[i-2]?'<div class="tabs">'+opts[i-2].map(([k,t])=>'<button data-k="'+k+'" onclick="showClip(this.dataset.k,true)">'+t+'</button>').join('')+'</div>':'';
+ else{let portrait=i===3,head='<h2>'+h+'</h2>',buttons=tabs(i);
  sec.innerHTML=(portrait?'':head)+'<div class="grid '+(portrait?'portrait':'')+'"><div>'+v+'<small>'+cap+'</small></div><article>'+(portrait?head:'')+buttons+ps.map(([q,a])=>'<b>'+q+'</b><p>'+a+'</p>').join('')+lab+'</article></div>'}
  if(i===3)sec.querySelector('article').insertAdjacentHTML('beforeend','　<button class="lab" onclick="exhibit(3)">同幀對照 ↗</button>');
- if(!i)sec.querySelector('article').insertAdjacentHTML('beforeend',links);showClip(key)
+ if(!i)sec.querySelector('article').insertAdjacentHTML('beforeend',links);showClip(({6:"06",7:"15",8:"10",9:"15",10:"15",11:"05"})[i]||key)
 }
 function pause(){if(i===2)return $('#anim').click();let v=$('video');if(!v)return;if(v.paused)v.play();else v.pause()}
 async function full(el){if(!el.requestFullscreen){if(el.webkitEnterFullscreen)el.webkitEnterFullscreen();else if(el.src)window.open(el.src,'_blank','noopener');return}if(document.fullscreenElement===el)return document.exitFullscreen();await el.requestFullscreen()}
