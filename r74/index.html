@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>神樂　｜　月下參道</title>
+<style>
+:root{color-scheme:dark;--ink:#111121;--paper:#fff3db;--gold:#f7ce90;--line:#ebc58c49;--stone:#cfc7c9}
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#080a12;color:var(--paper);font:15px/1.45 "Microsoft JhengHei","PingFang TC",sans-serif;overflow:hidden;touch-action:none}
+main{position:fixed;inset:0;margin:auto;width:min(100vw,177.77778vh);height:min(56.25vw,100vh);isolation:isolate;container-type:size;overflow:hidden}
+canvas,.shade{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.shade{background:linear-gradient(#030617b0,transparent 20%,transparent 83%,#040617aa),radial-gradient(ellipse at center,transparent 53%,#0b0c1d77)}
+header,footer,nav,.group,.strip,.tag{display:flex;align-items:center}
+header,footer{position:absolute;left:3.2%;right:3.2%;justify-content:space-between;gap:1cqw}
+header{top:4%;align-items:flex-start}footer{bottom:3.7%;font-size:clamp(11px,1.16cqw,20px)}
+.seal{background:#921f32;color:#fff1c4;width:3.85cqw;height:3.85cqw;padding:.23cqw;border-radius:29% 8%;outline:1px solid #e2b37299;outline-offset:3px;display:grid;place-items:center;transform:rotate(-5deg)}
+.seal svg{width:90%;height:90%}
+h1{font:600 2.48cqw/1.13 Georgia,"PMingLiU","Songti TC",serif;letter-spacing:.38cqw;margin:0;text-shadow:0 2px 6px #000}
+aside{margin-left:1.14cqw}
+.em{font:600 .72cqw/1.45 Georgia,serif;letter-spacing:.25cqw;color:var(--gold);margin-top:.45cqw}
+nav,.group{gap:.48cqw}
+button{font:inherit;color:inherit;border:1px solid var(--line);background:#100e20ba;display:inline-flex;gap:.52cqw;align-items:center;justify-content:center;border-radius:.55cqw;cursor:pointer;white-space:nowrap;touch-action:none;height:3.38cqw;min-width:3.38cqw;padding:0 .88cqw;box-shadow:0 4px 14px #06041622}
+nav button{font-size:1cqw;height:2.8cqw;min-width:2.8cqw;padding:0 .72cqw}
+button:hover,button:focus-visible{color:white;background:#412638;border-color:#efcd96;outline:0}
+button.down,button:active,button.on{color:#29131e;background:linear-gradient(115deg,#ffe2ae,#edb67f);border-color:#ffdead}
+button.action{background:#921e32ec;color:#ffe8c5;border-color:#eba670;min-width:10cqw}
+button.action.down,button.action:hover{background:#bd3541}
+button.action.on{background:#681b30}
+kbd{font:600 .96cqw/1.4 Consolas,monospace;min-width:1.55cqw;padding:.05cqw .36cqw;border-radius:.32cqw;border:1px solid currentColor;opacity:.83;text-align:center}
+.wide{min-width:5.35cqw}.strip{gap:.6cqw}
+.tag{position:absolute;left:3.2%;bottom:14.9%;gap:.65cqw;letter-spacing:.16cqw;font-size:1.18cqw;text-shadow:0 1px 4px black}
+.tag b{font-weight:500}.dot{width:.52cqw;height:.52cqw;transform:rotate(45deg);background:#ffda95;box-shadow:0 0 10px #ffb76b}
+#after{color:#ead8be;letter-spacing:.1cqw;font-size:1cqw}
+.track{position:absolute;bottom:12.95%;height:1px;left:3.2%;right:3.2%;background:linear-gradient(90deg,#ffd79177,#ffc89a22)}
+#progress{transform-origin:left center;width:100%;height:2px;background:var(--gold);transform:scaleX(0)}
+#message{position:absolute;transform:translateX(-50%);bottom:14.5%;left:50%;color:#ffe7bf;font-size:1.1cqw;letter-spacing:.09cqw;padding:.55cqw 1.55cqw;border-radius:2cqw;background:#110e20cd;border:1px solid var(--line);max-width:49%;text-align:center}
+#message:empty{display:none} [hidden]{display:none!important}
+#notice{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#0609177a;gap:1.3cqw}
+#notice span{letter-spacing:.36cqw;font-size:1.8cqw}
+@media(max-width:780px){footer{font-size:1.45cqw}button{height:4.6cqw;min-width:4.6cqw}nav button{height:3.95cqw;font-size:1.35cqw}kbd{font-size:1.15cqw}}
+@media(max-aspect-ratio:1/1){main{top:0;height:min(113vw,100svh);overflow:hidden}canvas{object-fit:cover}footer{bottom:2.8%;flex-wrap:wrap;justify-content:center;font-size:2.6cqw;gap:1.6cqw}button{height:8.8cqw;min-width:8cqw;padding:0 1.6cqw}nav button{height:6cqw;font-size:2.3cqw}kbd{display:none}.tag{font-size:2.5cqw;bottom:13.7%}.track{bottom:12.6%}#after,#message{font-size:2.2cqw}#message{bottom:18%}.seal{display:none}h1{font-size:4cqw}.em{font-size:1.6cqw}}
+</style></head>
+<body><main id="game">
+<canvas width="1600" height="900" id="stage" aria-label="神樂的步行與千機傘演示"></canvas>
+<div class="shade" id="shade"></div>
+<header>
+<div class="strip">
+<div class="seal"><svg viewBox="-32 -32 64 64" fill="none" stroke="currentColor" stroke-width="2.6"><circle r="26"/><path d="M-26 2Q-25 -23 0 -23Q25 -23 26 2Q17 -5 9 2Q0 -5 -9 2Q-17 -5 -26 2ZM0 -28V15Q0 22 -7 19Q-10 18 -9 14M0 -23Q-13 -11 -9 1M0 -23Q13 -11 9 1"/><circle cx="0" cy="0" r="3" fill="currentColor"/></svg></div>
+<aside><h1><a href="../" style="color:inherit;text-decoration:none" title="回美術設定集">神樂</a></h1><div class="em">KAGURA　·　月下參道</div></aside></div>
+<nav><button id="bg">素色背景</button><button id="size">比例 100%</button><button id="audio">音效開</button><button id="pause" title="P">暫停</button><button id="full" aria-label="全螢幕" title="全螢幕">⛶</button></nav>
+</header>
+<div class="tag"><span class="dot"></span><b id="state"></b><span id="after"></span></div>
+<div class="track"><div id="progress"></div></div>
+<footer>
+<div class="group"><button id="free"><kbd>1</kbd>徒手</button><button id="armed"><kbd>2</kbd>千機傘</button></div>
+<div class="strip"><button class="wide" id="left"><kbd>A</kbd>向左</button><button class="action" id="action"><kbd>Space</kbd><b id="verb">開傘</b></button><button class="wide" id="right">向右<kbd>D</kbd></button></div>
+<div class="group"><button id="slow"><kbd>Shift</kbd>慢速</button><button id="reset"><kbd>R</kbd>重置</button></div>
+</footer>
+<div id="message" role="status"></div>
+<div id="notice"><span id="noticeText">載入神樂</span><button id="resume" hidden>繼續遊玩</button></div>
+<audio id="fx" preload="auto" src="Mechanism.wav"></audio>
+</main>
+<script>'use strict'
+// Original painted landscape built locally from deterministic canvas paths.
+const canvas=document.getElementById('stage'), ctx=canvas.getContext('2d',{alpha:false})
+const W=1600,H=900,base=737,PI=Math.PI,TAU=2*PI
+let g=ctx,seed=2316
+function rand(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+const shade=(colors,y=0,h=900)=>{let v=g.createLinearGradient(0,y,0,y+h);colors.forEach((x,i)=>v.addColorStop(i/(colors.length-1),x));return v}
+function rect(x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h)}
+function line(x,y,u,v,c,w=1){g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(x,y);g.lineTo(u,v);g.stroke()}
+function poly(ps,c){g.fillStyle=c;g.beginPath();for(let i=0;i<ps.length;i+=2)g.lineTo(ps[i],ps[i+1]);g.closePath();g.fill()}
+function oval(x,y,r,h,c){g.beginPath();g.ellipse(x,y,r,h,0,0,TAU);g.fillStyle=c;g.fill()}
+function halo(x,y,r,c){let p=g.createRadialGradient(x,y,0,x,y,r);p.addColorStop(0,c);p.addColorStop(1,c.slice(0,7)+'00');rect(x-r,y-r,2*r,2*r,p)}
+function layer(paint){let a=document.createElement('canvas');a.width=W;a.height=H;g=a.getContext('2d');paint();g=ctx;return a}
+function roof(x,y,w,h,c,edge){
+ g.beginPath();g.moveTo(x-w,y-h*.42);g.quadraticCurveTo(x-w*.62,y-h*.33,x-w*.16,y-h)
+ g.lineTo(x+w*.16,y-h);g.quadraticCurveTo(x+w*.62,y-h*.33,x+w,y-h*.42)
+ g.lineTo(x+w-9,y-h*.17);g.quadraticCurveTo(x,y+h*.24,x-w+9,y-h*.17);g.closePath();g.fillStyle=c;g.fill()
+ g.beginPath();g.moveTo(x-w,y-h*.43);g.quadraticCurveTo(x,y-h*.07,x+w,y-h*.43);g.strokeStyle=edge;g.lineWidth=2;g.stroke()
+ for(let i=-1;i<2;i+=2){line(x+i*w,y-h*.3,x+i*(w+3),y-h*.6,c,3);line(x+i*(w-6),y-h*.21,x+i*(w-6),y+5,c,1)}
+}
+function tower(x,y,s,col){
+ g.save();g.translate(x,y);g.scale(s,s);rect(-4,-330,8,93,col)
+ for(let k=0;k<9;k++)oval(0,-272-5*k,11-.65*k,1.5,col)
+ for(let i=0;i<5;i++){
+  let w=61+8*i,b=-214+51*i
+  rect(-w*.58,b-15,1.16*w,77,col)
+  for(let j=-2;j<=2;j++)rect(j*w*.19-4,b+5,7,12,rand()>.35?'#e3a69599':'#7990b033')
+  rect(-w*.67,b+23,1.34*w,5,col);roof(0,b,w,i?43:61,col,'#8a91b87a')
+ }g.restore()
+}
+function hills(y,a,col,n){
+ let q=[-2,825]
+ for(let x=0;x<=W;x+=6){let t=x/W*TAU
+ q.push(x,y-a*(.73*Math.sin(t*2+n)+.42*Math.sin(t*5+3*n)+.18*Math.sin(t*11)+.09*Math.sin(t*23)+rand()*.08))}
+ q.push(W+6,825);poly(q,col)
+}
+const sky=layer(()=>{
+ rect(0,0,W,H,shade(['#090f21','#202e50','#526589','#99859a','#493d61','#151930']))
+ for(let i=0;i<270;i++)oval(rand()*W,rand()*385,rand()*1.3,.9,'#e5f1ff77')
+ halo(1116,215,373,'#b6cdf870');halo(1116,215,166,'#ffead34e')
+ oval(1116,215,88,88,'#f8eada')
+ g.save();g.clip()
+ for(let k=0;k<120;k++)oval(1031+rand()*177,127+rand()*174,rand()*25,rand()*9,'#dda99210')
+ g.restore()
+ for(let k=0;k<62;k++){
+  let x=rand()*W,y=140+rand()*289,w=28+rand()*180
+  poly([x-w,y+7,x-w*.3,y,x,y-7,x+w*.4,y-3,x+w,y+2,x+w*.3,y+4],'#b8bfd61e')
+ }
+ hills(419,85,'#4b5672',4);hills(481,98,'#38435f',2)
+ tower(1224,525,.88,'#303753')
+ for(let i=0;i<80;i++){
+  let x=rand()*W,y=534+rand()*54,w=17+rand()*59
+  rect(x-w*.67,y-2,w*1.34,106,'#2a3049');roof(x,y,w,w*.43,'#2a3049','#49516e')
+  for(let j=-1;j<2;j++)if(rand()>.48)rect(x+j*11-3,y+5,4,7,'#f0bd86bd')
+ }
+ rect(0,477,W,180,shade(['#da96a000','#b28ea42e','#505278'],477,180))
+ rect(0,613,W,149,shade(['#596381','#293652','#212033'],613,149))
+ for(let k=0;k<700;k++){let xx=rand()*W,yy=614+rand()*86;rect(xx,yy,rand()*25+2,1,Math.abs(xx-1120)<50+rand()*65?'#ffcea05a':'#d6b5df25')}
+})
+function tree(x,y,s,mirror){
+ g.save();g.translate(x,y);g.scale(s*mirror,s)
+ function limb(x,y,a,l,k){
+  const end=x+Math.cos(a)*l,h=y+Math.sin(a)*l
+  line(x,y,end,h,'#190f24',Math.pow(k,2)*1.15);line(x,y-2,end,h-2,'#482035',k*.74)
+  if(k<4){
+   for(let j=0;j<14;j++){
+    let xx=end+(rand()-.5)*128,yy=h+(rand()-.5)*48
+    oval(xx,yy,6+rand()*23,3+rand()*10,['#34182d','#672338','#892d42','#48192d','#502038'][j%5])
+    for(let h=0;h<5;h++)rect(xx+rand()*29-10,yy-rand()*15,rand()*7+1,rand()*4+1,j%2?'#af3849':'#bd5360')
+   }
+  }
+  if(k>1){limb(end,h,a+.39+rand()*.23,l*.704,k-1);limb(end,h,a-.47+rand()*.16,l*.73,k-1)}
+ }
+ limb(0,0,-1.52,220,6);limb(10,-88,-.97,174,5);g.restore()
+}
+function lamp(x,y,s){
+ g.save();g.translate(x,y);g.scale(s,s)
+ halo(0,0,92,'#ff614039');line(0,-95,0,-21,'#150f20',3)
+ oval(0,0,19,26,'#a73037');oval(0,0,16,25,'#ff623f');oval(0,0,12,23,'#ffb061');oval(0,0,8,22,'#ffe29a')
+ for(let j=-18;j<=18;j+=6)line(-16,j,16,j,'#9e2d2f66',1.4)
+ rect(-12,-27,24,6,'#251627');rect(-12,21,24,6,'#281626');line(0,27,0,43,'#d84539',4);oval(0,32,3,3,'#ffd080')
+ g.restore()
+}
+const shrine=layer(()=>{
+ tree(38,541,.99,1);tree(1604,500,.81,-1)
+ rect(0,586,W,83,shade(['#12132500','#100e21b0'],586,83))
+ for(let i of [160,1440]){
+  let sign=i===160?1:-1
+  rect(i-27,0,54,660,'#431729');rect(i-15,0,34,660,'#8f2e37');rect(i+16*sign-4,0,7,661,'#ba4641')
+  rect(i-37,502,74,162,'#171326');rect(i-36,502,72,6,'#bc8355');rect(i-28,195,55,19,'#1b1423')
+  rect(i-74,145,148,24,'#521929');rect(i-76,145,152,4,'#c64d41')
+  rect(i-30+(sign>0?0:-150),183,210,14,'#291422')
+  lamp(i+139*sign,280,1.12)
+  lamp(i+88*sign,248,.66)
+ }
+})
+const deck=layer(()=>{
+ for(let x=0;x<1600;x+=160){
+  rect(x,593,20,98,'#241524');rect(x+4,594,12,99,'#5e2733');rect(x+3,597,2,94,'#d07852')
+  rect(x-2,588,24,13,'#161425');oval(x+10,585,6,7,'#bc8455')
+  rect(x,626,160,6,'#803442');rect(x,654,160,9,'#341928')
+ }
+ rect(0,607,W,12,'#3a1a2b');rect(0,606,W,4,'#ad5047')
+ for(let x=10;x<1600;x+=800){
+  rect(x-20,580,40,103,'#161524');rect(x-33,662,66,18,'#211f32')
+  rect(x-28,540,56,51,'#1a1523');rect(x-22,541,44,42,'#fa9560')
+  rect(x-17,545,34,35,'#ffda88')
+  for(let k=-2;k<=2;k++)rect(x-1+k*9,542,3,42,'#6e2b28')
+  roof(x,545,54,41,'#211b2c','#67404a');oval(x,500,7,10,'#352336')
+  halo(x,559,133,'#ff673454')
+ }
+ rect(0,680,W,220,shade(['#504052','#312d40','#191523','#0c0d18'],680,220))
+ for(let [j,y] of [682,700,726,766,821,895].entries()){
+  let w=1600/[16,10,8,5,4,2][j]
+  rect(0,y,W,2,'#0a0b18a8');rect(0,y+2,W,1,'#bb97aa54')
+  for(let i=0;i<1600;i+=w)line(i+(j%2)*w/2,y,i+(j%2)*w/2-14,y+18+j*7,'#100b189c',2)
+ }
+ for(let i=0;i<1400;i++){let x=rand()*1600,y=680+rand()*180;rect(x,y,rand()*23,1,'#e6beb518')}
+ for(let i=0;i<95;i++){let x=rand()*1600,y=684+rand()*150;poly([x-5,y,x+4,y-3,x+7,y,x+1,y+1],i%3?'#832b3e':'#cd5866')}
+})
+const fall=Array.from({length:42},()=>[rand()*W,rand()*H,rand(),rand()*TAU])
+function tiles(layer,dx){let x=-((dx%W+W)%W);g.drawImage(layer,Math.round(x),0);g.drawImage(layer,Math.round(x+W),0)}
+function scene(cam,t,plain){
+ if(plain){rect(0,0,W,H,'#514652');rect(0,base,W,1,'#957783');for(let i=0;i<22;i++)rect(i*80-(cam%80),base,2,10,'#957783');return}
+ g.drawImage(sky,0,0);tiles(shrine,cam*.32);tiles(deck,cam)
+ for(let [u,v,k,w]of fall){
+  const x=((u+t*(22+k*35)+Math.cos(t*1.4+w)*30-cam*(.23+.65*k))%W+W)%W
+  const y=(v+t*(29+16*k))%800-45
+  g.save();g.translate(x,y);g.rotate(t*1.4+w);g.scale(.55+k,.18+Math.abs(Math.sin(t*1.9+w))*.58);poly([-5,0,0,-2,6,0,1,3],k>.5?'#e66474bd':'#e8999588');g.restore()
+ }
+}
+
+</script>
+<script>'use strict'
+const $=id=>document.getElementById(id), sound=$('fx')
+const pack={free:'R74Free',closed:'R74B',open:'R74Open'},readyN=43
+const names={free:'徒手',closed:'千機傘',open:'左肩撐傘'}
+const cycles={idle:'待機',start:'起步',walk:'步行',stop:'停步',ready:'調整握點',unready:'扶傘',opening:'開傘',closing:'收傘'}
+const file=(dir,frame)=>'../'+dir+'/'+String(frame).padStart(3,'0')+'.png'
+function getPath(mode,part,i){
+ if(part==='opening'||part==='closing')return file('R73Action/frames',part==='opening'?i:405+i)
+ if(part==='ready'||part==='unready')return file('R74Ready/frames',part==='ready'?i:readyN-1-i)
+ if(part==='walk')return file(pack[mode]+'/frames',i)
+ if(part==='idle'&&mode==='open')return file('R73Action/frames',315+Math.min(i,162-i))
+ if(mode==='free')return file('R74Free/rest',({idle:180,start:300,stop:120})[part]+i)
+ return file((mode==='open'?'R74Shoulder':pack.closed)+'/'+part,i)
+}
+function fresh(mode='closed'){return {mode,phase:'idle',i:0,dir:0,combo:false,home:0,world:0}}
+let s=fresh(),held=0,queued=0,plain=false,zoom=0,muted=false,slow=false,keySlow=false,paused=false,since=0,fade=0
+let hintTimer=0,started=false,failed=false
+const idleCount=m=>m==='open'?162:120
+const offsetStart=i=>39*(Math.max(0,i-47)/13)**2
+const offsetStop=i=>6*Math.min(i,17)-3*Math.min(i,17)**2/17
+const wantMove=()=>held||queued
+const progressLabels={ready:'準備開傘',unready:'收傘回正',opening:'展開千機傘',closing:'收回千機傘'}
+function pose(a){
+ let {phase:p,i,dir:d,mode:m}=a
+ if(p==='stop'&&a.exit&&i<(d<0?16:17)){
+  const id=m==='open'?(d<0?59-i:61+i):(d<0?359-i:120+i)
+  return 'joins/'+m+a.exit+'/'+String(id).padStart(3,'0')+'.png'
+ }
+ if(d<0&&(p==='start'||p==='stop')){p=p==='start'?'stop':'start';i=59-i}
+ return getPath(m,p,i)
+}
+function begin(a,p,i=0){a.phase=p;a.i=i;a.home=0}
+function rate(a){
+ if(a.phase==='idle'&&(a.combo||wantMove()))return a.mode==='open'?4:3.5
+ if(a.phase==='start'&&a.i<41)return 2.5
+ if(a.phase==='stop'&&a.i>19)return 1.6
+ return 1
+}
+function advance(a,predict=false){
+ let i=a.i,m=a.mode,d=a.dir
+ const moving=wantMove()
+ const go=()=>{a.exit=0;a.dir=moving;if(!predict)queued=0;begin(a,'start')}
+ const action=()=>{a.dir=0;begin(a,m==='open'?'closing':'ready')}
+ const rest=()=>{a.dir=0;begin(a,'idle')}
+ switch(a.phase){
+ case 'idle':{
+  let n=idleCount(m)
+  if(!a.combo&&!moving){a.i=(i+1)%n;a.home=0;break}
+  if(m==='open'&&a.combo){
+   if(i>81)i=162-i
+   if(i>=81){a.dir=0;begin(a,'closing',-8)}
+   else a.i=i+1
+   break
+  }
+  if(i===0){if(a.combo)action();else go();break}
+  if(!a.home)a.home=i>n/2?1:-1
+  a.i=(i+a.home+n)%n
+  break
+ }
+ case 'start':
+  a.world+=d>0?offsetStart(i+1)-offsetStart(i):i===59?((a.combo||held!==d)?offsetStart(59)-offsetStart(60):-6):offsetStop(58-i)-offsetStop(59-i)
+  if(++a.i===60){
+   if(a.combo||held!==d)begin(a,'stop')
+   else begin(a,'walk',d>0?0:119)
+  }
+  break
+ case 'walk':{
+  const brake=a.combo||held!==d
+  a.world+=6*d
+  const next=(i+d+120)%120
+  if(brake&&(d>0?next%30===0:i%30===0)){
+   a.exit=d<0?i:next
+   if(d<0)a.world+=6+offsetStart(59)-offsetStart(60)
+   begin(a,'stop')
+  }else a.i=next
+  break
+ }
+ case 'stop':
+  a.world+=d>0?offsetStop(i+1)-offsetStop(i):offsetStart(Math.max(0,58-i))-offsetStart(59-i)
+  if(++a.i===60)rest()
+  break
+ case 'ready':
+  if(++a.i===readyN-1)begin(a,'opening')
+  break
+ case 'opening':
+  if(++a.i===315){a.combo=false;a.mode='open';rest()}
+  break
+ case 'closing':
+  if(++a.i===180)begin(a,'unready')
+  break
+ case 'unready':
+  if(++a.i===readyN-1){a.combo=false;a.mode='closed';rest()}
+  break
+ }
+}
+const frameIndex={"R73Action/frames/000.png":0,"R73Action/frames/001.png":1,"R73Action/frames/002.png":2,"R73Action/frames/003.png":3,"R73Action/frames/004.png":4,"R73Action/frames/005.png":5,"R73Action/frames/006.png":6,"R73Action/frames/007.png":7,"R73Action/frames/008.png":8,"R73Action/frames/009.png":9,"R73Action/frames/010.png":10,"R73Action/frames/011.png":11,"R73Action/frames/012.png":12,"R73Action/frames/013.png":13,"R73Action/frames/014.png":14,"R73Action/frames/015.png":15,"R73Action/frames/016.png":16,"R73Action/frames/017.png":17,"R73Action/frames/018.png":18,"R73Action/frames/019.png":19,"R73Action/frames/020.png":20,"R73Action/frames/021.png":21,"R73Action/frames/022.png":22,"R73Action/frames/023.png":23,"R73Action/frames/024.png":24,"R73Action/frames/025.png":25,"R73Action/frames/026.png":26,"R73Action/frames/027.png":27,"R73Action/frames/028.png":28,"R73Action/frames/029.png":29,"R73Action/frames/030.png":30,"R73Action/frames/031.png":31,"R73Action/frames/032.png":32,"R73Action/frames/033.png":33,"R73Action/frames/034.png":34,"R73Action/frames/035.png":35,"R73Action/frames/036.png":36,"R73Action/frames/037.png":37,"R73Action/frames/038.png":38,"R73Action/frames/039.png":39,"R73Action/frames/040.png":40,"R73Action/frames/041.png":41,"R73Action/frames/042.png":42,"R73Action/frames/043.png":43,"R73Action/frames/044.png":44,"R73Action/frames/045.png":45,"R73Action/frames/046.png":46,"R73Action/frames/047.png":47,"R73Action/frames/048.png":48,"R73Action/frames/049.png":49,"R73Action/frames/050.png":50,"R73Action/frames/051.png":51,"R73Action/frames/052.png":52,"R73Action/frames/053.png":53,"R73Action/frames/054.png":54,"R73Action/frames/055.png":55,"R73Action/frames/056.png":56,"R73Action/frames/057.png":57,"R73Action/frames/058.png":58,"R73Action/frames/059.png":59,"R73Action/frames/060.png":60,"R73Action/frames/061.png":61,"R73Action/frames/062.png":62,"R73Action/frames/063.png":63,"R73Action/frames/064.png":64,"R73Action/frames/065.png":65,"R73Action/frames/066.png":66,"R73Action/frames/067.png":67,"R73Action/frames/068.png":68,"R73Action/frames/069.png":69,"R73Action/frames/070.png":70,"R73Action/frames/071.png":71,"R73Action/frames/072.png":72,"R73Action/frames/073.png":73,"R73Action/frames/074.png":74,"R73Action/frames/075.png":75,"R73Action/frames/076.png":76,"R73Action/frames/077.png":77,"R73Action/frames/078.png":78,"R73Action/frames/079.png":79,"R73Action/frames/080.png":80,"R73Action/frames/081.png":81,"R73Action/frames/082.png":82,"R73Action/frames/083.png":83,"R73Action/frames/084.png":84,"R73Action/frames/085.png":85,"R73Action/frames/086.png":86,"R73Action/frames/087.png":87,"R73Action/frames/088.png":88,"R73Action/frames/089.png":89,"R73Action/frames/090.png":90,"R73Action/frames/091.png":91,"R73Action/frames/092.png":92,"R73Action/frames/093.png":93,"R73Action/frames/094.png":94,"R73Action/frames/095.png":95,"R73Action/frames/096.png":96,"R73Action/frames/097.png":97,"R73Action/frames/098.png":98,"R73Action/frames/099.png":99,"R73Action/frames/100.png":100,"R73Action/frames/101.png":101,"R73Action/frames/102.png":102,"R73Action/frames/103.png":103,"R73Action/frames/104.png":104,"R73Action/frames/105.png":105,"R73Action/frames/106.png":106,"R73Action/frames/107.png":107,"R73Action/frames/108.png":108,"R73Action/frames/109.png":109,"R73Action/frames/110.png":110,"R73Action/frames/111.png":111,"R73Action/frames/112.png":112,"R73Action/frames/113.png":113,"R73Action/frames/114.png":114,"R73Action/frames/115.png":115,"R73Action/frames/116.png":116,"R73Action/frames/117.png":117,"R73Action/frames/118.png":118,"R73Action/frames/119.png":119,"R73Action/frames/120.png":120,"R73Action/frames/121.png":121,"R73Action/frames/122.png":122,"R73Action/frames/123.png":123,"R73Action/frames/124.png":124,"R73Action/frames/125.png":125,"R73Action/frames/126.png":126,"R73Action/frames/127.png":127,"R73Action/frames/128.png":128,"R73Action/frames/129.png":129,"R73Action/frames/130.png":130,"R73Action/frames/131.png":131,"R73Action/frames/132.png":132,"R73Action/frames/133.png":133,"R73Action/frames/134.png":134,"R73Action/frames/135.png":135,"R73Action/frames/136.png":136,"R73Action/frames/137.png":137,"R73Action/frames/138.png":138,"R73Action/frames/139.png":139,"R73Action/frames/140.png":140,"R73Action/frames/141.png":141,"R73Action/frames/142.png":142,"R73Action/frames/143.png":143,"R73Action/frames/144.png":144,"R73Action/frames/145.png":145,"R73Action/frames/146.png":146,"R73Action/frames/147.png":147,"R73Action/frames/148.png":148,"R73Action/frames/149.png":149,"R73Action/frames/150.png":150,"R73Action/frames/151.png":151,"R73Action/frames/152.png":152,"R73Action/frames/153.png":153,"R73Action/frames/154.png":154,"R73Action/frames/155.png":155,"R73Action/frames/156.png":156,"R73Action/frames/157.png":157,"R73Action/frames/158.png":158,"R73Action/frames/159.png":159,"R73Action/frames/160.png":160,"R73Action/frames/161.png":161,"R73Action/frames/162.png":162,"R73Action/frames/163.png":163,"R73Action/frames/164.png":164,"R73Action/frames/165.png":165,"R73Action/frames/166.png":166,"R73Action/frames/167.png":167,"R73Action/frames/168.png":168,"R73Action/frames/169.png":169,"R73Action/frames/170.png":170,"R73Action/frames/171.png":171,"R73Action/frames/172.png":172,"R73Action/frames/173.png":173,"R73Action/frames/174.png":174,"R73Action/frames/175.png":175,"R73Action/frames/176.png":176,"R73Action/frames/177.png":177,"R73Action/frames/178.png":178,"R73Action/frames/179.png":179,"R73Action/frames/180.png":180,"R73Action/frames/181.png":181,"R73Action/frames/182.png":182,"R73Action/frames/183.png":183,"R73Action/frames/184.png":184,"R73Action/frames/185.png":185,"R73Action/frames/186.png":186,"R73Action/frames/187.png":187,"R73Action/frames/188.png":188,"R73Action/frames/189.png":189,"R73Action/frames/190.png":190,"R73Action/frames/191.png":191,"R73Action/frames/192.png":192,"R73Action/frames/193.png":193,"R73Action/frames/194.png":194,"R73Action/frames/195.png":195,"R73Action/frames/196.png":196,"R73Action/frames/197.png":197,"R73Action/frames/198.png":198,"R73Action/frames/199.png":199,"R73Action/frames/200.png":200,"R73Action/frames/201.png":201,"R73Action/frames/202.png":202,"R73Action/frames/203.png":203,"R73Action/frames/204.png":204,"R73Action/frames/205.png":205,"R73Action/frames/206.png":206,"R73Action/frames/207.png":207,"R73Action/frames/208.png":208,"R73Action/frames/209.png":209,"R73Action/frames/210.png":210,"R73Action/frames/211.png":211,"R73Action/frames/212.png":212,"R73Action/frames/213.png":213,"R73Action/frames/214.png":214,"R73Action/frames/215.png":215,"R73Action/frames/216.png":216,"R73Action/frames/217.png":217,"R73Action/frames/218.png":218,"R73Action/frames/219.png":219,"R73Action/frames/220.png":220,"R73Action/frames/221.png":221,"R73Action/frames/222.png":222,"R73Action/frames/223.png":223,"R73Action/frames/224.png":224,"R73Action/frames/225.png":225,"R73Action/frames/226.png":226,"R73Action/frames/227.png":227,"R73Action/frames/228.png":228,"R73Action/frames/229.png":229,"R73Action/frames/230.png":230,"R73Action/frames/231.png":231,"R73Action/frames/232.png":232,"R73Action/frames/233.png":233,"R73Action/frames/234.png":234,"R73Action/frames/235.png":235,"R73Action/frames/236.png":236,"R73Action/frames/237.png":237,"R73Action/frames/238.png":238,"R73Action/frames/239.png":239,"R73Action/frames/240.png":240,"R73Action/frames/241.png":241,"R73Action/frames/242.png":242,"R73Action/frames/243.png":243,"R73Action/frames/244.png":244,"R73Action/frames/245.png":245,"R73Action/frames/246.png":246,"R73Action/frames/247.png":247,"R73Action/frames/248.png":248,"R73Action/frames/249.png":249,"R73Action/frames/250.png":250,"R73Action/frames/251.png":251,"R73Action/frames/252.png":252,"R73Action/frames/253.png":253,"R73Action/frames/254.png":254,"R73Action/frames/255.png":255,"R73Action/frames/256.png":256,"R73Action/frames/257.png":257,"R73Action/frames/258.png":258,"R73Action/frames/259.png":259,"R73Action/frames/260.png":260,"R73Action/frames/261.png":261,"R73Action/frames/262.png":262,"R73Action/frames/263.png":263,"R73Action/frames/264.png":264,"R73Action/frames/265.png":265,"R73Action/frames/266.png":266,"R73Action/frames/267.png":267,"R73Action/frames/268.png":268,"R73Action/frames/269.png":269,"R73Action/frames/270.png":270,"R73Action/frames/271.png":271,"R73Action/frames/272.png":272,"R73Action/frames/273.png":273,"R73Action/frames/274.png":274,"R73Action/frames/275.png":275,"R73Action/frames/276.png":276,"R73Action/frames/277.png":277,"R73Action/frames/278.png":278,"R73Action/frames/279.png":279,"R73Action/frames/280.png":280,"R73Action/frames/281.png":281,"R73Action/frames/282.png":282,"R73Action/frames/283.png":283,"R73Action/frames/284.png":284,"R73Action/frames/285.png":285,"R73Action/frames/286.png":286,"R73Action/frames/287.png":287,"R73Action/frames/288.png":288,"R73Action/frames/289.png":289,"R73Action/frames/290.png":290,"R73Action/frames/291.png":291,"R73Action/frames/292.png":292,"R73Action/frames/293.png":293,"R73Action/frames/294.png":294,"R73Action/frames/295.png":295,"R73Action/frames/296.png":296,"R73Action/frames/297.png":297,"R73Action/frames/298.png":298,"R73Action/frames/299.png":299,"R73Action/frames/300.png":300,"R73Action/frames/301.png":301,"R73Action/frames/302.png":302,"R73Action/frames/303.png":303,"R73Action/frames/304.png":304,"R73Action/frames/305.png":305,"R73Action/frames/306.png":306,"R73Action/frames/307.png":307,"R73Action/frames/308.png":308,"R73Action/frames/309.png":309,"R73Action/frames/310.png":310,"R73Action/frames/311.png":311,"R73Action/frames/312.png":312,"R73Action/frames/313.png":313,"R73Action/frames/314.png":314,"R73Action/frames/315.png":315,"R73Action/frames/316.png":316,"R73Action/frames/317.png":317,"R73Action/frames/318.png":318,"R73Action/frames/319.png":319,"R73Action/frames/320.png":320,"R73Action/frames/321.png":321,"R73Action/frames/322.png":322,"R73Action/frames/323.png":323,"R73Action/frames/324.png":324,"R73Action/frames/325.png":325,"R73Action/frames/326.png":326,"R73Action/frames/327.png":327,"R73Action/frames/328.png":328,"R73Action/frames/329.png":329,"R73Action/frames/330.png":330,"R73Action/frames/331.png":331,"R73Action/frames/332.png":332,"R73Action/frames/333.png":333,"R73Action/frames/334.png":334,"R73Action/frames/335.png":335,"R73Action/frames/336.png":336,"R73Action/frames/337.png":337,"R73Action/frames/338.png":338,"R73Action/frames/339.png":339,"R73Action/frames/340.png":340,"R73Action/frames/341.png":341,"R73Action/frames/342.png":342,"R73Action/frames/343.png":343,"R73Action/frames/344.png":344,"R73Action/frames/345.png":345,"R73Action/frames/346.png":346,"R73Action/frames/347.png":347,"R73Action/frames/348.png":348,"R73Action/frames/349.png":349,"R73Action/frames/350.png":350,"R73Action/frames/351.png":351,"R73Action/frames/352.png":352,"R73Action/frames/353.png":353,"R73Action/frames/354.png":354,"R73Action/frames/355.png":355,"R73Action/frames/356.png":356,"R73Action/frames/357.png":357,"R73Action/frames/358.png":358,"R73Action/frames/359.png":359,"R73Action/frames/360.png":360,"R73Action/frames/361.png":361,"R73Action/frames/362.png":362,"R73Action/frames/363.png":363,"R73Action/frames/364.png":364,"R73Action/frames/365.png":365,"R73Action/frames/366.png":366,"R73Action/frames/367.png":367,"R73Action/frames/368.png":368,"R73Action/frames/369.png":369,"R73Action/frames/370.png":370,"R73Action/frames/371.png":371,"R73Action/frames/372.png":372,"R73Action/frames/373.png":373,"R73Action/frames/374.png":374,"R73Action/frames/375.png":375,"R73Action/frames/376.png":376,"R73Action/frames/377.png":377,"R73Action/frames/378.png":378,"R73Action/frames/379.png":379,"R73Action/frames/380.png":380,"R73Action/frames/381.png":381,"R73Action/frames/382.png":382,"R73Action/frames/383.png":383,"R73Action/frames/384.png":384,"R73Action/frames/385.png":385,"R73Action/frames/386.png":386,"R73Action/frames/387.png":387,"R73Action/frames/388.png":388,"R73Action/frames/389.png":389,"R73Action/frames/390.png":390,"R73Action/frames/391.png":391,"R73Action/frames/392.png":392,"R73Action/frames/393.png":393,"R73Action/frames/394.png":394,"R73Action/frames/395.png":395,"R73Action/frames/396.png":396,"R73Action/frames/397.png":397,"R73Action/frames/398.png":398,"R73Action/frames/399.png":399,"R73Action/frames/400.png":400,"R73Action/frames/401.png":401,"R73Action/frames/402.png":402,"R73Action/frames/403.png":403,"R73Action/frames/404.png":404,"R73Action/frames/405.png":405,"R73Action/frames/406.png":406,"R73Action/frames/407.png":407,"R73Action/frames/408.png":408,"R73Action/frames/409.png":409,"R73Action/frames/410.png":410,"R73Action/frames/411.png":411,"R73Action/frames/412.png":412,"R73Action/frames/413.png":413,"R73Action/frames/414.png":414,"R73Action/frames/415.png":415,"R73Action/frames/416.png":416,"R73Action/frames/417.png":417,"R73Action/frames/418.png":418,"R73Action/frames/419.png":419,"R73Action/frames/420.png":420,"R73Action/frames/421.png":421,"R73Action/frames/422.png":422,"R73Action/frames/423.png":423,"R73Action/frames/424.png":424,"R73Action/frames/425.png":425,"R73Action/frames/426.png":426,"R73Action/frames/427.png":427,"R73Action/frames/428.png":428,"R73Action/frames/429.png":429,"R73Action/frames/430.png":430,"R73Action/frames/431.png":431,"R73Action/frames/432.png":432,"R73Action/frames/433.png":433,"R73Action/frames/434.png":434,"R73Action/frames/435.png":435,"R73Action/frames/436.png":436,"R73Action/frames/437.png":437,"R73Action/frames/438.png":438,"R73Action/frames/439.png":439,"R73Action/frames/440.png":440,"R73Action/frames/441.png":441,"R73Action/frames/442.png":442,"R73Action/frames/443.png":443,"R73Action/frames/444.png":444,"R73Action/frames/445.png":445,"R73Action/frames/446.png":446,"R73Action/frames/447.png":447,"R73Action/frames/448.png":448,"R73Action/frames/449.png":449,"R73Action/frames/450.png":450,"R73Action/frames/451.png":451,"R73Action/frames/452.png":452,"R73Action/frames/453.png":453,"R73Action/frames/454.png":454,"R73Action/frames/455.png":455,"R73Action/frames/456.png":456,"R73Action/frames/457.png":457,"R73Action/frames/458.png":458,"R73Action/frames/459.png":459,"R73Action/frames/460.png":460,"R73Action/frames/461.png":461,"R73Action/frames/462.png":462,"R73Action/frames/463.png":463,"R73Action/frames/464.png":464,"R73Action/frames/465.png":465,"R73Action/frames/466.png":466,"R73Action/frames/467.png":467,"R73Action/frames/468.png":468,"R73Action/frames/469.png":469,"R73Action/frames/470.png":470,"R73Action/frames/471.png":471,"R73Action/frames/472.png":472,"R73Action/frames/473.png":473,"R73Action/frames/474.png":474,"R73Action/frames/475.png":475,"R73Action/frames/476.png":476,"R73Action/frames/477.png":477,"R73Action/frames/478.png":478,"R73Action/frames/479.png":479,"R73Action/frames/480.png":480,"R73Action/frames/481.png":481,"R73Action/frames/482.png":482,"R73Action/frames/483.png":483,"R73Action/frames/484.png":484,"R73Action/frames/485.png":485,"R73Action/frames/486.png":486,"R73Action/frames/487.png":487,"R73Action/frames/488.png":488,"R73Action/frames/489.png":489,"R73Action/frames/490.png":490,"R73Action/frames/491.png":491,"R73Action/frames/492.png":492,"R73Action/frames/493.png":493,"R73Action/frames/494.png":494,"R73Action/frames/495.png":495,"R73Action/frames/496.png":496,"R73Action/frames/497.png":497,"R73Action/frames/498.png":498,"R73Action/frames/499.png":499,"R73Action/frames/500.png":500,"R73Action/frames/501.png":501,"R73Action/frames/502.png":502,"R73Action/frames/503.png":503,"R73Action/frames/504.png":504,"R73Action/frames/505.png":505,"R73Action/frames/506.png":506,"R73Action/frames/507.png":507,"R73Action/frames/508.png":508,"R73Action/frames/509.png":509,"R73Action/frames/510.png":510,"R73Action/frames/511.png":511,"R73Action/frames/512.png":512,"R73Action/frames/513.png":513,"R73Action/frames/514.png":514,"R73Action/frames/515.png":515,"R73Action/frames/516.png":516,"R73Action/frames/517.png":517,"R73Action/frames/518.png":518,"R73Action/frames/519.png":519,"R73Action/frames/520.png":520,"R73Action/frames/521.png":521,"R73Action/frames/522.png":522,"R73Action/frames/523.png":523,"R73Action/frames/524.png":524,"R73Action/frames/525.png":525,"R73Action/frames/526.png":526,"R73Action/frames/527.png":527,"R73Action/frames/528.png":528,"R73Action/frames/529.png":529,"R73Action/frames/530.png":530,"R73Action/frames/531.png":531,"R73Action/frames/532.png":532,"R73Action/frames/533.png":533,"R73Action/frames/534.png":534,"R73Action/frames/535.png":535,"R73Action/frames/536.png":536,"R73Action/frames/537.png":537,"R73Action/frames/538.png":538,"R73Action/frames/539.png":539,"R73Action/frames/540.png":540,"R73Action/frames/541.png":541,"R73Action/frames/542.png":542,"R73Action/frames/543.png":543,"R73Action/frames/544.png":544,"R73Action/frames/545.png":545,"R73Action/frames/546.png":546,"R73Action/frames/547.png":547,"R73Action/frames/548.png":548,"R73Action/frames/549.png":549,"R73Action/frames/550.png":550,"R73Action/frames/551.png":551,"R73Action/frames/552.png":552,"R73Action/frames/553.png":553,"R73Action/frames/554.png":554,"R73Action/frames/555.png":555,"R73Action/frames/556.png":556,"R73Action/frames/557.png":557,"R73Action/frames/558.png":558,"R73Action/frames/559.png":559,"R73Action/frames/560.png":560,"R73Action/frames/561.png":561,"R73Action/frames/562.png":562,"R73Action/frames/563.png":563,"R73Action/frames/564.png":564,"R73Action/frames/565.png":565,"R73Action/frames/566.png":566,"R73Action/frames/567.png":567,"R73Action/frames/568.png":568,"R73Action/frames/569.png":569,"R73Action/frames/570.png":570,"R73Action/frames/571.png":571,"R73Action/frames/572.png":572,"R73Action/frames/573.png":573,"R73Action/frames/574.png":574,"R73Action/frames/575.png":575,"R73Action/frames/576.png":576,"R73Action/frames/577.png":577,"R73Action/frames/578.png":578,"R73Action/frames/579.png":579,"R73Action/frames/580.png":580,"R73Action/frames/581.png":581,"R73Action/frames/582.png":582,"R73Action/frames/583.png":583,"R73Action/frames/584.png":584,"R74/joins/closed30/120.png":585,"R74/joins/closed30/121.png":586,"R74/joins/closed30/122.png":587,"R74/joins/closed30/123.png":588,"R74/joins/closed30/124.png":589,"R74/joins/closed30/125.png":590,"R74/joins/closed30/126.png":591,"R74/joins/closed30/127.png":592,"R74/joins/closed30/128.png":593,"R74/joins/closed30/129.png":594,"R74/joins/closed30/130.png":595,"R74/joins/closed30/131.png":596,"R74/joins/closed30/132.png":597,"R74/joins/closed30/133.png":598,"R74/joins/closed30/134.png":599,"R74/joins/closed30/135.png":600,"R74/joins/closed30/136.png":601,"R74/joins/closed30/344.png":602,"R74/joins/closed30/345.png":603,"R74/joins/closed30/346.png":604,"R74/joins/closed30/347.png":605,"R74/joins/closed30/348.png":606,"R74/joins/closed30/349.png":607,"R74/joins/closed30/350.png":608,"R74/joins/closed30/351.png":609,"R74/joins/closed30/352.png":610,"R74/joins/closed30/353.png":611,"R74/joins/closed30/354.png":612,"R74/joins/closed30/355.png":613,"R74/joins/closed30/356.png":614,"R74/joins/closed30/357.png":615,"R74/joins/closed30/358.png":616,"R74/joins/closed30/359.png":617,"R74/joins/closed60/120.png":618,"R74/joins/closed60/121.png":619,"R74/joins/closed60/122.png":620,"R74/joins/closed60/123.png":621,"R74/joins/closed60/124.png":622,"R74/joins/closed60/125.png":623,"R74/joins/closed60/126.png":624,"R74/joins/closed60/127.png":625,"R74/joins/closed60/128.png":626,"R74/joins/closed60/129.png":627,"R74/joins/closed60/130.png":628,"R74/joins/closed60/131.png":629,"R74/joins/closed60/132.png":630,"R74/joins/closed60/133.png":631,"R74/joins/closed60/134.png":632,"R74/joins/closed60/135.png":633,"R74/joins/closed60/136.png":634,"R74/joins/closed60/344.png":635,"R74/joins/closed60/345.png":636,"R74/joins/closed60/346.png":637,"R74/joins/closed60/347.png":638,"R74/joins/closed60/348.png":639,"R74/joins/closed60/349.png":640,"R74/joins/closed60/350.png":641,"R74/joins/closed60/351.png":642,"R74/joins/closed60/352.png":643,"R74/joins/closed60/353.png":644,"R74/joins/closed60/354.png":645,"R74/joins/closed60/355.png":646,"R74/joins/closed60/356.png":647,"R74/joins/closed60/357.png":648,"R74/joins/closed60/358.png":649,"R74/joins/closed60/359.png":650,"R74/joins/closed90/120.png":651,"R74/joins/closed90/121.png":652,"R74/joins/closed90/122.png":653,"R74/joins/closed90/123.png":654,"R74/joins/closed90/124.png":655,"R74/joins/closed90/125.png":656,"R74/joins/closed90/126.png":657,"R74/joins/closed90/127.png":658,"R74/joins/closed90/128.png":659,"R74/joins/closed90/129.png":660,"R74/joins/closed90/130.png":661,"R74/joins/closed90/131.png":662,"R74/joins/closed90/132.png":663,"R74/joins/closed90/133.png":664,"R74/joins/closed90/134.png":665,"R74/joins/closed90/135.png":666,"R74/joins/closed90/136.png":667,"R74/joins/closed90/344.png":668,"R74/joins/closed90/345.png":669,"R74/joins/closed90/346.png":670,"R74/joins/closed90/347.png":671,"R74/joins/closed90/348.png":672,"R74/joins/closed90/349.png":673,"R74/joins/closed90/350.png":674,"R74/joins/closed90/351.png":675,"R74/joins/closed90/352.png":676,"R74/joins/closed90/353.png":677,"R74/joins/closed90/354.png":678,"R74/joins/closed90/355.png":679,"R74/joins/closed90/356.png":680,"R74/joins/closed90/357.png":681,"R74/joins/closed90/358.png":682,"R74/joins/closed90/359.png":683,"R74/joins/free30/120.png":684,"R74/joins/free30/121.png":685,"R74/joins/free30/122.png":686,"R74/joins/free30/123.png":687,"R74/joins/free30/124.png":688,"R74/joins/free30/125.png":689,"R74/joins/free30/126.png":690,"R74/joins/free30/127.png":691,"R74/joins/free30/128.png":692,"R74/joins/free30/129.png":693,"R74/joins/free30/130.png":694,"R74/joins/free30/131.png":695,"R74/joins/free30/132.png":696,"R74/joins/free30/133.png":697,"R74/joins/free30/134.png":698,"R74/joins/free30/135.png":699,"R74/joins/free30/136.png":700,"R74/joins/free30/344.png":701,"R74/joins/free30/345.png":702,"R74/joins/free30/346.png":703,"R74/joins/free30/347.png":704,"R74/joins/free30/348.png":705,"R74/joins/free30/349.png":706,"R74/joins/free30/350.png":707,"R74/joins/free30/351.png":708,"R74/joins/free30/352.png":709,"R74/joins/free30/353.png":710,"R74/joins/free30/354.png":711,"R74/joins/free30/355.png":712,"R74/joins/free30/356.png":713,"R74/joins/free30/357.png":714,"R74/joins/free30/358.png":715,"R74/joins/free30/359.png":716,"R74/joins/free60/120.png":717,"R74/joins/free60/121.png":718,"R74/joins/free60/122.png":719,"R74/joins/free60/123.png":720,"R74/joins/free60/124.png":721,"R74/joins/free60/125.png":722,"R74/joins/free60/126.png":723,"R74/joins/free60/127.png":724,"R74/joins/free60/128.png":725,"R74/joins/free60/129.png":726,"R74/joins/free60/130.png":727,"R74/joins/free60/131.png":728,"R74/joins/free60/132.png":729,"R74/joins/free60/133.png":730,"R74/joins/free60/134.png":731,"R74/joins/free60/135.png":732,"R74/joins/free60/136.png":733,"R74/joins/free60/344.png":734,"R74/joins/free60/345.png":735,"R74/joins/free60/346.png":736,"R74/joins/free60/347.png":737,"R74/joins/free60/348.png":738,"R74/joins/free60/349.png":739,"R74/joins/free60/350.png":740,"R74/joins/free60/351.png":741,"R74/joins/free60/352.png":742,"R74/joins/free60/353.png":743,"R74/joins/free60/354.png":744,"R74/joins/free60/355.png":745,"R74/joins/free60/356.png":746,"R74/joins/free60/357.png":747,"R74/joins/free60/358.png":748,"R74/joins/free60/359.png":749,"R74/joins/free90/120.png":750,"R74/joins/free90/121.png":751,"R74/joins/free90/122.png":752,"R74/joins/free90/123.png":753,"R74/joins/free90/124.png":754,"R74/joins/free90/125.png":755,"R74/joins/free90/126.png":756,"R74/joins/free90/127.png":757,"R74/joins/free90/128.png":758,"R74/joins/free90/129.png":759,"R74/joins/free90/130.png":760,"R74/joins/free90/131.png":761,"R74/joins/free90/132.png":762,"R74/joins/free90/133.png":763,"R74/joins/free90/134.png":764,"R74/joins/free90/135.png":765,"R74/joins/free90/136.png":766,"R74/joins/free90/344.png":767,"R74/joins/free90/345.png":768,"R74/joins/free90/346.png":769,"R74/joins/free90/347.png":770,"R74/joins/free90/348.png":771,"R74/joins/free90/349.png":772,"R74/joins/free90/350.png":773,"R74/joins/free90/351.png":774,"R74/joins/free90/352.png":775,"R74/joins/free90/353.png":776,"R74/joins/free90/354.png":777,"R74/joins/free90/355.png":778,"R74/joins/free90/356.png":779,"R74/joins/free90/357.png":780,"R74/joins/free90/358.png":781,"R74/joins/free90/359.png":782,"R74/joins/open30/044.png":783,"R74/joins/open30/045.png":784,"R74/joins/open30/046.png":785,"R74/joins/open30/047.png":786,"R74/joins/open30/048.png":787,"R74/joins/open30/049.png":788,"R74/joins/open30/050.png":789,"R74/joins/open30/051.png":790,"R74/joins/open30/052.png":791,"R74/joins/open30/053.png":792,"R74/joins/open30/054.png":793,"R74/joins/open30/055.png":794,"R74/joins/open30/056.png":795,"R74/joins/open30/057.png":796,"R74/joins/open30/058.png":797,"R74/joins/open30/059.png":798,"R74/joins/open30/061.png":799,"R74/joins/open30/062.png":800,"R74/joins/open30/063.png":801,"R74/joins/open30/064.png":802,"R74/joins/open30/065.png":803,"R74/joins/open30/066.png":804,"R74/joins/open30/067.png":805,"R74/joins/open30/068.png":806,"R74/joins/open30/069.png":807,"R74/joins/open30/070.png":808,"R74/joins/open30/071.png":809,"R74/joins/open30/072.png":810,"R74/joins/open30/073.png":811,"R74/joins/open30/074.png":812,"R74/joins/open30/075.png":813,"R74/joins/open30/076.png":814,"R74/joins/open30/077.png":815,"R74/joins/open60/044.png":816,"R74/joins/open60/045.png":817,"R74/joins/open60/046.png":818,"R74/joins/open60/047.png":819,"R74/joins/open60/048.png":820,"R74/joins/open60/049.png":821,"R74/joins/open60/050.png":822,"R74/joins/open60/051.png":823,"R74/joins/open60/052.png":824,"R74/joins/open60/053.png":825,"R74/joins/open60/054.png":826,"R74/joins/open60/055.png":827,"R74/joins/open60/056.png":828,"R74/joins/open60/057.png":829,"R74/joins/open60/058.png":830,"R74/joins/open60/059.png":831,"R74/joins/open60/061.png":832,"R74/joins/open60/062.png":833,"R74/joins/open60/063.png":834,"R74/joins/open60/064.png":835,"R74/joins/open60/065.png":836,"R74/joins/open60/066.png":837,"R74/joins/open60/067.png":838,"R74/joins/open60/068.png":839,"R74/joins/open60/069.png":840,"R74/joins/open60/070.png":841,"R74/joins/open60/071.png":842,"R74/joins/open60/072.png":843,"R74/joins/open60/073.png":844,"R74/joins/open60/074.png":845,"R74/joins/open60/075.png":846,"R74/joins/open60/076.png":847,"R74/joins/open60/077.png":848,"R74/joins/open90/044.png":849,"R74/joins/open90/045.png":850,"R74/joins/open90/046.png":851,"R74/joins/open90/047.png":852,"R74/joins/open90/048.png":853,"R74/joins/open90/049.png":854,"R74/joins/open90/050.png":855,"R74/joins/open90/051.png":856,"R74/joins/open90/052.png":857,"R74/joins/open90/053.png":858,"R74/joins/open90/054.png":859,"R74/joins/open90/055.png":860,"R74/joins/open90/056.png":861,"R74/joins/open90/057.png":862,"R74/joins/open90/058.png":863,"R74/joins/open90/059.png":864,"R74/joins/open90/061.png":865,"R74/joins/open90/062.png":866,"R74/joins/open90/063.png":867,"R74/joins/open90/064.png":868,"R74/joins/open90/065.png":869,"R74/joins/open90/066.png":870,"R74/joins/open90/067.png":871,"R74/joins/open90/068.png":872,"R74/joins/open90/069.png":873,"R74/joins/open90/070.png":874,"R74/joins/open90/071.png":875,"R74/joins/open90/072.png":876,"R74/joins/open90/073.png":877,"R74/joins/open90/074.png":878,"R74/joins/open90/075.png":879,"R74/joins/open90/076.png":880,"R74/joins/open90/077.png":881,"R74B/frames/000.png":882,"R74B/frames/001.png":883,"R74B/frames/002.png":884,"R74B/frames/003.png":885,"R74B/frames/004.png":886,"R74B/frames/005.png":887,"R74B/frames/006.png":888,"R74B/frames/007.png":889,"R74B/frames/008.png":890,"R74B/frames/009.png":891,"R74B/frames/010.png":892,"R74B/frames/011.png":893,"R74B/frames/012.png":894,"R74B/frames/013.png":895,"R74B/frames/014.png":896,"R74B/frames/015.png":897,"R74B/frames/016.png":898,"R74B/frames/017.png":899,"R74B/frames/018.png":900,"R74B/frames/019.png":901,"R74B/frames/020.png":902,"R74B/frames/021.png":903,"R74B/frames/022.png":904,"R74B/frames/023.png":905,"R74B/frames/024.png":906,"R74B/frames/025.png":907,"R74B/frames/026.png":908,"R74B/frames/027.png":909,"R74B/frames/028.png":910,"R74B/frames/029.png":911,"R74B/frames/030.png":912,"R74B/frames/031.png":913,"R74B/frames/032.png":914,"R74B/frames/033.png":915,"R74B/frames/034.png":916,"R74B/frames/035.png":917,"R74B/frames/036.png":918,"R74B/frames/037.png":919,"R74B/frames/038.png":920,"R74B/frames/039.png":921,"R74B/frames/040.png":922,"R74B/frames/041.png":923,"R74B/frames/042.png":924,"R74B/frames/043.png":925,"R74B/frames/044.png":926,"R74B/frames/045.png":927,"R74B/frames/046.png":928,"R74B/frames/047.png":929,"R74B/frames/048.png":930,"R74B/frames/049.png":931,"R74B/frames/050.png":932,"R74B/frames/051.png":933,"R74B/frames/052.png":934,"R74B/frames/053.png":935,"R74B/frames/054.png":936,"R74B/frames/055.png":937,"R74B/frames/056.png":938,"R74B/frames/057.png":939,"R74B/frames/058.png":940,"R74B/frames/059.png":941,"R74B/frames/060.png":942,"R74B/frames/061.png":943,"R74B/frames/062.png":944,"R74B/frames/063.png":945,"R74B/frames/064.png":946,"R74B/frames/065.png":947,"R74B/frames/066.png":948,"R74B/frames/067.png":949,"R74B/frames/068.png":950,"R74B/frames/069.png":951,"R74B/frames/070.png":952,"R74B/frames/071.png":953,"R74B/frames/072.png":954,"R74B/frames/073.png":955,"R74B/frames/074.png":956,"R74B/frames/075.png":957,"R74B/frames/076.png":958,"R74B/frames/077.png":959,"R74B/frames/078.png":960,"R74B/frames/079.png":961,"R74B/frames/080.png":962,"R74B/frames/081.png":963,"R74B/frames/082.png":964,"R74B/frames/083.png":965,"R74B/frames/084.png":966,"R74B/frames/085.png":967,"R74B/frames/086.png":968,"R74B/frames/087.png":969,"R74B/frames/088.png":970,"R74B/frames/089.png":971,"R74B/frames/090.png":972,"R74B/frames/091.png":973,"R74B/frames/092.png":974,"R74B/frames/093.png":975,"R74B/frames/094.png":976,"R74B/frames/095.png":977,"R74B/frames/096.png":978,"R74B/frames/097.png":979,"R74B/frames/098.png":980,"R74B/frames/099.png":981,"R74B/frames/100.png":982,"R74B/frames/101.png":983,"R74B/frames/102.png":984,"R74B/frames/103.png":985,"R74B/frames/104.png":986,"R74B/frames/105.png":987,"R74B/frames/106.png":988,"R74B/frames/107.png":989,"R74B/frames/108.png":990,"R74B/frames/109.png":991,"R74B/frames/110.png":992,"R74B/frames/111.png":993,"R74B/frames/112.png":994,"R74B/frames/113.png":995,"R74B/frames/114.png":996,"R74B/frames/115.png":997,"R74B/frames/116.png":998,"R74B/frames/117.png":999,"R74B/frames/118.png":1000,"R74B/frames/119.png":1001,"R74B/idle/000.png":1002,"R74B/idle/001.png":1003,"R74B/idle/002.png":1004,"R74B/idle/003.png":1005,"R74B/idle/004.png":1006,"R74B/idle/005.png":1007,"R74B/idle/006.png":1008,"R74B/idle/007.png":1009,"R74B/idle/008.png":1010,"R74B/idle/009.png":1011,"R74B/idle/010.png":1012,"R74B/idle/011.png":1013,"R74B/idle/012.png":1014,"R74B/idle/013.png":1015,"R74B/idle/014.png":1016,"R74B/idle/015.png":1017,"R74B/idle/016.png":1018,"R74B/idle/017.png":1019,"R74B/idle/018.png":1020,"R74B/idle/019.png":1021,"R74B/idle/020.png":1022,"R74B/idle/021.png":1023,"R74B/idle/022.png":1024,"R74B/idle/023.png":1025,"R74B/idle/024.png":1026,"R74B/idle/025.png":1027,"R74B/idle/026.png":1028,"R74B/idle/027.png":1029,"R74B/idle/028.png":1030,"R74B/idle/029.png":1031,"R74B/idle/030.png":1032,"R74B/idle/031.png":1033,"R74B/idle/032.png":1034,"R74B/idle/033.png":1035,"R74B/idle/034.png":1036,"R74B/idle/035.png":1037,"R74B/idle/036.png":1038,"R74B/idle/037.png":1039,"R74B/idle/038.png":1040,"R74B/idle/039.png":1041,"R74B/idle/040.png":1042,"R74B/idle/041.png":1043,"R74B/idle/042.png":1044,"R74B/idle/043.png":1045,"R74B/idle/044.png":1046,"R74B/idle/045.png":1047,"R74B/idle/046.png":1048,"R74B/idle/047.png":1049,"R74B/idle/048.png":1050,"R74B/idle/049.png":1051,"R74B/idle/050.png":1052,"R74B/idle/051.png":1053,"R74B/idle/052.png":1054,"R74B/idle/053.png":1055,"R74B/idle/054.png":1056,"R74B/idle/055.png":1057,"R74B/idle/056.png":1058,"R74B/idle/057.png":1059,"R74B/idle/058.png":1060,"R74B/idle/059.png":1061,"R74B/idle/060.png":1062,"R74B/idle/061.png":1063,"R74B/idle/062.png":1064,"R74B/idle/063.png":1065,"R74B/idle/064.png":1066,"R74B/idle/065.png":1067,"R74B/idle/066.png":1068,"R74B/idle/067.png":1069,"R74B/idle/068.png":1070,"R74B/idle/069.png":1071,"R74B/idle/070.png":1072,"R74B/idle/071.png":1073,"R74B/idle/072.png":1074,"R74B/idle/073.png":1075,"R74B/idle/074.png":1076,"R74B/idle/075.png":1077,"R74B/idle/076.png":1078,"R74B/idle/077.png":1079,"R74B/idle/078.png":1080,"R74B/idle/079.png":1081,"R74B/idle/080.png":1082,"R74B/idle/081.png":1083,"R74B/idle/082.png":1084,"R74B/idle/083.png":1085,"R74B/idle/084.png":1086,"R74B/idle/085.png":1087,"R74B/idle/086.png":1088,"R74B/idle/087.png":1089,"R74B/idle/088.png":1090,"R74B/idle/089.png":1091,"R74B/idle/090.png":1092,"R74B/idle/091.png":1093,"R74B/idle/092.png":1094,"R74B/idle/093.png":1095,"R74B/idle/094.png":1096,"R74B/idle/095.png":1097,"R74B/idle/096.png":1098,"R74B/idle/097.png":1099,"R74B/idle/098.png":1100,"R74B/idle/099.png":1101,"R74B/idle/100.png":1102,"R74B/idle/101.png":1103,"R74B/idle/102.png":1104,"R74B/idle/103.png":1105,"R74B/idle/104.png":1106,"R74B/idle/105.png":1107,"R74B/idle/106.png":1108,"R74B/idle/107.png":1109,"R74B/idle/108.png":1110,"R74B/idle/109.png":1111,"R74B/idle/110.png":1112,"R74B/idle/111.png":1113,"R74B/idle/112.png":1114,"R74B/idle/113.png":1115,"R74B/idle/114.png":1116,"R74B/idle/115.png":1117,"R74B/idle/116.png":1118,"R74B/idle/117.png":1119,"R74B/idle/118.png":1120,"R74B/idle/119.png":1121,"R74B/start/000.png":1122,"R74B/start/001.png":1123,"R74B/start/002.png":1124,"R74B/start/003.png":1125,"R74B/start/004.png":1126,"R74B/start/005.png":1127,"R74B/start/006.png":1128,"R74B/start/007.png":1129,"R74B/start/008.png":1130,"R74B/start/009.png":1131,"R74B/start/010.png":1132,"R74B/start/011.png":1133,"R74B/start/012.png":1134,"R74B/start/013.png":1135,"R74B/start/014.png":1136,"R74B/start/015.png":1137,"R74B/start/016.png":1138,"R74B/start/017.png":1139,"R74B/start/018.png":1140,"R74B/start/019.png":1141,"R74B/start/020.png":1142,"R74B/start/021.png":1143,"R74B/start/022.png":1144,"R74B/start/023.png":1145,"R74B/start/024.png":1146,"R74B/start/025.png":1147,"R74B/start/026.png":1148,"R74B/start/027.png":1149,"R74B/start/028.png":1150,"R74B/start/029.png":1151,"R74B/start/030.png":1152,"R74B/start/031.png":1153,"R74B/start/032.png":1154,"R74B/start/033.png":1155,"R74B/start/034.png":1156,"R74B/start/035.png":1157,"R74B/start/036.png":1158,"R74B/start/037.png":1159,"R74B/start/038.png":1160,"R74B/start/039.png":1161,"R74B/start/040.png":1162,"R74B/start/041.png":1163,"R74B/start/042.png":1164,"R74B/start/043.png":1165,"R74B/start/044.png":1166,"R74B/start/045.png":1167,"R74B/start/046.png":1168,"R74B/start/047.png":1169,"R74B/start/048.png":1170,"R74B/start/049.png":1171,"R74B/start/050.png":1172,"R74B/start/051.png":1173,"R74B/start/052.png":1174,"R74B/start/053.png":1175,"R74B/start/054.png":1176,"R74B/start/055.png":1177,"R74B/start/056.png":1178,"R74B/start/057.png":1179,"R74B/start/058.png":1180,"R74B/start/059.png":1181,"R74B/stop/000.png":1182,"R74B/stop/001.png":1183,"R74B/stop/002.png":1184,"R74B/stop/003.png":1185,"R74B/stop/004.png":1186,"R74B/stop/005.png":1187,"R74B/stop/006.png":1188,"R74B/stop/007.png":1189,"R74B/stop/008.png":1190,"R74B/stop/009.png":1191,"R74B/stop/010.png":1192,"R74B/stop/011.png":1193,"R74B/stop/012.png":1194,"R74B/stop/013.png":1195,"R74B/stop/014.png":1196,"R74B/stop/015.png":1197,"R74B/stop/016.png":1198,"R74B/stop/017.png":1199,"R74B/stop/018.png":1200,"R74B/stop/019.png":1201,"R74B/stop/020.png":1202,"R74B/stop/021.png":1203,"R74B/stop/022.png":1204,"R74B/stop/023.png":1205,"R74B/stop/024.png":1206,"R74B/stop/025.png":1207,"R74B/stop/026.png":1208,"R74B/stop/027.png":1209,"R74B/stop/028.png":1210,"R74B/stop/029.png":1211,"R74B/stop/030.png":1212,"R74B/stop/031.png":1213,"R74B/stop/032.png":1214,"R74B/stop/033.png":1215,"R74B/stop/034.png":1216,"R74B/stop/035.png":1217,"R74B/stop/036.png":1218,"R74B/stop/037.png":1219,"R74B/stop/038.png":1220,"R74B/stop/039.png":1221,"R74B/stop/040.png":1222,"R74B/stop/041.png":1223,"R74B/stop/042.png":1224,"R74B/stop/043.png":1225,"R74B/stop/044.png":1226,"R74B/stop/045.png":1227,"R74B/stop/046.png":1228,"R74B/stop/047.png":1229,"R74B/stop/048.png":1230,"R74B/stop/049.png":1231,"R74B/stop/050.png":1232,"R74B/stop/051.png":1233,"R74B/stop/052.png":1234,"R74B/stop/053.png":1235,"R74B/stop/054.png":1236,"R74B/stop/055.png":1237,"R74B/stop/056.png":1238,"R74B/stop/057.png":1239,"R74B/stop/058.png":1240,"R74B/stop/059.png":1241,"R74Free/frames/000.png":1242,"R74Free/frames/001.png":1243,"R74Free/frames/002.png":1244,"R74Free/frames/003.png":1245,"R74Free/frames/004.png":1246,"R74Free/frames/005.png":1247,"R74Free/frames/006.png":1248,"R74Free/frames/007.png":1249,"R74Free/frames/008.png":1250,"R74Free/frames/009.png":1251,"R74Free/frames/010.png":1252,"R74Free/frames/011.png":1253,"R74Free/frames/012.png":1254,"R74Free/frames/013.png":1255,"R74Free/frames/014.png":1256,"R74Free/frames/015.png":1257,"R74Free/frames/016.png":1258,"R74Free/frames/017.png":1259,"R74Free/frames/018.png":1260,"R74Free/frames/019.png":1261,"R74Free/frames/020.png":1262,"R74Free/frames/021.png":1263,"R74Free/frames/022.png":1264,"R74Free/frames/023.png":1265,"R74Free/frames/024.png":1266,"R74Free/frames/025.png":1267,"R74Free/frames/026.png":1268,"R74Free/frames/027.png":1269,"R74Free/frames/028.png":1270,"R74Free/frames/029.png":1271,"R74Free/frames/030.png":1272,"R74Free/frames/031.png":1273,"R74Free/frames/032.png":1274,"R74Free/frames/033.png":1275,"R74Free/frames/034.png":1276,"R74Free/frames/035.png":1277,"R74Free/frames/036.png":1278,"R74Free/frames/037.png":1279,"R74Free/frames/038.png":1280,"R74Free/frames/039.png":1281,"R74Free/frames/040.png":1282,"R74Free/frames/041.png":1283,"R74Free/frames/042.png":1284,"R74Free/frames/043.png":1285,"R74Free/frames/044.png":1286,"R74Free/frames/045.png":1287,"R74Free/frames/046.png":1288,"R74Free/frames/047.png":1289,"R74Free/frames/048.png":1290,"R74Free/frames/049.png":1291,"R74Free/frames/050.png":1292,"R74Free/frames/051.png":1293,"R74Free/frames/052.png":1294,"R74Free/frames/053.png":1295,"R74Free/frames/054.png":1296,"R74Free/frames/055.png":1297,"R74Free/frames/056.png":1298,"R74Free/frames/057.png":1299,"R74Free/frames/058.png":1300,"R74Free/frames/059.png":1301,"R74Free/frames/060.png":1302,"R74Free/frames/061.png":1303,"R74Free/frames/062.png":1304,"R74Free/frames/063.png":1305,"R74Free/frames/064.png":1306,"R74Free/frames/065.png":1307,"R74Free/frames/066.png":1308,"R74Free/frames/067.png":1309,"R74Free/frames/068.png":1310,"R74Free/frames/069.png":1311,"R74Free/frames/070.png":1312,"R74Free/frames/071.png":1313,"R74Free/frames/072.png":1314,"R74Free/frames/073.png":1315,"R74Free/frames/074.png":1316,"R74Free/frames/075.png":1317,"R74Free/frames/076.png":1318,"R74Free/frames/077.png":1319,"R74Free/frames/078.png":1320,"R74Free/frames/079.png":1321,"R74Free/frames/080.png":1322,"R74Free/frames/081.png":1323,"R74Free/frames/082.png":1324,"R74Free/frames/083.png":1325,"R74Free/frames/084.png":1326,"R74Free/frames/085.png":1327,"R74Free/frames/086.png":1328,"R74Free/frames/087.png":1329,"R74Free/frames/088.png":1330,"R74Free/frames/089.png":1331,"R74Free/frames/090.png":1332,"R74Free/frames/091.png":1333,"R74Free/frames/092.png":1334,"R74Free/frames/093.png":1335,"R74Free/frames/094.png":1336,"R74Free/frames/095.png":1337,"R74Free/frames/096.png":1338,"R74Free/frames/097.png":1339,"R74Free/frames/098.png":1340,"R74Free/frames/099.png":1341,"R74Free/frames/100.png":1342,"R74Free/frames/101.png":1343,"R74Free/frames/102.png":1344,"R74Free/frames/103.png":1345,"R74Free/frames/104.png":1346,"R74Free/frames/105.png":1347,"R74Free/frames/106.png":1348,"R74Free/frames/107.png":1349,"R74Free/frames/108.png":1350,"R74Free/frames/109.png":1351,"R74Free/frames/110.png":1352,"R74Free/frames/111.png":1353,"R74Free/frames/112.png":1354,"R74Free/frames/113.png":1355,"R74Free/frames/114.png":1356,"R74Free/frames/115.png":1357,"R74Free/frames/116.png":1358,"R74Free/frames/117.png":1359,"R74Free/frames/118.png":1360,"R74Free/frames/119.png":1361,"R74Free/rest/120.png":1362,"R74Free/rest/121.png":1363,"R74Free/rest/122.png":1364,"R74Free/rest/123.png":1365,"R74Free/rest/124.png":1366,"R74Free/rest/125.png":1367,"R74Free/rest/126.png":1368,"R74Free/rest/127.png":1369,"R74Free/rest/128.png":1370,"R74Free/rest/129.png":1371,"R74Free/rest/130.png":1372,"R74Free/rest/131.png":1373,"R74Free/rest/132.png":1374,"R74Free/rest/133.png":1375,"R74Free/rest/134.png":1376,"R74Free/rest/135.png":1377,"R74Free/rest/136.png":1378,"R74Free/rest/137.png":1379,"R74Free/rest/138.png":1380,"R74Free/rest/139.png":1381,"R74Free/rest/140.png":1382,"R74Free/rest/141.png":1383,"R74Free/rest/142.png":1384,"R74Free/rest/143.png":1385,"R74Free/rest/144.png":1386,"R74Free/rest/145.png":1387,"R74Free/rest/146.png":1388,"R74Free/rest/147.png":1389,"R74Free/rest/148.png":1390,"R74Free/rest/149.png":1391,"R74Free/rest/150.png":1392,"R74Free/rest/151.png":1393,"R74Free/rest/152.png":1394,"R74Free/rest/153.png":1395,"R74Free/rest/154.png":1396,"R74Free/rest/155.png":1397,"R74Free/rest/156.png":1398,"R74Free/rest/157.png":1399,"R74Free/rest/158.png":1400,"R74Free/rest/159.png":1401,"R74Free/rest/160.png":1402,"R74Free/rest/161.png":1403,"R74Free/rest/162.png":1404,"R74Free/rest/163.png":1405,"R74Free/rest/164.png":1406,"R74Free/rest/165.png":1407,"R74Free/rest/166.png":1408,"R74Free/rest/167.png":1409,"R74Free/rest/168.png":1410,"R74Free/rest/169.png":1411,"R74Free/rest/170.png":1412,"R74Free/rest/171.png":1413,"R74Free/rest/172.png":1414,"R74Free/rest/173.png":1415,"R74Free/rest/174.png":1416,"R74Free/rest/175.png":1417,"R74Free/rest/176.png":1418,"R74Free/rest/177.png":1419,"R74Free/rest/178.png":1420,"R74Free/rest/179.png":1421,"R74Free/rest/180.png":1422,"R74Free/rest/181.png":1423,"R74Free/rest/182.png":1424,"R74Free/rest/183.png":1425,"R74Free/rest/184.png":1426,"R74Free/rest/185.png":1427,"R74Free/rest/186.png":1428,"R74Free/rest/187.png":1429,"R74Free/rest/188.png":1430,"R74Free/rest/189.png":1431,"R74Free/rest/190.png":1432,"R74Free/rest/191.png":1433,"R74Free/rest/192.png":1434,"R74Free/rest/193.png":1435,"R74Free/rest/194.png":1436,"R74Free/rest/195.png":1437,"R74Free/rest/196.png":1438,"R74Free/rest/197.png":1439,"R74Free/rest/198.png":1440,"R74Free/rest/199.png":1441,"R74Free/rest/200.png":1442,"R74Free/rest/201.png":1443,"R74Free/rest/202.png":1444,"R74Free/rest/203.png":1445,"R74Free/rest/204.png":1446,"R74Free/rest/205.png":1447,"R74Free/rest/206.png":1448,"R74Free/rest/207.png":1449,"R74Free/rest/208.png":1450,"R74Free/rest/209.png":1451,"R74Free/rest/210.png":1452,"R74Free/rest/211.png":1453,"R74Free/rest/212.png":1454,"R74Free/rest/213.png":1455,"R74Free/rest/214.png":1456,"R74Free/rest/215.png":1457,"R74Free/rest/216.png":1458,"R74Free/rest/217.png":1459,"R74Free/rest/218.png":1460,"R74Free/rest/219.png":1461,"R74Free/rest/220.png":1462,"R74Free/rest/221.png":1463,"R74Free/rest/222.png":1464,"R74Free/rest/223.png":1465,"R74Free/rest/224.png":1466,"R74Free/rest/225.png":1467,"R74Free/rest/226.png":1468,"R74Free/rest/227.png":1469,"R74Free/rest/228.png":1470,"R74Free/rest/229.png":1471,"R74Free/rest/230.png":1472,"R74Free/rest/231.png":1473,"R74Free/rest/232.png":1474,"R74Free/rest/233.png":1475,"R74Free/rest/234.png":1476,"R74Free/rest/235.png":1477,"R74Free/rest/236.png":1478,"R74Free/rest/237.png":1479,"R74Free/rest/238.png":1480,"R74Free/rest/239.png":1481,"R74Free/rest/240.png":1482,"R74Free/rest/241.png":1483,"R74Free/rest/242.png":1484,"R74Free/rest/243.png":1485,"R74Free/rest/244.png":1486,"R74Free/rest/245.png":1487,"R74Free/rest/246.png":1488,"R74Free/rest/247.png":1489,"R74Free/rest/248.png":1490,"R74Free/rest/249.png":1491,"R74Free/rest/250.png":1492,"R74Free/rest/251.png":1493,"R74Free/rest/252.png":1494,"R74Free/rest/253.png":1495,"R74Free/rest/254.png":1496,"R74Free/rest/255.png":1497,"R74Free/rest/256.png":1498,"R74Free/rest/257.png":1499,"R74Free/rest/258.png":1500,"R74Free/rest/259.png":1501,"R74Free/rest/260.png":1502,"R74Free/rest/261.png":1503,"R74Free/rest/262.png":1504,"R74Free/rest/263.png":1505,"R74Free/rest/264.png":1506,"R74Free/rest/265.png":1507,"R74Free/rest/266.png":1508,"R74Free/rest/267.png":1509,"R74Free/rest/268.png":1510,"R74Free/rest/269.png":1511,"R74Free/rest/270.png":1512,"R74Free/rest/271.png":1513,"R74Free/rest/272.png":1514,"R74Free/rest/273.png":1515,"R74Free/rest/274.png":1516,"R74Free/rest/275.png":1517,"R74Free/rest/276.png":1518,"R74Free/rest/277.png":1519,"R74Free/rest/278.png":1520,"R74Free/rest/279.png":1521,"R74Free/rest/280.png":1522,"R74Free/rest/281.png":1523,"R74Free/rest/282.png":1524,"R74Free/rest/283.png":1525,"R74Free/rest/284.png":1526,"R74Free/rest/285.png":1527,"R74Free/rest/286.png":1528,"R74Free/rest/287.png":1529,"R74Free/rest/288.png":1530,"R74Free/rest/289.png":1531,"R74Free/rest/290.png":1532,"R74Free/rest/291.png":1533,"R74Free/rest/292.png":1534,"R74Free/rest/293.png":1535,"R74Free/rest/294.png":1536,"R74Free/rest/295.png":1537,"R74Free/rest/296.png":1538,"R74Free/rest/297.png":1539,"R74Free/rest/298.png":1540,"R74Free/rest/299.png":1541,"R74Free/rest/300.png":1542,"R74Free/rest/301.png":1543,"R74Free/rest/302.png":1544,"R74Free/rest/303.png":1545,"R74Free/rest/304.png":1546,"R74Free/rest/305.png":1547,"R74Free/rest/306.png":1548,"R74Free/rest/307.png":1549,"R74Free/rest/308.png":1550,"R74Free/rest/309.png":1551,"R74Free/rest/310.png":1552,"R74Free/rest/311.png":1553,"R74Free/rest/312.png":1554,"R74Free/rest/313.png":1555,"R74Free/rest/314.png":1556,"R74Free/rest/315.png":1557,"R74Free/rest/316.png":1558,"R74Free/rest/317.png":1559,"R74Free/rest/318.png":1560,"R74Free/rest/319.png":1561,"R74Free/rest/320.png":1562,"R74Free/rest/321.png":1563,"R74Free/rest/322.png":1564,"R74Free/rest/323.png":1565,"R74Free/rest/324.png":1566,"R74Free/rest/325.png":1567,"R74Free/rest/326.png":1568,"R74Free/rest/327.png":1569,"R74Free/rest/328.png":1570,"R74Free/rest/329.png":1571,"R74Free/rest/330.png":1572,"R74Free/rest/331.png":1573,"R74Free/rest/332.png":1574,"R74Free/rest/333.png":1575,"R74Free/rest/334.png":1576,"R74Free/rest/335.png":1577,"R74Free/rest/336.png":1578,"R74Free/rest/337.png":1579,"R74Free/rest/338.png":1580,"R74Free/rest/339.png":1581,"R74Free/rest/340.png":1582,"R74Free/rest/341.png":1583,"R74Free/rest/342.png":1584,"R74Free/rest/343.png":1585,"R74Free/rest/344.png":1586,"R74Free/rest/345.png":1587,"R74Free/rest/346.png":1588,"R74Free/rest/347.png":1589,"R74Free/rest/348.png":1590,"R74Free/rest/349.png":1591,"R74Free/rest/350.png":1592,"R74Free/rest/351.png":1593,"R74Free/rest/352.png":1594,"R74Free/rest/353.png":1595,"R74Free/rest/354.png":1596,"R74Free/rest/355.png":1597,"R74Free/rest/356.png":1598,"R74Free/rest/357.png":1599,"R74Free/rest/358.png":1600,"R74Free/rest/359.png":1601,"R74Open/frames/000.png":1602,"R74Open/frames/001.png":1603,"R74Open/frames/002.png":1604,"R74Open/frames/003.png":1605,"R74Open/frames/004.png":1606,"R74Open/frames/005.png":1607,"R74Open/frames/006.png":1608,"R74Open/frames/007.png":1609,"R74Open/frames/008.png":1610,"R74Open/frames/009.png":1611,"R74Open/frames/010.png":1612,"R74Open/frames/011.png":1613,"R74Open/frames/012.png":1614,"R74Open/frames/013.png":1615,"R74Open/frames/014.png":1616,"R74Open/frames/015.png":1617,"R74Open/frames/016.png":1618,"R74Open/frames/017.png":1619,"R74Open/frames/018.png":1620,"R74Open/frames/019.png":1621,"R74Open/frames/020.png":1622,"R74Open/frames/021.png":1623,"R74Open/frames/022.png":1624,"R74Open/frames/023.png":1625,"R74Open/frames/024.png":1626,"R74Open/frames/025.png":1627,"R74Open/frames/026.png":1628,"R74Open/frames/027.png":1629,"R74Open/frames/028.png":1630,"R74Open/frames/029.png":1631,"R74Open/frames/030.png":1632,"R74Open/frames/031.png":1633,"R74Open/frames/032.png":1634,"R74Open/frames/033.png":1635,"R74Open/frames/034.png":1636,"R74Open/frames/035.png":1637,"R74Open/frames/036.png":1638,"R74Open/frames/037.png":1639,"R74Open/frames/038.png":1640,"R74Open/frames/039.png":1641,"R74Open/frames/040.png":1642,"R74Open/frames/041.png":1643,"R74Open/frames/042.png":1644,"R74Open/frames/043.png":1645,"R74Open/frames/044.png":1646,"R74Open/frames/045.png":1647,"R74Open/frames/046.png":1648,"R74Open/frames/047.png":1649,"R74Open/frames/048.png":1650,"R74Open/frames/049.png":1651,"R74Open/frames/050.png":1652,"R74Open/frames/051.png":1653,"R74Open/frames/052.png":1654,"R74Open/frames/053.png":1655,"R74Open/frames/054.png":1656,"R74Open/frames/055.png":1657,"R74Open/frames/056.png":1658,"R74Open/frames/057.png":1659,"R74Open/frames/058.png":1660,"R74Open/frames/059.png":1661,"R74Open/frames/060.png":1662,"R74Open/frames/061.png":1663,"R74Open/frames/062.png":1664,"R74Open/frames/063.png":1665,"R74Open/frames/064.png":1666,"R74Open/frames/065.png":1667,"R74Open/frames/066.png":1668,"R74Open/frames/067.png":1669,"R74Open/frames/068.png":1670,"R74Open/frames/069.png":1671,"R74Open/frames/070.png":1672,"R74Open/frames/071.png":1673,"R74Open/frames/072.png":1674,"R74Open/frames/073.png":1675,"R74Open/frames/074.png":1676,"R74Open/frames/075.png":1677,"R74Open/frames/076.png":1678,"R74Open/frames/077.png":1679,"R74Open/frames/078.png":1680,"R74Open/frames/079.png":1681,"R74Open/frames/080.png":1682,"R74Open/frames/081.png":1683,"R74Open/frames/082.png":1684,"R74Open/frames/083.png":1685,"R74Open/frames/084.png":1686,"R74Open/frames/085.png":1687,"R74Open/frames/086.png":1688,"R74Open/frames/087.png":1689,"R74Open/frames/088.png":1690,"R74Open/frames/089.png":1691,"R74Open/frames/090.png":1692,"R74Open/frames/091.png":1693,"R74Open/frames/092.png":1694,"R74Open/frames/093.png":1695,"R74Open/frames/094.png":1696,"R74Open/frames/095.png":1697,"R74Open/frames/096.png":1698,"R74Open/frames/097.png":1699,"R74Open/frames/098.png":1700,"R74Open/frames/099.png":1701,"R74Open/frames/100.png":1702,"R74Open/frames/101.png":1703,"R74Open/frames/102.png":1704,"R74Open/frames/103.png":1705,"R74Open/frames/104.png":1706,"R74Open/frames/105.png":1707,"R74Open/frames/106.png":1708,"R74Open/frames/107.png":1709,"R74Open/frames/108.png":1710,"R74Open/frames/109.png":1711,"R74Open/frames/110.png":1712,"R74Open/frames/111.png":1713,"R74Open/frames/112.png":1714,"R74Open/frames/113.png":1715,"R74Open/frames/114.png":1716,"R74Open/frames/115.png":1717,"R74Open/frames/116.png":1718,"R74Open/frames/117.png":1719,"R74Open/frames/118.png":1720,"R74Open/frames/119.png":1721,"R74Ready/frames/000.png":1722,"R74Ready/frames/001.png":1723,"R74Ready/frames/002.png":1724,"R74Ready/frames/003.png":1725,"R74Ready/frames/004.png":1726,"R74Ready/frames/005.png":1727,"R74Ready/frames/006.png":1728,"R74Ready/frames/007.png":1729,"R74Ready/frames/008.png":1730,"R74Ready/frames/009.png":1731,"R74Ready/frames/010.png":1732,"R74Ready/frames/011.png":1733,"R74Ready/frames/012.png":1734,"R74Ready/frames/013.png":1735,"R74Ready/frames/014.png":1736,"R74Ready/frames/015.png":1737,"R74Ready/frames/016.png":1738,"R74Ready/frames/017.png":1739,"R74Ready/frames/018.png":1740,"R74Ready/frames/019.png":1741,"R74Ready/frames/020.png":1742,"R74Ready/frames/021.png":1743,"R74Ready/frames/022.png":1744,"R74Ready/frames/023.png":1745,"R74Ready/frames/024.png":1746,"R74Ready/frames/025.png":1747,"R74Ready/frames/026.png":1748,"R74Ready/frames/027.png":1749,"R74Ready/frames/028.png":1750,"R74Ready/frames/029.png":1751,"R74Ready/frames/030.png":1752,"R74Ready/frames/031.png":1753,"R74Ready/frames/032.png":1754,"R74Ready/frames/033.png":1755,"R74Ready/frames/034.png":1756,"R74Ready/frames/035.png":1757,"R74Ready/frames/036.png":1758,"R74Ready/frames/037.png":1759,"R74Ready/frames/038.png":1760,"R74Ready/frames/039.png":1761,"R74Ready/frames/040.png":1762,"R74Ready/frames/041.png":1763,"R74Ready/frames/042.png":1764,"R74Shoulder/start/000.png":1765,"R74Shoulder/start/001.png":1766,"R74Shoulder/start/002.png":1767,"R74Shoulder/start/003.png":1768,"R74Shoulder/start/004.png":1769,"R74Shoulder/start/005.png":1770,"R74Shoulder/start/006.png":1771,"R74Shoulder/start/007.png":1772,"R74Shoulder/start/008.png":1773,"R74Shoulder/start/009.png":1774,"R74Shoulder/start/010.png":1775,"R74Shoulder/start/011.png":1776,"R74Shoulder/start/012.png":1777,"R74Shoulder/start/013.png":1778,"R74Shoulder/start/014.png":1779,"R74Shoulder/start/015.png":1780,"R74Shoulder/start/016.png":1781,"R74Shoulder/start/017.png":1782,"R74Shoulder/start/018.png":1783,"R74Shoulder/start/019.png":1784,"R74Shoulder/start/020.png":1785,"R74Shoulder/start/021.png":1786,"R74Shoulder/start/022.png":1787,"R74Shoulder/start/023.png":1788,"R74Shoulder/start/024.png":1789,"R74Shoulder/start/025.png":1790,"R74Shoulder/start/026.png":1791,"R74Shoulder/start/027.png":1792,"R74Shoulder/start/028.png":1793,"R74Shoulder/start/029.png":1794,"R74Shoulder/start/030.png":1795,"R74Shoulder/start/031.png":1796,"R74Shoulder/start/032.png":1797,"R74Shoulder/start/033.png":1798,"R74Shoulder/start/034.png":1799,"R74Shoulder/start/035.png":1800,"R74Shoulder/start/036.png":1801,"R74Shoulder/start/037.png":1802,"R74Shoulder/start/038.png":1803,"R74Shoulder/start/039.png":1804,"R74Shoulder/start/040.png":1805,"R74Shoulder/start/041.png":1806,"R74Shoulder/start/042.png":1807,"R74Shoulder/start/043.png":1808,"R74Shoulder/start/044.png":1809,"R74Shoulder/start/045.png":1810,"R74Shoulder/start/046.png":1811,"R74Shoulder/start/047.png":1812,"R74Shoulder/start/048.png":1813,"R74Shoulder/start/049.png":1814,"R74Shoulder/start/050.png":1815,"R74Shoulder/start/051.png":1816,"R74Shoulder/start/052.png":1817,"R74Shoulder/start/053.png":1818,"R74Shoulder/start/054.png":1819,"R74Shoulder/start/055.png":1820,"R74Shoulder/start/056.png":1821,"R74Shoulder/start/057.png":1822,"R74Shoulder/start/058.png":1823,"R74Shoulder/start/059.png":1824,"R74Shoulder/stop/000.png":1825,"R74Shoulder/stop/001.png":1826,"R74Shoulder/stop/002.png":1827,"R74Shoulder/stop/003.png":1828,"R74Shoulder/stop/004.png":1829,"R74Shoulder/stop/005.png":1830,"R74Shoulder/stop/006.png":1831,"R74Shoulder/stop/007.png":1832,"R74Shoulder/stop/008.png":1833,"R74Shoulder/stop/009.png":1834,"R74Shoulder/stop/010.png":1835,"R74Shoulder/stop/011.png":1836,"R74Shoulder/stop/012.png":1837,"R74Shoulder/stop/013.png":1838,"R74Shoulder/stop/014.png":1839,"R74Shoulder/stop/015.png":1840,"R74Shoulder/stop/016.png":1841,"R74Shoulder/stop/017.png":1842,"R74Shoulder/stop/018.png":1843,"R74Shoulder/stop/019.png":1844,"R74Shoulder/stop/020.png":1845,"R74Shoulder/stop/021.png":1846,"R74Shoulder/stop/022.png":1847,"R74Shoulder/stop/023.png":1848,"R74Shoulder/stop/024.png":1849,"R74Shoulder/stop/025.png":1850,"R74Shoulder/stop/026.png":1851,"R74Shoulder/stop/027.png":1852,"R74Shoulder/stop/028.png":1853,"R74Shoulder/stop/029.png":1854,"R74Shoulder/stop/030.png":1855,"R74Shoulder/stop/031.png":1856,"R74Shoulder/stop/032.png":1857,"R74Shoulder/stop/033.png":1858,"R74Shoulder/stop/034.png":1859,"R74Shoulder/stop/035.png":1860,"R74Shoulder/stop/036.png":1861,"R74Shoulder/stop/037.png":1862,"R74Shoulder/stop/038.png":1863,"R74Shoulder/stop/039.png":1864,"R74Shoulder/stop/040.png":1865,"R74Shoulder/stop/041.png":1866,"R74Shoulder/stop/042.png":1867,"R74Shoulder/stop/043.png":1868,"R74Shoulder/stop/044.png":1869,"R74Shoulder/stop/045.png":1870,"R74Shoulder/stop/046.png":1871,"R74Shoulder/stop/047.png":1872,"R74Shoulder/stop/048.png":1873,"R74Shoulder/stop/049.png":1874,"R74Shoulder/stop/050.png":1875,"R74Shoulder/stop/051.png":1876,"R74Shoulder/stop/052.png":1877,"R74Shoulder/stop/053.png":1878,"R74Shoulder/stop/054.png":1879,"R74Shoulder/stop/055.png":1880,"R74Shoulder/stop/056.png":1881,"R74Shoulder/stop/057.png":1882,"R74Shoulder/stop/058.png":1883,"R74Shoulder/stop/059.png":1884}
+const cache=new Map()
+function fetchImage(url){
+ const key=url.startsWith('../')?url.slice(3):'R74/'+url
+ const id=frameIndex[key]
+ if(id===undefined)return {ready:false,bad:true}
+ const page=id>>4
+ let rec=cache.get(page)
+ if(rec)cache.delete(page)
+ else{
+  const im=new Image()
+  rec={im,ready:false,bad:false}
+  im.decoding='async'
+  im.onload=()=>{rec.ready=true}
+  im.onerror=()=>{rec.bad=true}
+  im.src=page+'.webp'
+ }
+ cache.set(page,rec)
+ if(cache.size>14)cache.delete(cache.keys().next().value)
+ return {ready:rec.ready,bad:rec.bad,im:{sheet:rec.im,id}}
+}
+function warm(){
+ const future={...s}
+ for(let i=0;i<28;i++){advance(future,true);fetchImage(pose(future))}
+}
+function message(t,ms=1400){clearTimeout(hintTimer);$('message').textContent=t;hintTimer=setTimeout(()=>$('message').textContent='',ms)}
+function currentTitle(){
+ let title=cycles[s.phase]
+ if(s.mode==='closed'&&s.phase==='idle')title='扶傘待機'
+ if(s.mode==='closed'&&s.phase==='walk')title='斜提步行'
+ return (progressLabels[s.phase]?'千機傘':names[s.mode])+'　·　'+title
+}
+function labels(){
+ $('state').textContent=currentTitle()
+ $('after').textContent=s.combo&&!progressLabels[s.phase]?(s.mode==='open'?'　準備收傘':'　準備開傘'):(held&&progressLabels[s.phase]?'　完成後繼續走':'')
+ $('free').classList.toggle('on',s.mode==='free')
+ $('armed').classList.toggle('on',s.mode!=='free')
+ $('verb').textContent=progressLabels[s.phase]||(s.mode==='free'?'持傘':s.mode==='open'?'收傘':'開傘')
+ $('action').classList.toggle('on',s.combo)
+ $('slow').classList.toggle('on',slow||keySlow)
+ $('left').classList.toggle('down',held===-1)
+ $('right').classList.toggle('down',held===1)
+ $('bg').textContent=plain?'夜間參道':'素色背景'
+ $('shade').hidden=plain
+ $('audio').textContent=muted?'音效關':'音效開'
+ $('pause').textContent=paused?'繼續':'暫停'
+ $('size').textContent='比例 '+[100,115,75][zoom]+'%'
+ let prog=0
+ if(s.phase==='ready')prog=s.i/(readyN+314)
+ if(s.phase==='opening')prog=(s.i+readyN-1)/(readyN+314)
+ if(s.phase==='closing')prog=(s.i+8)/(187+readyN)
+ if(s.phase==='unready')prog=(188+s.i)/(187+readyN)
+ $('progress').style.transform='scaleX('+Math.min(1,prog)+')'
+}
+function syncSound(force=false){
+ let time=s.phase==='opening'?s.i/30:s.phase==='closing'?(405+s.i)/30:-1
+ if(time<0||muted||paused||failed||document.hidden){if(!sound.paused)sound.pause();return}
+ sound.playbackRate=(keySlow||slow) ? .5 : 1
+ if(force||sound.paused||Math.abs(sound.currentTime-time)>.075)sound.currentTime=time
+ if(sound.paused)sound.play().catch(()=>{})
+}
+function activate(){
+ if(muted||sound.dataset.enabled)return
+ sound.dataset.enabled=1;sound.volume=0
+ sound.play().then(()=>{sound.pause();sound.volume=1;syncSound(true)}).catch(()=>{sound.volume=1;delete sound.dataset.enabled})
+}
+let cam=0,elapsed=0,bank=0,shown='',last=0,loading=0
+const scales=[.615,.707,.46125]
+function paint(im){
+ const z=scales[zoom]
+ let pos=z*s.world,limit=Math.max(30,Math.min(195,450*canvas.clientWidth/canvas.clientHeight-395*z-28))
+ cam=Math.max(pos-limit,Math.min(cam,pos+limit))
+ const x=Math.round(800+pos-cam),y=base
+ scene(cam,elapsed,plain)
+ oval(x-4,y+2,118*z,11*z,'#100d1ca0');oval(x-3,y,86*z,6*z,'#1008188c')
+ g.imageSmoothingEnabled=false
+ const scale=z/.4157986111111111; g.drawImage(im.sheet,312*(im.id%4),410*((im.id>>2)%4),312,410,Math.round(x-154.96354*scale),Math.round(y-403.37847*scale),Math.round(312*scale),Math.round(410*scale))
+ g.imageSmoothingEnabled=true
+}
+function step(dt){
+ const speed=(slow||keySlow) ? .5 : 1
+ let moved=false
+ if(!paused&&started){
+  elapsed+=dt*speed
+  bank=Math.min(.18,bank+dt*speed)
+  while(bank+1e-8>=1/(30*rate(s))){
+   const dtFrame=1/(30*rate(s))
+   const next={...s}
+   advance(next,true)
+   const r=fetchImage(pose(next))
+   if(!r.ready){bank=Math.min(bank,dtFrame);if(r.bad)fail(pose(next));break}
+   advance(s);bank-=dtFrame;moved=true
+  }
+ }
+ const p=pose(s),r=fetchImage(p)
+ if(r.bad)fail(p)
+ if(r.ready){
+  if(!started){started=true;$('notice').hidden=true;labels()}
+  if(!paused||p!==shown||moved)paint(r.im)
+  if(p!==shown||moved){shown=p;labels();syncSound()}
+ }
+ warm()
+}
+function fail(path){
+ if(failed)return
+ failed=true;paused=true;sound.pause()
+ $('noticeText').textContent='無法載入 '+path+'，請檢查網路並重新整理。';$('notice').hidden=false
+}
+function raf(now){
+ if(!document.hidden)step(last?Math.min(.12,(now-last)/1000):0)
+ last=now;requestAnimationFrame(raf)
+}
+function motion(dir){
+ if(paused||failed)return
+ activate()
+ held=dir
+ if(dir&&s.phase==='idle'&&!s.combo)queued=dir
+ if(dir&&s.phase==='stop'&&!s.combo)queued=dir
+ labels();warm()
+}
+function select(mode,reset=false){
+ if(!reset&&(s.mode===mode||mode==='closed'&&s.mode==='open'))return
+ const world=reset?0:s.world
+ if(reset){cam=0;slow=false;keySlow=false;paused=false;$('notice').hidden=true}
+ sound.pause();s=fresh(mode);s.world=world
+ shown='';bank=0;if(reset)held=0;queued=0;labels();warm()
+}
+function command(id){
+ if(failed)return
+ activate()
+ if(id==='reset'){select('closed',true);message('已回到扶傘待機');return}
+ if(id==='pause'){paused=!paused;bank=0;held=0;queued=0;$('noticeText').textContent='已暫停';$('resume').hidden=false;$('notice').hidden=!paused;syncSound(true)}
+ else if(id==='full'){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen().catch(()=>message('請使用瀏覽器全螢幕功能'))}
+ else if(id==='audio'){muted=!muted;syncSound(true)}
+ else if(id==='bg'){plain=!plain;shown=''}
+ else if(id==='size'){let old=scales[zoom];zoom=(zoom+1)%3;cam+=(scales[zoom]-old)*s.world;shown=''}
+ else if(id==='slow'){slow=!slow;syncSound(true)}
+ else if(paused)return
+ else if(id==='free'||id==='armed')select(id==='free'?'free':'closed')
+ else if(id==='action'){
+  if(s.mode==='free'){select('closed');message('已持傘，再按空白鍵開傘')}
+  else if(s.combo){if(progressLabels[s.phase])message('動作進行中');else{s.combo=false;message('已取消')}}
+  else{s.combo=true;queued=0;s.home=0}
+ }
+ labels();warm()
+}
+const keys=new Map()
+const directions={KeyA:-1,ArrowLeft:-1,KeyD:1,ArrowRight:1}
+const events={Space:'action',Digit1:'free',Digit2:'armed',KeyR:'reset',KeyP:'pause'}
+function key(e,down){
+ const k=e.code
+ if(!(k in events||k in directions||k.startsWith('Shift'))||e.ctrlKey||e.metaKey||e.altKey)return
+ e.preventDefault()
+ if(e.repeat)return
+ if(k in directions){
+  if(down)keys.set(k,directions[k]);else keys.delete(k)
+  motion([...keys.values()].pop()||0)
+ }else if(k.startsWith('Shift')){keySlow=down;labels();syncSound(true)}
+ else if(down){if(events[k]==='reset')keys.clear();command(events[k])}
+}
+window.addEventListener('keydown',e=>key(e,true))
+window.addEventListener('keyup',e=>key(e,false))
+function releaseAll(){keys.clear();held=0;queued=0;keySlow=false;labels()}
+window.addEventListener('resize',()=>{shown=''})
+window.addEventListener('blur',releaseAll)
+document.addEventListener('visibilitychange',()=>{last=0;releaseAll();syncSound(true)})
+for(const b of document.querySelectorAll('button')){
+ if(['left','right'].includes(b.id)){
+  b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);motion(b.id==='left'?-1:1)}
+  b.onlostpointercapture=()=>motion(0)
+  b.oncontextmenu=e=>e.preventDefault()
+ }else b.onclick=()=>command(b.id==='resume'?'pause':b.id)
+}
+labels();step(0);requestAnimationFrame(raf)
+
+</script>
+</body></html>
