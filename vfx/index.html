@@ -281,7 +281,7 @@ function graphLab(){
  let mode='v',key='mask',page='view',pick=110*158+80,crop=false,wide=false,activeCode,paintState,eyeX=640,eyeY=212
  const grid=Uint8Array.from(atob(demo.grid),c=>c.charCodeAt(0))
  const source=new Image()
- source.onload=()=>paint()
+ source.onload=source.onerror=()=>paint()
  source.src=demo.img.clean
  const names=['背景','腿與靴子','千機傘','握傘手','骨盆與裙襬','腰帶','胸口','頸部','頭部','左臂','右臂','左袖','右袖','左馬尾','右馬尾','左髮飾','右髮飾']
  const part=id=>names[id]||(id===40?'傘飾':id>=41?'符紙 '+(id-40):'流蘇 '+(id-29))
@@ -442,7 +442,7 @@ function graphLab(){
  }
  function paint(){
   const c=get('.sgInspect')
-  if(!c||!c.isConnected||!source.naturalWidth)return
+  if(!c||!c.isConnected)return
   const w=c.width=Math.max(1,Math.round(c.clientWidth*2)),h=c.height=Math.max(1,Math.round(c.clientHeight*2)),ctx=c.getContext('2d')
   const type=info(key)[5],eyes=type==='eyes',x=pick%158*8,y=1254-Math.floor(pick/158)*8
   const k=eyes?Math.min(w/338,h/206):crop?Math.min(w/480,h/358):Math.min(w/740,h/1290)
@@ -453,10 +453,15 @@ function graphLab(){
   ctx.imageSmoothingEnabled=!crop
   const isData=['mask','weights','eyes','alpha'].includes(type)
   const map=isData?picture(type):null
-  if(!map||eyes){
+  const loaded=source.complete&&source.naturalWidth>0
+  if((!map||eyes)&&loaded){
    ctx.globalAlpha=eyes ? .72 : 1;ctx.drawImage(source,0,0);ctx.globalAlpha=1
   }
   if(map)ctx.drawImage(map,0,0)
+  if(!loaded&&(!map||eyes)){
+   get('.sgKey').textContent=source.complete?'底圖無法載入，請重新整理。':'正在載入角色底圖…'
+   if(!map)return
+  }
   if(type==='grid'){
    ctx.beginPath()
    for(let i=0;i<158*158;i++){
@@ -469,6 +474,8 @@ function graphLab(){
   {
    ctx.beginPath();ctx.arc(eyes?eyeX+.5:x,eyes?eyeY+.5:y,13/k,0,Math.PI*2);ctx.lineWidth=7/k;ctx.strokeStyle='#091723';ctx.stroke();ctx.lineWidth=3/k;ctx.strokeStyle='#fff';ctx.stroke()
   }
+  if(eyes&&!loaded)return
+  if(!isData)get('.sgKey').textContent=type==='grid'?'線框間距約 8 個原圖像素。':'去尾底圖，保留原圖的 UV 對應。'
   if(!map&&isData)get('.sgKey').textContent='遮罩載入中…'
   else if(graphApprox&&map&&!eyes)get('.sgKey').textContent='相容模式，依 8 px 網格重建示意。'
   else if(map)get('.sgKey').textContent=({mask:'Mask 的 R 存主部位 ID，顏色為辨識用。',weights:'深藍到金黃代表鄰區總權重從 0% 到 100%。',eyes:'薄荷綠標出眨眼遮罩，範圍外保留原畫。',alpha:'白色代表不透明，深色代表透明。'})[type]
