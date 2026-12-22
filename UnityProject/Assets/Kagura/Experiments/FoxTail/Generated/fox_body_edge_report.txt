@@ -1,0 +1,4 @@
+# body_clean_v001 + F01 outline (generated)
+restored F01 outline texels: 15351 (head band y < 300: 4869)
+empty texels given F01 RGB (alpha 0): 2746
+rule: within 2 px of the body, more than 4 px from the removed old-tail area; F01 samples only

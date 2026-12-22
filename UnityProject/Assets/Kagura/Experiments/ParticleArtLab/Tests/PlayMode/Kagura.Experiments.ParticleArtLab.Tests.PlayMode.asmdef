@@ -1,0 +1,14 @@
+{
+    "name": "Kagura.Experiments.ParticleArtLab.Tests.PlayMode",
+    "references": [
+        "Kagura.Experiments.ParticleArtLab",
+        "Kagura.Experiments.ToriiPass",
+        "Unity.InputSystem",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

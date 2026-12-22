@@ -1,0 +1,8 @@
+{
+    "name": "Kagura.Experiments.ParticleArtLab.Fog",
+    "rootNamespace": "Kagura.Experiments.ParticleArtLab.Fog",
+    "references": [
+        "Kagura.Experiments.ParticleArtLab"
+    ],
+    "autoReferenced": false
+}

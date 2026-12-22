@@ -1,0 +1,76 @@
+{
+  "asset_id": "zone_a_v001",
+  "approved": true,
+  "canvas": [
+    1632,
+    918
+  ],
+  "origin": "top-left",
+  "source": "ArtSource/Environment/shrine_vfx_refs_v001/A.png",
+  "source_sha256": "54e5c6b56a53abac65bb6ba011e0e46c47e3437fe0f09cbf3af4b00c4c4bb597",
+  "original": "Evidence/Codex/T05/shrine_vfx_refs_v001/A_raw.png",
+  "original_sha256": "729cee1a269286c5244a1c9402818231fe6dfc00d68d8132bbe53bd8bae0fd70",
+  "original_prompt": "Evidence/Codex/T05/shrine_vfx_refs_v001/A_prompt.txt",
+  "layers": [
+    {
+      "file": "zonea_l00_back_v001.png",
+      "sort_order": 0,
+      "position_px": [
+        0,
+        0
+      ],
+      "expected_size": [
+        1632,
+        918
+      ],
+      "opaque": true
+    },
+    {
+      "file": "zonea_l20_front_v001.png",
+      "sort_order": 20,
+      "position_px": [
+        0,
+        0
+      ],
+      "expected_size": [
+        1632,
+        918
+      ]
+    }
+  ],
+  "character_sort_order": 10,
+  "ground_y": 747,
+  "anchors": "anchors_A.json",
+  "view": "view.png",
+  "review_only": [
+    "review.png"
+  ],
+  "files_sha256": {
+    "anchors_A.json": "d9ecf42fe65650ca73a912e5d32059e856f5966a799bb3fe336b0c6f37845019",
+    "canopy_points.csv": "20f589464cbbe54f1a2ffada2c0963ac6bdacbcf29f1f9af070d7b4c67e7e534",
+    "layers.json": "d0392045f144a46338786bc6d441116e9ccdf74f7bc02209eba2a25c4ab86b93",
+    "mask_canopy.png": "e61fd6032410a4ba8584c28e18363486fff405d76d83519b34a97b70c60e65ba",
+    "mask_eave.png": "9c507d2fbe79c6160bb7e0668b675a094dbb315df136294c3f91b82339ec6610",
+    "mask_ground.png": "e89ea63e84d935e47d992fada5880de0d09110d4310620430e7ff833af5363a9",
+    "mask_shelter.png": "b45de206fe504ddcf932e34ae1e864c1c14500c0343b08fc34711aaeda9af2ed",
+    "mask_steps.png": "02f9f32803b64244e992a745291242acb551c7ff592374bf291ef32bc6f85c43",
+    "mask_wet.png": "3024028502e580fc6aced42140824d4ad4829481bf03b33bca11681bf5c2f242",
+    "review.png": "ef472c3032ddae056d4ff99d1f69b60599dda8126b5784573c00cd5e3b2f23e6",
+    "steps.csv": "f96b6743aa8f181d6a05ae4df2da2c43e69597a1e0205469728b12c8324cf103",
+    "view.png": "f45bad04b458bee02c6dd40b131ee86d3648987391d8b2bb84b2cb340dc5b300",
+    "zonea_l00_back_v001.png": "54e5c6b56a53abac65bb6ba011e0e46c47e3437fe0f09cbf3af4b00c4c4bb597",
+    "zonea_l20_front_v001.png": "1c77f4cf1f3f66c1184dfcc5d705ed59286fd3df68c869462fd834433f282600",
+    "HANDOFF.md": "9f4adbfe76ea3ff04a21c7ea98b24b31e554a7ef40d1f039a82edf560bc577bb"
+  },
+  "approval": {
+    "approved_at": "2026-12-17",
+    "approved_by": "user",
+    "quote": "OK 可以",
+    "context": "Review of zones A and B v001 static scenes",
+    "source_manifest": "ArtSource/Environment/zone_A_v001/manifest.json",
+    "source_manifest_sha256": "aae4386080605b48d86bf17d1f17874959bf324a6aadbe22381a35ca7bd49482"
+  },
+  "approval_scope": "Static scene package only. The anchor export retains its candidate flag.",
+  "front_start_y": 769,
+  "ground_back_y_estimate": 728
+}

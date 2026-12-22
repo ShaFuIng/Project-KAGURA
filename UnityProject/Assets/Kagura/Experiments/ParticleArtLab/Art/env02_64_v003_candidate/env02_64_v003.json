@@ -1,0 +1,499 @@
+{
+  "asset_id": "env02_64_v003",
+  "source": "ArtSource/VFX/env02_leaves_v003/input64.png",
+  "source_sha256": "3b41f581611575cbdd9fae81c9b0452215f3364a705f4d22d977879a1896c1fd",
+  "method": "particle_cut",
+  "cut_mode": "grid",
+  "particle_kind": "leaf_fragment",
+  "frame_size": [
+    64,
+    64
+  ],
+  "fps": null,
+  "loop": false,
+  "frame_files": [
+    "env02_64_v003_f001.png",
+    "env02_64_v003_f002.png",
+    "env02_64_v003_f003.png",
+    "env02_64_v003_f004.png",
+    "env02_64_v003_f005.png",
+    "env02_64_v003_f006.png",
+    "env02_64_v003_f007.png",
+    "env02_64_v003_f008.png"
+  ],
+  "pivot_px": [
+    32,
+    32
+  ],
+  "pixels_per_unit": 100,
+  "approved": false,
+  "notes": "v002 palette revision on 03/05/06/07. Local tip repair on 03/06. Static independent variants.",
+  "sheet_file": "env02_64_v003_sheet.png",
+  "sheet_grid_cols_rows": [
+    4,
+    2
+  ],
+  "padding_px": 2,
+  "scale": 1,
+  "key_rgb": null,
+  "key_tolerance": 0,
+  "merge_gap_px": 0,
+  "min_area_px": 12,
+  "unity_import": {
+    "texture_type": "Sprite (2D and UI)",
+    "sprite_mode": "Multiple",
+    "filter": "Point",
+    "mipmaps": false,
+    "compression": "None",
+    "alpha_is_transparency": true
+  },
+  "frames": [
+    {
+      "source_bbox_xyxy_top_left": [
+        7,
+        9,
+        56,
+        54
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        49,
+        45
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        73,
+        11,
+        119,
+        52
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        46,
+        41
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        131,
+        22,
+        189,
+        42
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        58,
+        20
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        198,
+        10,
+        249,
+        53
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        51,
+        43
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        9,
+        73,
+        55,
+        118
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        46,
+        45
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        73,
+        74,
+        119,
+        118
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        46,
+        44
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        133,
+        70,
+        187,
+        121
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        54,
+        51
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        198,
+        75,
+        249,
+        116
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        51,
+        41
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    }
+  ],
+  "original": {
+    "file": "ArtSource/Approved/VFX/env02_leaves_v001/px64/env02_64_v001_sheet.png",
+    "sha256": "078571a6c8011a18a531cd7e34b1771f7847e55e67b21b1b0659850652c6a677"
+  },
+  "base_v002": {
+    "file": "ArtSource/VFX/env02_leaves_v002/px64/env02_64_v002_sheet.png",
+    "sha256": "374937f21ef58b117fed4a47f28dba7113bf59b6216a519e60427efc35f30721"
+  },
+  "colour_stats_v002_to_v003": [
+    {
+      "shape": 1,
+      "v002": {
+        "opaque": 1213,
+        "mean_rgb": [
+          92.69,
+          117.89,
+          82.33
+        ],
+        "luma": 109.961,
+        "mean_hsv_s": 0.3124,
+        "hue_deg": 102.52,
+        "peak": 178
+      },
+      "v003": {
+        "opaque": 1213,
+        "mean_rgb": [
+          92.69,
+          117.89,
+          82.33
+        ],
+        "luma": 109.961,
+        "mean_hsv_s": 0.3124,
+        "hue_deg": 102.52,
+        "peak": 178
+      },
+      "luma_ratio": 1.0,
+      "added_alpha": 0
+    },
+    {
+      "shape": 2,
+      "v002": {
+        "opaque": 870,
+        "mean_rgb": [
+          128.35,
+          109.5,
+          73.1
+        ],
+        "luma": 110.88,
+        "mean_hsv_s": 0.444,
+        "hue_deg": 39.52,
+        "peak": 166
+      },
+      "v003": {
+        "opaque": 870,
+        "mean_rgb": [
+          128.35,
+          109.5,
+          73.1
+        ],
+        "luma": 110.88,
+        "mean_hsv_s": 0.444,
+        "hue_deg": 39.52,
+        "peak": 166
+      },
+      "luma_ratio": 1.0,
+      "added_alpha": 0
+    },
+    {
+      "shape": 3,
+      "v002": {
+        "opaque": 712,
+        "mean_rgb": [
+          80.54,
+          107.84,
+          104.33
+        ],
+        "luma": 101.779,
+        "mean_hsv_s": 0.2616,
+        "hue_deg": 172.3,
+        "peak": 158
+      },
+      "v003": {
+        "opaque": 770,
+        "mean_rgb": [
+          96.48,
+          106.65,
+          72.7
+        ],
+        "luma": 102.039,
+        "mean_hsv_s": 0.3378,
+        "hue_deg": 77.97,
+        "peak": 185
+      },
+      "luma_ratio": 1.0026,
+      "added_alpha": 58
+    },
+    {
+      "shape": 4,
+      "v002": {
+        "opaque": 1066,
+        "mean_rgb": [
+          153.04,
+          140.75,
+          76.41
+        ],
+        "luma": 138.718,
+        "mean_hsv_s": 0.5124,
+        "hue_deg": 50.37,
+        "peak": 184
+      },
+      "v003": {
+        "opaque": 1066,
+        "mean_rgb": [
+          153.04,
+          140.75,
+          76.41
+        ],
+        "luma": 138.718,
+        "mean_hsv_s": 0.5124,
+        "hue_deg": 50.37,
+        "peak": 184
+      },
+      "luma_ratio": 1.0,
+      "added_alpha": 0
+    },
+    {
+      "shape": 5,
+      "v002": {
+        "opaque": 1217,
+        "mean_rgb": [
+          115.79,
+          79.83,
+          97.52
+        ],
+        "luma": 88.751,
+        "mean_hsv_s": 0.3177,
+        "hue_deg": 330.48,
+        "peak": 179
+      },
+      "v003": {
+        "opaque": 1217,
+        "mean_rgb": [
+          107.02,
+          85.03,
+          75.34
+        ],
+        "luma": 89.009,
+        "mean_hsv_s": 0.3024,
+        "hue_deg": 18.36,
+        "peak": 188
+      },
+      "luma_ratio": 1.0029,
+      "added_alpha": 0,
+      "petal_delta_deg": 42.36
+    },
+    {
+      "shape": 6,
+      "v002": {
+        "opaque": 686,
+        "mean_rgb": [
+          87.92,
+          114.33,
+          106.93
+        ],
+        "luma": 108.179,
+        "mean_hsv_s": 0.2402,
+        "hue_deg": 163.2,
+        "peak": 158
+      },
+      "v003": {
+        "opaque": 739,
+        "mean_rgb": [
+          93.68,
+          114.99,
+          81.04
+        ],
+        "luma": 108.006,
+        "mean_hsv_s": 0.3116,
+        "hue_deg": 97.65,
+        "peak": 189
+      },
+      "luma_ratio": 0.9984,
+      "added_alpha": 53
+    },
+    {
+      "shape": 7,
+      "v002": {
+        "opaque": 1093,
+        "mean_rgb": [
+          137.04,
+          73.61,
+          90.19
+        ],
+        "luma": 88.295,
+        "mean_hsv_s": 0.4672,
+        "hue_deg": 344.32,
+        "peak": 190
+      },
+      "v003": {
+        "opaque": 1093,
+        "mean_rgb": [
+          122.3,
+          80.7,
+          72.88
+        ],
+        "luma": 88.979,
+        "mean_hsv_s": 0.3857,
+        "hue_deg": 9.49,
+        "peak": 213
+      },
+      "luma_ratio": 1.0077,
+      "added_alpha": 0,
+      "petal_delta_deg": 33.49
+    },
+    {
+      "shape": 8,
+      "v002": {
+        "opaque": 863,
+        "mean_rgb": [
+          120.32,
+          122.15,
+          85.9
+        ],
+        "luma": 119.145,
+        "mean_hsv_s": 0.3164,
+        "hue_deg": 63.04,
+        "peak": 176
+      },
+      "v003": {
+        "opaque": 863,
+        "mean_rgb": [
+          120.32,
+          122.15,
+          85.9
+        ],
+        "luma": 119.145,
+        "mean_hsv_s": 0.3164,
+        "hue_deg": 63.04,
+        "peak": 176
+      },
+      "luma_ratio": 1.0,
+      "added_alpha": 0
+    }
+  ],
+  "files_sha256": {
+    "env02_64_v003_f001.png": "208a94bf4aa353ca43945eb82895b2094d1b5f1ce1254badccc51b3159b1ecfa",
+    "env02_64_v003_f002.png": "d1ca2c9cbb9f08bc0f66877881d9a5fa064039fe151f730d8d317eb125bc9641",
+    "env02_64_v003_f003.png": "cb42033ef04ce137eb7a205481bfb601c3810065ba9ea795b73d5b911a0d607c",
+    "env02_64_v003_f004.png": "e39b13ef1be63962968d801d7b0734631f6277ee9f7ede1e218fde574813836a",
+    "env02_64_v003_f005.png": "20e957319f4b4d76c9a2b030bd7f6b9d78c3d34c91bc4b756356344bc0a18091",
+    "env02_64_v003_f006.png": "f8c3fc45821c1bd57206b99b301a8817402f8a8f7f9ca827c97eb46b703b783b",
+    "env02_64_v003_f007.png": "606e0be92cd7c2f7246e5d047abd70f8669dcc131e951c3e55c1383bc07fde4f",
+    "env02_64_v003_f008.png": "a1bd641edc84dec90fa0bb4b6b0ca83c0731e0ca18e62161f1939590a0fadb20",
+    "env02_64_v003_sheet.png": "661f4f2307136a31c4808de5b6ea897fe9c35c1365504310acf01a44b1ba362a"
+  }
+}

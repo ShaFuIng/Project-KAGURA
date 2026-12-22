@@ -1,0 +1,143 @@
+{
+  "id": "C",
+  "name": "神樂廣場",
+  "approved": true,
+  "origin": "top-left",
+  "canvas": [
+    1632,
+    918
+  ],
+  "ground_x": [
+    0,
+    1631
+  ],
+  "ground_y": 747,
+  "character_foot_y": 747,
+  "suggested_x": [
+    405,
+    816,
+    1188
+  ],
+  "character_frame_px": 288,
+  "front_start_y": 772,
+  "emit": [
+    [
+      1028,
+      236
+    ],
+    [
+      1212,
+      140
+    ],
+    [
+      1404,
+      188
+    ],
+    [
+      1540,
+      308
+    ]
+  ],
+  "emit_file": "canopy_points.csv",
+  "emit_count": 1150,
+  "emit_kind": "env01_sakura_v001",
+  "drip": [
+    [
+      86,
+      344
+    ],
+    [
+      259,
+      351
+    ],
+    [
+      591,
+      350
+    ],
+    [
+      707,
+      348
+    ],
+    [
+      1434,
+      549
+    ],
+    [
+      1554,
+      549
+    ]
+  ],
+  "impact": [
+    [
+      557,
+      752
+    ],
+    [
+      938,
+      750
+    ],
+    [
+      1385,
+      748
+    ]
+  ],
+  "lights": [
+    [
+      176,
+      465
+    ],
+    [
+      638,
+      465
+    ],
+    [
+      1490,
+      590
+    ]
+  ],
+  "shelter": [
+    [
+      60,
+      301,
+      743,
+      625
+    ],
+    [
+      1418,
+      515,
+      1570,
+      639
+    ]
+  ],
+  "shelter_format": "approximate xyxy inclusive, midground only; use mask_shelter for pixel tests",
+  "masks": {
+    "canopy": "mask_canopy.png",
+    "drip": "mask_drip.png",
+    "eave": "mask_eave.png",
+    "ground": "mask_ground.png",
+    "shelter": "mask_shelter.png",
+    "wet": "mask_wet.png"
+  },
+  "mask_channel": "alpha 255 = active",
+  "provenance": {
+    "computed": [
+      "emit",
+      "drip",
+      "emit_count",
+      "front_start_y"
+    ],
+    "suggested": [
+      "suggested_x",
+      "character_frame_px",
+      "shelter",
+      "impact",
+      "lights"
+    ],
+    "layout": [
+      "ground_x",
+      "ground_y",
+      "character_foot_y"
+    ],
+    "notes": "Drip x chosen by eye, y sampled from traced eaves. Canopy and wet masks use color thresholds. No runtime measurements."
+  }
+}

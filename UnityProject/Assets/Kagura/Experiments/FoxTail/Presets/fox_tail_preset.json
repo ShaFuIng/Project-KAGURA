@@ -1,0 +1,148 @@
+{
+    "global": {
+        "masterAmplitude": 1.0,
+        "masterSpeed": 1.0,
+        "inPhase": false,
+        "breathFollow": 1.0,
+        "windFollow": 1.0,
+        "activeMoves": true,
+        "activeIntervalSec": 7.0,
+        "activeAmplitude": 9.0,
+        "rootFollow": 1.0,
+        "ensemble": true,
+        "ensembleSwayDeg": 0.800000011920929,
+        "ensembleGustDeg": 0.5,
+        "ensembleFan": 0.00800000037997961,
+        "ensembleSpreadDelay": 0.11999999731779099,
+        "ensembleTipLag": 0.2800000011920929,
+        "ensembleIndividual": 0.11999999731779099
+    },
+    "tails": [
+        {
+            "visible": true,
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "angle": 0.0,
+            "scale": 1.0,
+            "order": 5,
+            "amplitude": 7.0,
+            "speed": 0.2800000011920929,
+            "phase": 0.0,
+            "tipDelay": 0.2199999988079071
+        },
+        {
+            "visible": true,
+            "offset": {
+                "x": -56.96202087402344,
+                "y": -88.60797882080078
+            },
+            "angle": 4.5572404861450199,
+            "scale": 1.0,
+            "order": 5,
+            "amplitude": 7.0,
+            "speed": 0.2800000011920929,
+            "phase": 0.0,
+            "tipDelay": 0.2199999988079071
+        },
+        {
+            "visible": true,
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "angle": 0.0,
+            "scale": 1.0,
+            "order": 5,
+            "amplitude": 7.0,
+            "speed": 0.2800000011920929,
+            "phase": 0.0,
+            "tipDelay": 0.2199999988079071
+        },
+        {
+            "visible": true,
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "angle": 0.0,
+            "scale": 1.0,
+            "order": 5,
+            "amplitude": 7.0,
+            "speed": 0.2800000011920929,
+            "phase": 0.0,
+            "tipDelay": 0.2199999988079071
+        },
+        {
+            "visible": true,
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "angle": 0.0,
+            "scale": 1.0,
+            "order": 5,
+            "amplitude": 7.0,
+            "speed": 0.2800000011920929,
+            "phase": 0.0,
+            "tipDelay": 0.2199999988079071
+        },
+        {
+            "visible": true,
+            "offset": {
+                "x": 15.82317066192627,
+                "y": 15.82239818572998
+            },
+            "angle": 0.0,
+            "scale": 1.0,
+            "order": 5,
+            "amplitude": 7.0,
+            "speed": 0.2800000011920929,
+            "phase": 0.0,
+            "tipDelay": 0.2199999988079071
+        },
+        {
+            "visible": true,
+            "offset": {
+                "x": 69.62024688720703,
+                "y": -72.78519439697266
+            },
+            "angle": 0.0,
+            "scale": 1.0,
+            "order": 5,
+            "amplitude": 7.0,
+            "speed": 0.2800000011920929,
+            "phase": 0.0,
+            "tipDelay": 0.2199999988079071
+        },
+        {
+            "visible": true,
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "angle": 0.0,
+            "scale": 1.0,
+            "order": 5,
+            "amplitude": 7.0,
+            "speed": 0.2800000011920929,
+            "phase": 0.0,
+            "tipDelay": 0.2199999988079071
+        },
+        {
+            "visible": true,
+            "offset": {
+                "x": 94.93670654296875,
+                "y": 12.658613204956055
+            },
+            "angle": -34.177215576171878,
+            "scale": 1.0,
+            "order": 5,
+            "amplitude": 7.0,
+            "speed": 0.2800000011920929,
+            "phase": 0.0,
+            "tipDelay": 0.2199999988079071
+        }
+    ]
+}

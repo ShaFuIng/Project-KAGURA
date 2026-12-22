@@ -1,0 +1,15 @@
+{
+    "name": "Kagura.Experiments.ToriiPass.Tests.PlayMode",
+    "references": [
+        "Kagura.Experiments.ToriiPass",
+        "Kagura.Experiments.HiFiIdle",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Unity.InputSystem",
+        "Unity.InputSystem.TestFramework"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll", "DOTween.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

@@ -1,0 +1,12 @@
+{
+    "naturalBlink": true,
+    "blinkSpeed": 1,
+    "minInterval": 3.0,
+    "maxInterval": 7.0,
+    "doubleBlinkChance": 0.1986607164144516,
+    "spiritPlaybackSpeed": 0.65234375,
+    "headMotion": true,
+    "headMotionAmplitude": 1.0,
+    "shoulderMotion": true,
+    "shoulderMotionAmplitude": 1.0
+}

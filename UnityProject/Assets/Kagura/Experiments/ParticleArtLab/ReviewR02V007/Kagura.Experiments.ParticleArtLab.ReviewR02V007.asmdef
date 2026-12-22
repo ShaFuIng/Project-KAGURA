@@ -1,0 +1,11 @@
+{
+    "name": "Kagura.Experiments.ParticleArtLab.ReviewR02V007",
+    "rootNamespace": "Kagura.Experiments.ParticleArtLab.Review",
+    "references": [
+        "Kagura.Experiments.ParticleArtLab",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.2D.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "autoReferenced": false
+}

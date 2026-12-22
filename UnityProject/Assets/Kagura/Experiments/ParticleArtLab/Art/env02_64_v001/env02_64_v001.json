@@ -1,0 +1,279 @@
+{
+  "asset_id": "env02_64_v001",
+  "source": "ArtSource/VFX/env02_leaves_v001/input64.png",
+  "source_sha256": "75a209ad0d6bf32b8ae32c887fdb7951a574e1f249477ded10dd0d19422bdf40",
+  "method": "particle_cut",
+  "cut_mode": "grid",
+  "particle_kind": "leaf_fragment",
+  "frame_size": [
+    64,
+    64
+  ],
+  "fps": null,
+  "loop": false,
+  "frame_files": [
+    "env02_64_v001_f001.png",
+    "env02_64_v001_f002.png",
+    "env02_64_v001_f003.png",
+    "env02_64_v001_f004.png",
+    "env02_64_v001_f005.png",
+    "env02_64_v001_f006.png",
+    "env02_64_v001_f007.png",
+    "env02_64_v001_f008.png"
+  ],
+  "pivot_px": [
+    32,
+    32
+  ],
+  "pixels_per_unit": 100,
+  "approved": true,
+  "notes": "Point sampled from source.png, alpha threshold 128. One fixed frame per particle.",
+  "sheet_file": "env02_64_v001_sheet.png",
+  "sheet_grid_cols_rows": [
+    4,
+    2
+  ],
+  "padding_px": 2,
+  "scale": 1,
+  "key_rgb": null,
+  "key_tolerance": 0,
+  "merge_gap_px": 0,
+  "min_area_px": 12,
+  "unity_import": {
+    "texture_type": "Sprite (2D and UI)",
+    "sprite_mode": "Multiple",
+    "filter": "Point",
+    "mipmaps": false,
+    "compression": "None",
+    "alpha_is_transparency": true
+  },
+  "frames": [
+    {
+      "source_bbox_xyxy_top_left": [
+        10,
+        11,
+        59,
+        56
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        49,
+        45
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        72,
+        14,
+        118,
+        55
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        46,
+        41
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        130,
+        24,
+        188,
+        44
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        58,
+        20
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        198,
+        12,
+        249,
+        55
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        51,
+        43
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        10,
+        73,
+        56,
+        118
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        46,
+        45
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        73,
+        73,
+        119,
+        117
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        46,
+        44
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        133,
+        69,
+        187,
+        120
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        54,
+        51
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        200,
+        76,
+        251,
+        117
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        51,
+        41
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 0
+    }
+  ],
+  "original": {
+    "file": "../../../../VFX/env02_leaves_v001/source.png",
+    "sha256": "269b8a8be7854c41c75578c257fb5bf8a9b60c85827f04db6b92379f3bfd9046"
+  },
+  "files_sha256": {
+    "env02_64_v001_f001.png": "a963529208afb0b45a69051a462d2b16d76499b1bbcc8eb0a6b21c40911451d3",
+    "env02_64_v001_f002.png": "d3ec01402acc010c69bdc2e545aca094170a24967368d6ee60678e4c7e864da9",
+    "env02_64_v001_f003.png": "b794632e830effff1f5f7bce8d18cf729f9bb35baf32c408ddb031a860a252c8",
+    "env02_64_v001_f004.png": "050d2f6102e47bf849425083ac944cd50bfa171bc219b81a3381725c2020042c",
+    "env02_64_v001_f005.png": "e937e868e9eb24f4ee9a9384e8d8e76054737dbddffa485e47e36e8b7ec2553a",
+    "env02_64_v001_f006.png": "1c99150fb8db161dc8554ba0428201c2b174e19a3617507c4640f60f59d82c9d",
+    "env02_64_v001_f007.png": "04fa3951a9b3ea9d2a102864282d7b2bfbd95ac74440e3a66fcf8d7cfa69e8e8",
+    "env02_64_v001_f008.png": "574738923259e92028f3fb00ca291066ba0dec70d025f872183891d64635c640",
+    "env02_64_v001_sheet.png": "078571a6c8011a18a531cd7e34b1771f7847e55e67b21b1b0659850652c6a677"
+  },
+  "approval": {
+    "quote": "好，ENV-02 落葉正式核准，就照你的建議安排出現機率，整理好給 Claude 的交接文件，接著開始製作 C 區神樂廣場給我審查。",
+    "approved_by": "user",
+    "approved_at": "2026-12-16",
+    "source_manifest": {
+      "path": "ArtSource/VFX/env02_leaves_v001/px64/env02_64_v001.json",
+      "sha256": "ab22e3085cb2f9cc0438ebe6c0cf6ec0faca9c36d579dc86b61b89da43effa87"
+    },
+    "files_sha256": {
+      "env02_64_v001_f001.png": "a963529208afb0b45a69051a462d2b16d76499b1bbcc8eb0a6b21c40911451d3",
+      "env02_64_v001_f002.png": "d3ec01402acc010c69bdc2e545aca094170a24967368d6ee60678e4c7e864da9",
+      "env02_64_v001_f003.png": "b794632e830effff1f5f7bce8d18cf729f9bb35baf32c408ddb031a860a252c8",
+      "env02_64_v001_f004.png": "050d2f6102e47bf849425083ac944cd50bfa171bc219b81a3381725c2020042c",
+      "env02_64_v001_f005.png": "e937e868e9eb24f4ee9a9384e8d8e76054737dbddffa485e47e36e8b7ec2553a",
+      "env02_64_v001_f006.png": "1c99150fb8db161dc8554ba0428201c2b174e19a3617507c4640f60f59d82c9d",
+      "env02_64_v001_f007.png": "04fa3951a9b3ea9d2a102864282d7b2bfbd95ac74440e3a66fcf8d7cfa69e8e8",
+      "env02_64_v001_f008.png": "574738923259e92028f3fb00ca291066ba0dec70d025f872183891d64635c640",
+      "env02_64_v001_sheet.png": "078571a6c8011a18a531cd7e34b1771f7847e55e67b21b1b0659850652c6a677"
+    }
+  }
+}

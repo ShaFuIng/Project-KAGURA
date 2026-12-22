@@ -1,0 +1,10 @@
+{
+    "name": "Kagura.Experiments.ParticleArtLab.ReviewR02V007.Editor",
+    "rootNamespace": "Kagura.Experiments.ParticleArtLab.Review.EditorTools",
+    "references": [
+        "Kagura.Experiments.ParticleArtLab",
+        "Kagura.Experiments.ParticleArtLab.ReviewR02V007"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

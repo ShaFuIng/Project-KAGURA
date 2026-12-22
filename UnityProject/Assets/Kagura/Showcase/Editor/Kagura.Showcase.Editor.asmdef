@@ -1,0 +1,12 @@
+{
+    "name": "Kagura.Showcase.Editor",
+    "rootNamespace": "Kagura.Showcase.EditorTools",
+    "references": [
+        "Kagura.Showcase",
+        "Kagura.Experiments.ParticleArtLab.Fog",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

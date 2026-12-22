@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: 36911ec807e658b4ca065b1526b44d31
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1328304456704607831
+    second: mask_paddy_0
+  - first:
+      213: 7613267402391201732
+    second: mask_paddy_1
+  - first:
+      213: 2646291113702269727
+    second: mask_paddy_2
+  - first:
+      213: -7915099952482800141
+    second: mask_paddy_3
+  - first:
+      213: -8765085073130201653
+    second: mask_paddy_4
+  - first:
+      213: 6221011213462049644
+    second: mask_paddy_5
+  - first:
+      213: -4345350854803323501
+    second: mask_paddy_6
+  - first:
+      213: 3744986036828532071
+    second: mask_paddy_7
+  - first:
+      213: 4759690701097663347
+    second: mask_paddy_8
+  - first:
+      213: 516882578955260666
+    second: mask_paddy_9
+  - first:
+      213: 369297150495046618
+    second: mask_paddy_10
+  - first:
+      213: -3779892596545952037
+    second: mask_paddy_11
+  - first:
+      213: 5678408979187230143
+    second: mask_paddy_12
+  - first:
+      213: -4576096255102495273
+    second: mask_paddy_13
+  - first:
+      213: -3736176504269035326
+    second: mask_paddy_14
+  - first:
+      213: -1996681483095826437
+    second: mask_paddy_15
+  - first:
+      213: 9054410162525083607
+    second: mask_paddy_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0, y: 1}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mask_paddy_0
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 356
+        width: 159
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756427f9dd51f6210800000000000000
+      internalID: 1328304456704607831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_1
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 376
+        width: 71
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7a69b9d52c7a960800000000000000
+      internalID: 7613267402391201732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_2
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 366
+        width: 84
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f132f7c4fb389b420800000000000000
+      internalID: 2646291113702269727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_3
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 342
+        width: 28
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd2d8a778ae72290800000000000000
+      internalID: -7915099952482800141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_4
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 315
+        width: 271
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcddefdb0992c5680800000000000000
+      internalID: -8765085073130201653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_5
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 346
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6390220db8755650800000000000000
+      internalID: 6221011213462049644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_6
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 341
+        width: 143
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39502039b6632b3c0800000000000000
+      internalID: -4345350854803323501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_7
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 316
+        width: 116
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d66fd65fcd8f330800000000000000
+      internalID: 3744986036828532071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_8
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 292
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bf7a78971dd0240800000000000000
+      internalID: 4759690701097663347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_9
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 285
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2573d87f55c2700800000000000000
+      internalID: 516882578955260666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_10
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 268
+        width: 237
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb32df3dc1002500800000000000000
+      internalID: 369297150495046618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_11
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 295
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6efbdc5bf1b8bc0800000000000000
+      internalID: -3779892596545952037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_12
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 294
+        width: 52
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5e7dd81e2cdce40800000000000000
+      internalID: 5678408979187230143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_13
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 261
+        width: 48
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5de9083b07e70c0800000000000000
+      internalID: -4576096255102495273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_14
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 270
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c822e4b34f662cc0800000000000000
+      internalID: -3736176504269035326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_15
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 248
+        width: 412
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff197e15cc5a44e0800000000000000
+      internalID: -1996681483095826437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_paddy_16
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 200
+        width: 295
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d79efb021ab7ad70800000000000000
+      internalID: 9054410162525083607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mask_paddy_0: 1328304456704607831
+      mask_paddy_1: 7613267402391201732
+      mask_paddy_10: 369297150495046618
+      mask_paddy_11: -3779892596545952037
+      mask_paddy_12: 5678408979187230143
+      mask_paddy_13: -4576096255102495273
+      mask_paddy_14: -3736176504269035326
+      mask_paddy_15: -1996681483095826437
+      mask_paddy_16: 9054410162525083607
+      mask_paddy_2: 2646291113702269727
+      mask_paddy_3: -7915099952482800141
+      mask_paddy_4: -8765085073130201653
+      mask_paddy_5: 6221011213462049644
+      mask_paddy_6: -4345350854803323501
+      mask_paddy_7: 3744986036828532071
+      mask_paddy_8: 4759690701097663347
+      mask_paddy_9: 516882578955260666
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

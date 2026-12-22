@@ -1,0 +1,15 @@
+{
+    "name": "Kagura.Experiments.ToriiPass.Tests.EditMode",
+    "references": [
+        "Kagura.Experiments.ToriiPass",
+        "Kagura.Experiments.HiFiIdle",
+        "Kagura.Experiments.HiFiIdle.Editor",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": ["Editor"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

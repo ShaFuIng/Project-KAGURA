@@ -1,0 +1,3536 @@
+fileFormatVersion: 2
+guid: 4125d2140e123104ba822e8168302dd5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5435838027287006474
+    second: mask_canopy_0
+  - first:
+      213: 7513921298578750442
+    second: mask_canopy_1
+  - first:
+      213: 1800592138526655019
+    second: mask_canopy_2
+  - first:
+      213: -6958512571681251178
+    second: mask_canopy_3
+  - first:
+      213: -6202838994259131281
+    second: mask_canopy_4
+  - first:
+      213: 5057652095885321320
+    second: mask_canopy_5
+  - first:
+      213: -2505283199521261900
+    second: mask_canopy_6
+  - first:
+      213: -2438611645190287352
+    second: mask_canopy_7
+  - first:
+      213: 4512943627688569468
+    second: mask_canopy_8
+  - first:
+      213: -8415744213053061257
+    second: mask_canopy_9
+  - first:
+      213: 1045879538252626834
+    second: mask_canopy_10
+  - first:
+      213: 8064745301811158156
+    second: mask_canopy_11
+  - first:
+      213: -5539433092494176521
+    second: mask_canopy_12
+  - first:
+      213: -6459757505670513670
+    second: mask_canopy_13
+  - first:
+      213: -2370757458580048455
+    second: mask_canopy_14
+  - first:
+      213: -8688629076254534735
+    second: mask_canopy_15
+  - first:
+      213: 6597933522455801838
+    second: mask_canopy_16
+  - first:
+      213: 2313133176064538886
+    second: mask_canopy_17
+  - first:
+      213: 6065867171299569129
+    second: mask_canopy_18
+  - first:
+      213: -5079157950936347070
+    second: mask_canopy_19
+  - first:
+      213: -2182570772741779179
+    second: mask_canopy_20
+  - first:
+      213: -8130202344841827239
+    second: mask_canopy_21
+  - first:
+      213: 1582095497744395369
+    second: mask_canopy_22
+  - first:
+      213: -8155256787159327497
+    second: mask_canopy_23
+  - first:
+      213: 4385032443661735985
+    second: mask_canopy_24
+  - first:
+      213: 8114620678947348400
+    second: mask_canopy_25
+  - first:
+      213: -3173924124640705584
+    second: mask_canopy_26
+  - first:
+      213: -8971297416457826633
+    second: mask_canopy_27
+  - first:
+      213: 3193892552050131494
+    second: mask_canopy_28
+  - first:
+      213: -2680649363543986843
+    second: mask_canopy_29
+  - first:
+      213: -5249393455444335898
+    second: mask_canopy_30
+  - first:
+      213: 1964402678722681693
+    second: mask_canopy_31
+  - first:
+      213: -2479830345450002904
+    second: mask_canopy_32
+  - first:
+      213: 6389140687189251954
+    second: mask_canopy_33
+  - first:
+      213: 9048247454680408907
+    second: mask_canopy_34
+  - first:
+      213: -7933693182503837855
+    second: mask_canopy_35
+  - first:
+      213: -6216491217013301960
+    second: mask_canopy_36
+  - first:
+      213: 3190070999737817851
+    second: mask_canopy_37
+  - first:
+      213: 8433212132489290317
+    second: mask_canopy_38
+  - first:
+      213: 8435590372287984040
+    second: mask_canopy_39
+  - first:
+      213: 5722491383342803363
+    second: mask_canopy_40
+  - first:
+      213: -3738296873348878111
+    second: mask_canopy_41
+  - first:
+      213: -6911453393421836920
+    second: mask_canopy_42
+  - first:
+      213: -6377598593465206227
+    second: mask_canopy_43
+  - first:
+      213: -2063899970191533983
+    second: mask_canopy_44
+  - first:
+      213: -5114259236745000856
+    second: mask_canopy_45
+  - first:
+      213: -7659094668593840482
+    second: mask_canopy_46
+  - first:
+      213: 3401381513410351573
+    second: mask_canopy_47
+  - first:
+      213: 2578162876427139622
+    second: mask_canopy_48
+  - first:
+      213: -8673637227015250797
+    second: mask_canopy_49
+  - first:
+      213: 1630516108463931407
+    second: mask_canopy_50
+  - first:
+      213: -5110414401159966077
+    second: mask_canopy_51
+  - first:
+      213: 8770271355431683952
+    second: mask_canopy_52
+  - first:
+      213: 6975276613334963179
+    second: mask_canopy_53
+  - first:
+      213: 8788802444788943703
+    second: mask_canopy_54
+  - first:
+      213: 8565392794701360398
+    second: mask_canopy_55
+  - first:
+      213: 7487569817826859992
+    second: mask_canopy_56
+  - first:
+      213: 4815202842350548201
+    second: mask_canopy_57
+  - first:
+      213: -4181601451723153628
+    second: mask_canopy_58
+  - first:
+      213: 4745215260962929112
+    second: mask_canopy_59
+  - first:
+      213: 2848926465033225008
+    second: mask_canopy_60
+  - first:
+      213: 5731655859831280901
+    second: mask_canopy_61
+  - first:
+      213: -1311154282248989530
+    second: mask_canopy_62
+  - first:
+      213: -85743797602532658
+    second: mask_canopy_63
+  - first:
+      213: -6779385779072302686
+    second: mask_canopy_64
+  - first:
+      213: -2631898101807544109
+    second: mask_canopy_65
+  - first:
+      213: 4358526687735754629
+    second: mask_canopy_66
+  - first:
+      213: 1200044245086643926
+    second: mask_canopy_67
+  - first:
+      213: 2370479963947719660
+    second: mask_canopy_68
+  - first:
+      213: -5894246561402342599
+    second: mask_canopy_69
+  - first:
+      213: -28655591595521054
+    second: mask_canopy_70
+  - first:
+      213: -6438800568317744313
+    second: mask_canopy_71
+  - first:
+      213: 8745617319694951902
+    second: mask_canopy_72
+  - first:
+      213: 3973082961649842881
+    second: mask_canopy_73
+  - first:
+      213: -1974224164201858155
+    second: mask_canopy_74
+  - first:
+      213: -2550769652094686963
+    second: mask_canopy_75
+  - first:
+      213: 1220028940207664325
+    second: mask_canopy_76
+  - first:
+      213: -3005572007537017615
+    second: mask_canopy_77
+  - first:
+      213: -1030867839530564318
+    second: mask_canopy_78
+  - first:
+      213: 2090328351369775435
+    second: mask_canopy_79
+  - first:
+      213: 5408578368659366284
+    second: mask_canopy_80
+  - first:
+      213: 3036983113317949854
+    second: mask_canopy_81
+  - first:
+      213: -833162656019495396
+    second: mask_canopy_82
+  - first:
+      213: -5910519242005909298
+    second: mask_canopy_83
+  - first:
+      213: -16270514115249185
+    second: mask_canopy_84
+  - first:
+      213: 7294604573678808044
+    second: mask_canopy_85
+  - first:
+      213: -837712011561646977
+    second: mask_canopy_86
+  - first:
+      213: 2007898101137436469
+    second: mask_canopy_87
+  - first:
+      213: 190368808435429787
+    second: mask_canopy_88
+  - first:
+      213: -607563813890414897
+    second: mask_canopy_89
+  - first:
+      213: 518004264141056156
+    second: mask_canopy_90
+  - first:
+      213: -3930027966552704376
+    second: mask_canopy_91
+  - first:
+      213: 8569791395867070364
+    second: mask_canopy_92
+  - first:
+      213: -3466542604441127220
+    second: mask_canopy_93
+  - first:
+      213: -5878174455013644984
+    second: mask_canopy_94
+  - first:
+      213: 6273666821613458965
+    second: mask_canopy_95
+  - first:
+      213: 7116034230545809145
+    second: mask_canopy_96
+  - first:
+      213: 5759371960608702
+    second: mask_canopy_97
+  - first:
+      213: 2276177261770644865
+    second: mask_canopy_98
+  - first:
+      213: 4413662581082415350
+    second: mask_canopy_99
+  - first:
+      213: 2112723060433348343
+    second: mask_canopy_100
+  - first:
+      213: -6006819578517555176
+    second: mask_canopy_101
+  - first:
+      213: -3486534820630939580
+    second: mask_canopy_102
+  - first:
+      213: -6335979394966730735
+    second: mask_canopy_103
+  - first:
+      213: -825724283111697694
+    second: mask_canopy_104
+  - first:
+      213: -8842677114162148309
+    second: mask_canopy_105
+  - first:
+      213: -8894828552394224495
+    second: mask_canopy_106
+  - first:
+      213: 2251369954991551779
+    second: mask_canopy_107
+  - first:
+      213: 5118898276519127927
+    second: mask_canopy_108
+  - first:
+      213: 2737757027944041033
+    second: mask_canopy_109
+  - first:
+      213: 7727710221436526211
+    second: mask_canopy_110
+  - first:
+      213: 2489394220326300833
+    second: mask_canopy_111
+  - first:
+      213: -612617660847351513
+    second: mask_canopy_112
+  - first:
+      213: -865083927547200599
+    second: mask_canopy_113
+  - first:
+      213: -524287686267541370
+    second: mask_canopy_114
+  - first:
+      213: -2629390819421841514
+    second: mask_canopy_115
+  - first:
+      213: 9178814437637455026
+    second: mask_canopy_116
+  - first:
+      213: 2819348625425710596
+    second: mask_canopy_117
+  - first:
+      213: 5724695725220839983
+    second: mask_canopy_118
+  - first:
+      213: -5518458938275076673
+    second: mask_canopy_119
+  - first:
+      213: 3880268802559768142
+    second: mask_canopy_120
+  - first:
+      213: 2465140859619098615
+    second: mask_canopy_121
+  - first:
+      213: 7180115936924176351
+    second: mask_canopy_122
+  - first:
+      213: 1713031312484356403
+    second: mask_canopy_123
+  - first:
+      213: 8314320724930659698
+    second: mask_canopy_124
+  - first:
+      213: 8402826016151469862
+    second: mask_canopy_125
+  - first:
+      213: -3622464388681643614
+    second: mask_canopy_126
+  - first:
+      213: 4964025832023208903
+    second: mask_canopy_127
+  - first:
+      213: -3213382426835466877
+    second: mask_canopy_128
+  - first:
+      213: 4715899301213541164
+    second: mask_canopy_129
+  - first:
+      213: -9150933214088201939
+    second: mask_canopy_130
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0, y: 1}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mask_canopy_0
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 896
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f27ffe4d160094b0800000000000000
+      internalID: -5435838027287006474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_1
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 901
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb37005c9fc64860800000000000000
+      internalID: 7513921298578750442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_2
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 911
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b220e32920dfcf810800000000000000
+      internalID: 1800592138526655019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_3
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 901
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69069df0fa56e6f90800000000000000
+      internalID: -6958512571681251178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_4
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 883
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f644e3c7cc61be9a0800000000000000
+      internalID: -6202838994259131281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_5
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 888
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86421ccd8c3603640800000000000000
+      internalID: 5057652095885321320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_6
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 889
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6f7ce14327b3dd0800000000000000
+      internalID: -2505283199521261900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_7
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 897
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8005d4701af482ed0800000000000000
+      internalID: -2438611645190287352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_8
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 888
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a6dbb915231ae30800000000000000
+      internalID: 4512943627688569468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_9
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 897
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7774c6c0a35453b80800000000000000
+      internalID: -8415744213053061257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_10
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 893
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bb56316e5b38e00800000000000000
+      internalID: 1045879538252626834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_11
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 883
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c54768f1bbbef60800000000000000
+      internalID: 8064745301811158156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 882
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe47d893faff13b0800000000000000
+      internalID: -5539433092494176521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_13
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 879
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb785b16c45a56a0800000000000000
+      internalID: -6459757505670513670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_14
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 873
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b57ab8f6a0691fd0800000000000000
+      internalID: -2370757458580048455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_15
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 880
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3d7b4b3e9cb6780800000000000000
+      internalID: -8688629076254534735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_16
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 883
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefae91d491909b50800000000000000
+      internalID: 6597933522455801838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_17
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 886
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6097f7d3e56e91020800000000000000
+      internalID: 2313133176064538886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_18
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 885
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eda300dd0a4e2450800000000000000
+      internalID: 6065867171299569129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_19
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 880
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e865011c43389b0800000000000000
+      internalID: -5079157950936347070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_20
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 867
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51193992273f5b1e0800000000000000
+      internalID: -2182570772741779179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_21
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 880
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ca7a30b08bb2f80800000000000000
+      internalID: -8130202344841827239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_22
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 880
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96caccf097bb4f510800000000000000
+      internalID: 1582095497744395369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_23
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 875
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc56451925b2de80800000000000000
+      internalID: -8155256787159327497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 865
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138550d46c3cadc30800000000000000
+      internalID: 4385032443661735985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_25
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 861
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf12bfa38cec9070800000000000000
+      internalID: 8114620678947348400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_26
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 860
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d38fb623d4f3f3d0800000000000000
+      internalID: -3173924124640705584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_27
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 867
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bec6ad188c8f7380800000000000000
+      internalID: -8971297416457826633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_28
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 870
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622c6b7aa5cf25c20800000000000000
+      internalID: 3193892552050131494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_29
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 849
+        width: 45
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d65964b9b6ccad0800000000000000
+      internalID: -2680649363543986843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_30
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 869
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2eaf9f6786627b0800000000000000
+      internalID: -5249393455444335898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_31
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 855
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b571514d5f24b10800000000000000
+      internalID: 1964402678722681693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_32
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 868
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826e734807fd59dd0800000000000000
+      internalID: -2479830345450002904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_33
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 857
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27719e79a99caa850800000000000000
+      internalID: 6389140687189251954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_34
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 874
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43ee00de15d19d70800000000000000
+      internalID: 9048247454680408907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_35
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 855
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f9be3c51cd5e190800000000000000
+      internalID: -7933693182503837855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 848
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d169cac269ab9a0800000000000000
+      internalID: -6216491217013301960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_37
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 866
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfad5ab2ca8654c20800000000000000
+      internalID: 3190070999737817851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_38
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 860
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42e980e0c9c80570800000000000000
+      internalID: 8433212132489290317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_39
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 846
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a13eeaffbc311570800000000000000
+      internalID: 8435590372287984040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_40
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 859
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9a166189f5a6f40800000000000000
+      internalID: 5722491383342803363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_41
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 866
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0361fccc6ee1cc0800000000000000
+      internalID: -3738296873348878111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_42
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 858
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d5c63d1c59510a0800000000000000
+      internalID: -6911453393421836920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_43
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 857
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ab9748ed73e77a0800000000000000
+      internalID: -6377598593465206227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_44
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 860
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1685bc089ed8b53e0800000000000000
+      internalID: -2063899970191533983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_45
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 852
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868cd8812508609b0800000000000000
+      internalID: -5114259236745000856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_46
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 852
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e30618afd65b590800000000000000
+      internalID: -7659094668593840482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_47
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 850
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d197641772243f20800000000000000
+      internalID: 3401381513410351573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_48
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 837
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62af986f97977c320800000000000000
+      internalID: 2578162876427139622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_49
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 847
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cd62d95ec01a780800000000000000
+      internalID: -8673637227015250797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_50
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 845
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f008b8503c1c0a610800000000000000
+      internalID: 1630516108463931407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_51
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 856
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382d1d3ad292419b0800000000000000
+      internalID: -5110414401159966077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_52
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 843
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0770a44b45346b970800000000000000
+      internalID: 8770271355431683952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_53
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 857
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be39beb8f192dc060800000000000000
+      internalID: 6975276613334963179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_54
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 849
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bcaba224918f970800000000000000
+      internalID: 8788802444788943703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_55
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 853
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d6dd98d536ed670800000000000000
+      internalID: 8565392794701360398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_56
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 839
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db9186141139e760800000000000000
+      internalID: 7487569817826859992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_57
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 831
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e471cb197903d240800000000000000
+      internalID: 4815202842350548201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_58
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 840
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f98cd72a7f7f5c0800000000000000
+      internalID: -4181601451723153628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_59
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 839
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9357c73246ad140800000000000000
+      internalID: 4745215260962929112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_60
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 843
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033c383968b698720800000000000000
+      internalID: 2848926465033225008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_61
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 829
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505970c03aeea8f40800000000000000
+      internalID: 5731655859831280901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_62
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 838
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a411d88028ddcde0800000000000000
+      internalID: -1311154282248989530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_63
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 831
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2453a68706fcef0800000000000000
+      internalID: -85743797602532658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_64
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 846
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a18f0b7d88cae1a0800000000000000
+      internalID: -6779385779072302686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_65
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 843
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d88cbcee9e997bd0800000000000000
+      internalID: -2631898101807544109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_66
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 838
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fac861ee89c7c30800000000000000
+      internalID: 4358526687735754629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_67
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 831
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6242ff1e967a010800000000000000
+      internalID: 1200044245086643926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_68
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 830
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebd846c7f2a5e020800000000000000
+      internalID: 2370479963947719660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_69
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 821
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933bb014bfd633ea0800000000000000
+      internalID: -5894246561402342599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_70
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 831
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebce1a24e13a9ff0800000000000000
+      internalID: -28655591595521054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_71
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 831
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b66d15ff8c4a6a0800000000000000
+      internalID: -6438800568317744313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_72
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 828
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5ebe1bd9cae5970800000000000000
+      internalID: 8745617319694951902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_73
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 828
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cabb4047e9332730800000000000000
+      internalID: 3973082961649842881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_74
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 825
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b71c125952a94e0800000000000000
+      internalID: -1974224164201858155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_75
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 835
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09ac071488d99cd0800000000000000
+      internalID: -2550769652094686963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_76
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 833
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc26cc6bd96ee010800000000000000
+      internalID: 1220028940207664325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_77
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 819
+        width: 44
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcf5efee201a46d0800000000000000
+      internalID: -3005572007537017615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_78
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 804
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2250866692f91b1f0800000000000000
+      internalID: -1030867839530564318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_79
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 805
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49c25f7f86520d10800000000000000
+      internalID: 2090328351369775435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_80
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 817
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81adc3de512f0b40800000000000000
+      internalID: 5408578368659366284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_81
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 807
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e912d2a0d08852a20800000000000000
+      internalID: 3036983113317949854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_82
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 821
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1646d78af20074f0800000000000000
+      internalID: -833162656019495396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_83
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 821
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0702e801e99fda0800000000000000
+      internalID: -5910519242005909298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_84
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 818
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbf8d9bd0236cff0800000000000000
+      internalID: -16270514115249185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_85
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 825
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceba0171634ab3560800000000000000
+      internalID: 7294604573678808044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_86
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 810
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f744ac62d59df54f0800000000000000
+      internalID: -837712011561646977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_87
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 792
+        width: 57
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f6a774fac7ddb10800000000000000
+      internalID: 2007898101137436469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_88
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 823
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91bb133c6354a200800000000000000
+      internalID: 190368808435429787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_89
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 800
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc62ea62eef7197f0800000000000000
+      internalID: -607563813890414897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_90
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 801
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98e34c3222503700800000000000000
+      internalID: 518004264141056156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_91
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 801
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a7648f26cb579c0800000000000000
+      internalID: -3930027966552704376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_92
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 810
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f0bddaed30ee670800000000000000
+      internalID: 8569791395867070364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_93
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 791
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc677872edd54efc0800000000000000
+      internalID: -3466542604441127220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_94
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 810
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845e2212a778c6ea0800000000000000
+      internalID: -5878174455013644984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_95
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 792
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5169c652cba801750800000000000000
+      internalID: 6273666821613458965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_96
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 811
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fef3392e6b31c260800000000000000
+      internalID: 7116034230545809145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_97
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 807
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb767d74e16741000800000000000000
+      internalID: 5759371960608702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_98
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 800
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d19ade82b969f10800000000000000
+      internalID: 2276177261770644865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_99
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 810
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0e9df9bba704d30800000000000000
+      internalID: 4413662581082415350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_100
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 802
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6e7e50e66e15d10800000000000000
+      internalID: 2112723060433348343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_101
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 802
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81879983b6d73aca0800000000000000
+      internalID: -6006819578517555176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_102
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 808
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44833479d075d9fc0800000000000000
+      internalID: -3486534820630939580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_103
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 808
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11840da4f441218a0800000000000000
+      internalID: -6335979394966730735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_104
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 815
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e296bea3207a84f0800000000000000
+      internalID: -825724283111697694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_105
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 756
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c83e2e300884580800000000000000
+      internalID: -8842677114162148309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_106
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 798
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c4a84fe883f8480800000000000000
+      internalID: -8894828552394224495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_107
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 789
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3253249bb097e3f10800000000000000
+      internalID: 2251369954991551779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_108
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 802
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b28458cdaf90740800000000000000
+      internalID: 5118898276519127927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_109
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 797
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a0febf2877ef520800000000000000
+      internalID: 2737757027944041033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_110
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 793
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e11e3d0875e3b60800000000000000
+      internalID: 7727710221436526211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_111
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 792
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aca570aada1c8220800000000000000
+      internalID: 2489394220326300833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_112
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 791
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7291016bb7b8f77f0800000000000000
+      internalID: -612617660847351513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_113
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 784
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab36a550ca9ef3f0800000000000000
+      internalID: -865083927547200599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_114
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 765
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68869eb802b59b8f0800000000000000
+      internalID: -524287686267541370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_115
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 790
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69710b81bf6828bd0800000000000000
+      internalID: -2629390819421841514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_116
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 788
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc7b9e7913b16f70800000000000000
+      internalID: 9178814437637455026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_117
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 759
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e3c7423a6502720800000000000000
+      internalID: 2819348625425710596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_118
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 737
+        width: 67
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f224cfc6e64327f40800000000000000
+      internalID: 5724695725220839983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_119
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 791
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5e88c65de7a63b0800000000000000
+      internalID: -5518458938275076673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_120
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 781
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46fa99daeb79d530800000000000000
+      internalID: 3880268802559768142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_121
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 752
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffb5ea0d80f53220800000000000000
+      internalID: 2465140859619098615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_122
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 755
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf8c7a1765e4a360800000000000000
+      internalID: 7180115936924176351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_123
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 749
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33150c517e8e5c710800000000000000
+      internalID: 1713031312484356403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_124
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 732
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275092ee5a6626370800000000000000
+      internalID: 8314320724930659698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_125
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 759
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f7e1addb5dc9470800000000000000
+      internalID: 8402826016151469862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_126
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 746
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9c025c4db6abdc0800000000000000
+      internalID: -3622464388681643614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_127
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 742
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c33b959133c3e440800000000000000
+      internalID: 4964025832023208903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_128
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 730
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3854df045b5c763d0800000000000000
+      internalID: -3213382426835466877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_129
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 735
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c239855bd6d327140800000000000000
+      internalID: 4715899301213541164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_canopy_130
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 729
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29f2fab9ba510180800000000000000
+      internalID: -9150933214088201939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mask_canopy_0: -5435838027287006474
+      mask_canopy_1: 7513921298578750442
+      mask_canopy_10: 1045879538252626834
+      mask_canopy_100: 2112723060433348343
+      mask_canopy_101: -6006819578517555176
+      mask_canopy_102: -3486534820630939580
+      mask_canopy_103: -6335979394966730735
+      mask_canopy_104: -825724283111697694
+      mask_canopy_105: -8842677114162148309
+      mask_canopy_106: -8894828552394224495
+      mask_canopy_107: 2251369954991551779
+      mask_canopy_108: 5118898276519127927
+      mask_canopy_109: 2737757027944041033
+      mask_canopy_11: 8064745301811158156
+      mask_canopy_110: 7727710221436526211
+      mask_canopy_111: 2489394220326300833
+      mask_canopy_112: -612617660847351513
+      mask_canopy_113: -865083927547200599
+      mask_canopy_114: -524287686267541370
+      mask_canopy_115: -2629390819421841514
+      mask_canopy_116: 9178814437637455026
+      mask_canopy_117: 2819348625425710596
+      mask_canopy_118: 5724695725220839983
+      mask_canopy_119: -5518458938275076673
+      mask_canopy_12: -5539433092494176521
+      mask_canopy_120: 3880268802559768142
+      mask_canopy_121: 2465140859619098615
+      mask_canopy_122: 7180115936924176351
+      mask_canopy_123: 1713031312484356403
+      mask_canopy_124: 8314320724930659698
+      mask_canopy_125: 8402826016151469862
+      mask_canopy_126: -3622464388681643614
+      mask_canopy_127: 4964025832023208903
+      mask_canopy_128: -3213382426835466877
+      mask_canopy_129: 4715899301213541164
+      mask_canopy_13: -6459757505670513670
+      mask_canopy_130: -9150933214088201939
+      mask_canopy_14: -2370757458580048455
+      mask_canopy_15: -8688629076254534735
+      mask_canopy_16: 6597933522455801838
+      mask_canopy_17: 2313133176064538886
+      mask_canopy_18: 6065867171299569129
+      mask_canopy_19: -5079157950936347070
+      mask_canopy_2: 1800592138526655019
+      mask_canopy_20: -2182570772741779179
+      mask_canopy_21: -8130202344841827239
+      mask_canopy_22: 1582095497744395369
+      mask_canopy_23: -8155256787159327497
+      mask_canopy_24: 4385032443661735985
+      mask_canopy_25: 8114620678947348400
+      mask_canopy_26: -3173924124640705584
+      mask_canopy_27: -8971297416457826633
+      mask_canopy_28: 3193892552050131494
+      mask_canopy_29: -2680649363543986843
+      mask_canopy_3: -6958512571681251178
+      mask_canopy_30: -5249393455444335898
+      mask_canopy_31: 1964402678722681693
+      mask_canopy_32: -2479830345450002904
+      mask_canopy_33: 6389140687189251954
+      mask_canopy_34: 9048247454680408907
+      mask_canopy_35: -7933693182503837855
+      mask_canopy_36: -6216491217013301960
+      mask_canopy_37: 3190070999737817851
+      mask_canopy_38: 8433212132489290317
+      mask_canopy_39: 8435590372287984040
+      mask_canopy_4: -6202838994259131281
+      mask_canopy_40: 5722491383342803363
+      mask_canopy_41: -3738296873348878111
+      mask_canopy_42: -6911453393421836920
+      mask_canopy_43: -6377598593465206227
+      mask_canopy_44: -2063899970191533983
+      mask_canopy_45: -5114259236745000856
+      mask_canopy_46: -7659094668593840482
+      mask_canopy_47: 3401381513410351573
+      mask_canopy_48: 2578162876427139622
+      mask_canopy_49: -8673637227015250797
+      mask_canopy_5: 5057652095885321320
+      mask_canopy_50: 1630516108463931407
+      mask_canopy_51: -5110414401159966077
+      mask_canopy_52: 8770271355431683952
+      mask_canopy_53: 6975276613334963179
+      mask_canopy_54: 8788802444788943703
+      mask_canopy_55: 8565392794701360398
+      mask_canopy_56: 7487569817826859992
+      mask_canopy_57: 4815202842350548201
+      mask_canopy_58: -4181601451723153628
+      mask_canopy_59: 4745215260962929112
+      mask_canopy_6: -2505283199521261900
+      mask_canopy_60: 2848926465033225008
+      mask_canopy_61: 5731655859831280901
+      mask_canopy_62: -1311154282248989530
+      mask_canopy_63: -85743797602532658
+      mask_canopy_64: -6779385779072302686
+      mask_canopy_65: -2631898101807544109
+      mask_canopy_66: 4358526687735754629
+      mask_canopy_67: 1200044245086643926
+      mask_canopy_68: 2370479963947719660
+      mask_canopy_69: -5894246561402342599
+      mask_canopy_7: -2438611645190287352
+      mask_canopy_70: -28655591595521054
+      mask_canopy_71: -6438800568317744313
+      mask_canopy_72: 8745617319694951902
+      mask_canopy_73: 3973082961649842881
+      mask_canopy_74: -1974224164201858155
+      mask_canopy_75: -2550769652094686963
+      mask_canopy_76: 1220028940207664325
+      mask_canopy_77: -3005572007537017615
+      mask_canopy_78: -1030867839530564318
+      mask_canopy_79: 2090328351369775435
+      mask_canopy_8: 4512943627688569468
+      mask_canopy_80: 5408578368659366284
+      mask_canopy_81: 3036983113317949854
+      mask_canopy_82: -833162656019495396
+      mask_canopy_83: -5910519242005909298
+      mask_canopy_84: -16270514115249185
+      mask_canopy_85: 7294604573678808044
+      mask_canopy_86: -837712011561646977
+      mask_canopy_87: 2007898101137436469
+      mask_canopy_88: 190368808435429787
+      mask_canopy_89: -607563813890414897
+      mask_canopy_9: -8415744213053061257
+      mask_canopy_90: 518004264141056156
+      mask_canopy_91: -3930027966552704376
+      mask_canopy_92: 8569791395867070364
+      mask_canopy_93: -3466542604441127220
+      mask_canopy_94: -5878174455013644984
+      mask_canopy_95: 6273666821613458965
+      mask_canopy_96: 7116034230545809145
+      mask_canopy_97: 5759371960608702
+      mask_canopy_98: 2276177261770644865
+      mask_canopy_99: 4413662581082415350
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

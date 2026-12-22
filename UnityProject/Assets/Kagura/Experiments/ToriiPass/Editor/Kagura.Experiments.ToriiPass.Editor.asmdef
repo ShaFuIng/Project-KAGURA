@@ -1,0 +1,14 @@
+{
+    "name": "Kagura.Experiments.ToriiPass.Editor",
+    "rootNamespace": "Kagura.Experiments.ToriiPass.EditorTools",
+    "references": [
+        "Kagura.Experiments.ToriiPass",
+        "Kagura.Experiments.HiFiIdle",
+        "Kagura.Experiments.HiFiIdle.Editor",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.2D.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

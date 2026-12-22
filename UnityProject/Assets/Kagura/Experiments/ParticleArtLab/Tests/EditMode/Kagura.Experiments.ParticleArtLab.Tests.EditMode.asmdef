@@ -1,0 +1,16 @@
+{
+    "name": "Kagura.Experiments.ParticleArtLab.Tests.EditMode",
+    "references": [
+        "Kagura.Experiments.ParticleArtLab",
+        "Kagura.Experiments.ParticleArtLab.Editor",
+        "Kagura.Experiments.ToriiPass",
+        "Kagura.Experiments.ToriiPass.Editor",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": ["Editor"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

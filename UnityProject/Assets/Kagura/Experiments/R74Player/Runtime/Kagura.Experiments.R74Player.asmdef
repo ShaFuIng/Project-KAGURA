@@ -1,0 +1,8 @@
+{
+    "name": "Kagura.Experiments.R74Player",
+    "rootNamespace": "Kagura.Experiments.R74Player",
+    "references": [
+        "Unity.InputSystem"
+    ],
+    "autoReferenced": false
+}

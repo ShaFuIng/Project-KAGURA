@@ -1,0 +1,24 @@
+{
+ "source": "ArtSource/Animation/Experiment_A_SpriteSheet/hd_idle_v001/preview/kagura_idle_hd_1800ms.gif",
+ "source_sha256": "9f38ca178e29c5708ac797b3573a36bdf49507fd6c2e16ab704cbbc8fcfb23cb",
+ "offset_px": [
+  12,
+  -10
+ ],
+ "iou_frame0_vs_f01": 1.0,
+ "frame_ms": 150,
+ "frames": [
+  "v001_f01.png",
+  "v001_f02.png",
+  "v001_f03.png",
+  "v001_f04.png",
+  "v001_f05.png",
+  "v001_f06.png",
+  "v001_f07.png",
+  "v001_f08.png",
+  "v001_f09.png",
+  "v001_f10.png",
+  "v001_f11.png",
+  "v001_f12.png"
+ ]
+}

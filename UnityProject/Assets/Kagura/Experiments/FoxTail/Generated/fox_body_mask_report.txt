@@ -1,0 +1,6 @@
+# fox tail phase 1 body mask bake (generated)
+source: Codex partmap_v004 with the old tail ids 20-27 removed (fox tail phase 1, body_clean_v001)
+mask pixels still referencing ids 20-27: 0
+opaque body_clean pixels that were old-tail pixels in partmap_v004 (reconstructed areas): 4844
+  now driven by: id 1 (legs_boots): 361, id 2 (umbrella): 197, id 3 (grip_hand): 9, id 4 (pelvis_skirt): 3195, id 5 (belt_obi): 20, id 6 (torso_chest): 1, id 8 (head): 35, id 9 (arm_L): 264, id 10 (arm_R): 63, id 11 (sleeve_L): 402, id 12 (sleeve_R): 55, id 13 (twintail_L): 6, id 14 (twintail_R): 15, id 36 (tassel): 8, id 37 (tassel): 26, id 38 (tassel): 15, id 40 (umbrella_charm): 172
+note: the baker measures seam distances through F01 alpha (the old tail area counts as solid), not body_clean alpha.

@@ -1,0 +1,13 @@
+{
+    "name": "Kagura.Spikes.HiFiSpriteAnim.Editor",
+    "rootNamespace": "Kagura.Spikes.HiFiSpriteAnim.EditorTools",
+    "references": [
+        "Kagura.Spikes.HiFiSpriteAnim",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.2D.Runtime",
+        "Unity.RenderPipelines.Core.Runtime",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

@@ -1,0 +1,79 @@
+{
+  "asset_id": "zone_d_v001",
+  "approved": true,
+  "canvas": [
+    1632,
+    918
+  ],
+  "origin": "top-left",
+  "source": "ArtSource/Environment/shrine_vfx_refs_v001/D.png",
+  "source_sha256": "4ff589be3e66ab751bccc54ffe8a176d97bb57afa612f6ba7d5e881342865860",
+  "layers": [
+    {
+      "file": "zoned_l00_back_v001.png",
+      "sort_order": 0,
+      "position_px": [
+        0,
+        0
+      ],
+      "expected_size": [
+        1632,
+        918
+      ],
+      "opaque": true
+    },
+    {
+      "file": "zoned_l20_front_v001.png",
+      "sort_order": 20,
+      "position_px": [
+        0,
+        0
+      ],
+      "expected_size": [
+        1632,
+        918
+      ]
+    }
+  ],
+  "character_sort_order": 10,
+  "ground_y": 747,
+  "anchors": "anchors_D.json",
+  "view": "view.png",
+  "review_only": [
+    "review.png",
+    "basin_review.png"
+  ],
+  "files_sha256": {
+    "anchors_D.json": "dfc793a70559a4d841852ad5045e178a62226f76e7c8380e4917d1b4ede28cd8",
+    "basin_review.png": "671b213de5fb9ce89251791211d7c239268a7fa55e2a9b1e95588a26aa2d59f6",
+    "canopy_points.csv": "a10a3c47a3f738a14095c56c805281b2abe579078a8706bb79758a81235389b0",
+    "layers.json": "11163af920a346cbe83a6d5fbb2fc3ce646d68abbcf149547b1e9792e44974ca",
+    "mask_basin.png": "5642630e6415a0d97ef7e80754683629822bd28552b9f2ef9f8fd89542d335b8",
+    "mask_canopy.png": "a9472eda73f4fc577b0f0f8027dbde55f44e2f7c19e28ee4483eb840e3d22515",
+    "mask_drip.png": "238c764217b0aaa6212f614abe2c5966b427474fd9256bc4e528538530159728",
+    "mask_eave.png": "e34f277f8b6efb3931e861211ac22a614e2b539d48fd2c5cde9e2739a1792228",
+    "mask_ground.png": "e89ea63e84d935e47d992fada5880de0d09110d4310620430e7ff833af5363a9",
+    "mask_shelter.png": "be9f47dc0afe04f4b237fb780529ec72ce127dc6e5a5e293d26f8d40d20ee267",
+    "mask_wet.png": "df9a002fdd9c156b1d67aa96b65f4872fcd781c20e24796ec659ae3e7ea89aa1",
+    "review.png": "6ddb4fa7719b2e4e45f97894e20d7e33624f4b6d2b872474cadd31bb6e0ab259",
+    "view.png": "0441db157d6799ce180bde830c6dc5d74578ce551360dbed061b5cde575ef90c",
+    "zoned_l00_back_v001.png": "e86ccdff9809be90aa9b20d94876a8b6c86d4a8f567ca64b32fd87c448b070ab",
+    "zoned_l20_front_v001.png": "63aade56941a30cf729423ddf7e52e87e80c671eee5a99fc1e0c72ba506d11fb",
+    "HANDOFF.md": "906f2e898065051fe9620b6c4088f32eaabceda310859c50c7d0c7889a6b4da1"
+  },
+  "original": {
+    "path": "ArtSource/Environment/zone_D_v001/manifest.json",
+    "sha256": "311b4ba07ef31420b41426355800db34a01ae10104c2b3a92afe910e325da230"
+  },
+  "approval": {
+    "approved_at": "2026-12-17",
+    "approved_by": "user (as recorded in Claude handoff)",
+    "quote": "使用者已看過 `ArtSource/Environment/zone_D_v001/` 的審查圖並核准 D 區 v001（2026-12-17）。請比照 C 區的做法完成核准複製與交接，不要重畫或修改任何圖。",
+    "source": "Evidence/ClaudeCode/T05/ParticleArtLab/CODEX_PROMPT_zone_D_approval_v001.md",
+    "source_sha256": "2d504154ddc587f828e3f67614bbad1be0934eed1d7e596f277a32630efa9a71",
+    "source_manifest_sha256": "311b4ba07ef31420b41426355800db34a01ae10104c2b3a92afe910e325da230"
+  },
+  "ground_back_y_estimate": 714,
+  "front_start_y": 776,
+  "approval_scope": "Manifest governs this package. anchors_D.json preserves its original candidate export flag."
+}

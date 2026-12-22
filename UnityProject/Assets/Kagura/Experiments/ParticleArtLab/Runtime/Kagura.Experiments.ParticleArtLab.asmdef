@@ -1,0 +1,10 @@
+{
+    "name": "Kagura.Experiments.ParticleArtLab",
+    "rootNamespace": "Kagura.Experiments.ParticleArtLab",
+    "references": [
+        "Kagura.Experiments.ToriiPass",
+        "Kagura.Experiments.HiFiIdle",
+        "Unity.InputSystem"
+    ],
+    "autoReferenced": false
+}

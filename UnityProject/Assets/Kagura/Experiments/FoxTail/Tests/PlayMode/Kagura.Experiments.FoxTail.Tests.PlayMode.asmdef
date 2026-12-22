@@ -1,0 +1,13 @@
+{
+    "name": "Kagura.Experiments.FoxTail.Tests.PlayMode",
+    "references": [
+        "Kagura.Experiments.FoxTail",
+        "Kagura.Experiments.HiFiIdle",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

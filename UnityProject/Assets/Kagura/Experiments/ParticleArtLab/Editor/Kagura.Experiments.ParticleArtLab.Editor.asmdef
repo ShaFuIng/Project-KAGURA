@@ -1,0 +1,12 @@
+{
+    "name": "Kagura.Experiments.ParticleArtLab.Editor",
+    "rootNamespace": "Kagura.Experiments.ParticleArtLab.EditorTools",
+    "references": [
+        "Kagura.Experiments.ParticleArtLab",
+        "Kagura.Experiments.ToriiPass",
+        "Kagura.Experiments.ToriiPass.Editor",
+        "Unity.2D.Sprite.Editor"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

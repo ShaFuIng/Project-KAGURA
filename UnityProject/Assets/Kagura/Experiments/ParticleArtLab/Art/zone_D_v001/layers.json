@@ -1,0 +1,7 @@
+{
+ "scene_id":"zoned","canvas":[1632,918],"ground_y_px":747,"character_x_px":816,"character_height_px":288,
+ "layers":[
+  {"file":"zoned_l00_back_v001.png","sort_order":0,"position_px":[0,0],"expected_size":[1632,918],"opaque":true},
+  {"file":"zoned_l20_front_v001.png","sort_order":20,"position_px":[0,0],"expected_size":[1632,918]}
+ ]
+}

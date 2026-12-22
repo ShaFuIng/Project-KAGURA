@@ -1,0 +1,137 @@
+{
+  "id": "D",
+  "name": "森林參道",
+  "approved": false,
+  "origin": "top-left",
+  "canvas": [
+    1632,
+    918
+  ],
+  "ground_x": [
+    0,
+    1631
+  ],
+  "ground_y": 747,
+  "character_foot_y": 747,
+  "suggested_x": [
+    340,
+    800,
+    1280
+  ],
+  "character_frame_px": 288,
+  "front_start_y": 776,
+  "emit": [
+    [
+      244,
+      92
+    ],
+    [
+      580,
+      228
+    ],
+    [
+      956,
+      28
+    ],
+    [
+      1260,
+      44
+    ],
+    [
+      1412,
+      140
+    ]
+  ],
+  "emit_file": "canopy_points.csv",
+  "emit_count": 127,
+  "emit_kind": "env02_leaves_v001",
+  "drip": [
+    [
+      1048,
+      402
+    ],
+    [
+      1491,
+      396
+    ]
+  ],
+  "impact": [
+    [
+      1041,
+      743
+    ],
+    [
+      1498,
+      744
+    ]
+  ],
+  "basin_centers": [
+    [
+      1232,
+      586
+    ],
+    [
+      1278,
+      586
+    ],
+    [
+      1333,
+      586
+    ]
+  ],
+  "lights": [
+    [
+      62,
+      555
+    ],
+    [
+      1012,
+      555
+    ],
+    [
+      1594,
+      555
+    ]
+  ],
+  "shelter": [
+    [
+      1060,
+      347,
+      1474,
+      664
+    ]
+  ],
+  "shelter_format": "approximate xyxy inclusive, midground only; use mask_shelter for pixel tests",
+  "masks": {
+    "basin": "mask_basin.png",
+    "canopy": "mask_canopy.png",
+    "drip": "mask_drip.png",
+    "eave": "mask_eave.png",
+    "ground": "mask_ground.png",
+    "shelter": "mask_shelter.png",
+    "wet": "mask_wet.png"
+  },
+  "mask_channel": "alpha 255 = active",
+  "provenance": {
+    "computed": [
+      "emit",
+      "drip",
+      "emit_count",
+      "front_start_y"
+    ],
+    "suggested": [
+      "suggested_x",
+      "character_frame_px",
+      "shelter",
+      "basin_centers",
+      "impact",
+      "lights"
+    ],
+    "layout": [
+      "ground_x",
+      "ground_y",
+      "character_foot_y"
+    ],
+    "notes": "Drip x chosen by eye, y sampled from traced eaves. Canopy and wet masks use color thresholds. No runtime measurements."
+  }
+}

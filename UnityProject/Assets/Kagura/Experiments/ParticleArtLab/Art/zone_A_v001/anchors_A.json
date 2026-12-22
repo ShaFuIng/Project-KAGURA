@@ -1,0 +1,122 @@
+{
+  "id": "A",
+  "name": "本殿",
+  "approved": false,
+  "origin": "top-left",
+  "canvas": [
+    1632,
+    918
+  ],
+  "ground_x": [
+    0,
+    1631
+  ],
+  "ground_y": 747,
+  "character_foot_y": 747,
+  "character_frame_px": 288,
+  "suggested_x": [
+    435,
+    816,
+    1250
+  ],
+  "front_start_y": 769,
+  "walkway_y": [
+    728,
+    768
+  ],
+  "emit": [
+    [
+      52,
+      44
+    ],
+    [
+      268,
+      108
+    ],
+    [
+      620,
+      108
+    ],
+    [
+      892,
+      148
+    ],
+    [
+      1364,
+      52
+    ],
+    [
+      1532,
+      92
+    ]
+  ],
+  "emit_file": "canopy_points.csv",
+  "emit_count": 97,
+  "emit_kind": "env02_leaves_v003",
+  "drip": [],
+  "impact": [
+    [
+      431,
+      339
+    ],
+    [
+      437,
+      507
+    ],
+    [
+      451,
+      669
+    ]
+  ],
+  "lights": [
+    [
+      354,
+      257
+    ],
+    [
+      511,
+      257
+    ],
+    [
+      430,
+      219
+    ]
+  ],
+  "shelter": [
+    [
+      376,
+      145,
+      488,
+      259
+    ]
+  ],
+  "shelter_format": "xyxy inclusive, midground only",
+  "steps_file": "steps.csv",
+  "masks": {
+    "canopy": "mask_canopy.png",
+    "eave": "mask_eave.png",
+    "ground": "mask_ground.png",
+    "shelter": "mask_shelter.png",
+    "steps": "mask_steps.png",
+    "wet": "mask_wet.png"
+  },
+  "mask_channel": "alpha 255 = active",
+  "provenance": {
+    "computed": [
+      "mask bounds",
+      "binary alpha",
+      "anchor membership",
+      "wet highlights"
+    ],
+    "estimated": [
+      "roof edges",
+      "shelter depth",
+      "step extents",
+      "lights",
+      "drop targets",
+      "walkway",
+      "standing X"
+    ],
+    "unity_tested": false
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": "F",
+  "name": "下山石階與山村",
+  "approved": false,
+  "origin": "top-left",
+  "canvas": [
+    1632,
+    918
+  ],
+  "ground_x": [
+    0,
+    1360
+  ],
+  "ground_y": 747,
+  "character_foot_y": 747,
+  "character_frame_px": 288,
+  "suggested_x": [
+    248,
+    816,
+    1200
+  ],
+  "front_start_y": 773,
+  "front_start_scope": "flat segment only, see front alpha for right edge",
+  "emit": [
+    [
+      748,
+      343
+    ],
+    [
+      1096,
+      379
+    ],
+    [
+      1334,
+      323
+    ]
+  ],
+  "emit_kind": "valley_mist_reference",
+  "emit_layers": [
+    "mist_far",
+    "mist_near",
+    "mist_near"
+  ],
+  "drip": [],
+  "shelter": [],
+  "impact": [
+    [
+      1242,
+      747
+    ],
+    [
+      1438,
+      682
+    ],
+    [
+      1539,
+      780
+    ],
+    [
+      1594,
+      829
+    ]
+  ],
+  "lights": [
+    [
+      36,
+      598
+    ],
+    [
+      434,
+      598
+    ],
+    [
+      1400,
+      577
+    ],
+    [
+      1499,
+      677
+    ],
+    [
+      1608,
+      762
+    ],
+    [
+      805,
+      514
+    ],
+    [
+      943,
+      578
+    ],
+    [
+      1123,
+      489
+    ],
+    [
+      1132,
+      592
+    ],
+    [
+      1227,
+      526
+    ]
+  ],
+  "lanterns": [
+    [
+      36,
+      598
+    ],
+    [
+      434,
+      598
+    ],
+    [
+      1400,
+      577
+    ],
+    [
+      1499,
+      677
+    ],
+    [
+      1608,
+      762
+    ]
+  ],
+  "village": [
+    [
+      805,
+      514
+    ],
+    [
+      943,
+      578
+    ],
+    [
+      1123,
+      489
+    ],
+    [
+      1132,
+      592
+    ],
+    [
+      1227,
+      526
+    ]
+  ],
+  "steps_file": "steps.csv",
+  "step_runs": [
+    [
+      662,
+      714
+    ],
+    [
+      755,
+      850
+    ]
+  ],
+  "masks": {
+    "ground": "mask_ground.png",
+    "lanterns": "mask_lanterns.png",
+    "mist_far": "mask_mist_far.png",
+    "mist_near": "mask_mist_near.png",
+    "paddy": "mask_paddy.png",
+    "steps": "mask_steps.png",
+    "wet": "mask_wet.png",
+    "windows": "mask_windows.png"
+  },
+  "mask_channel": "alpha 255 = active",
+  "provenance": {
+    "computed": [
+      "alpha bounds",
+      "window and light membership",
+      "wet and paddy color selection",
+      "composite match"
+    ],
+    "estimated": [
+      "step widths",
+      "ridge and field outlines",
+      "lamp and window locations",
+      "standing X"
+    ],
+    "unity_tested": false
+  }
+}

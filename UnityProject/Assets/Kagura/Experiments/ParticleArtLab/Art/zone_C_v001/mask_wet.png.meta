@@ -1,0 +1,3458 @@
+fileFormatVersion: 2
+guid: 16b5e29390d17224e8b4a8791505a0ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3894002531455820333
+    second: mask_wet_0
+  - first:
+      213: 2829290029861022023
+    second: mask_wet_1
+  - first:
+      213: -204501447933063624
+    second: mask_wet_2
+  - first:
+      213: -3428991416949356976
+    second: mask_wet_3
+  - first:
+      213: 7051564717131980067
+    second: mask_wet_4
+  - first:
+      213: 3669880932138077625
+    second: mask_wet_5
+  - first:
+      213: -6413500115338510489
+    second: mask_wet_6
+  - first:
+      213: -8466855497049736230
+    second: mask_wet_7
+  - first:
+      213: -3493384488439993417
+    second: mask_wet_8
+  - first:
+      213: 8800214433036604632
+    second: mask_wet_9
+  - first:
+      213: 8766848554585600502
+    second: mask_wet_10
+  - first:
+      213: 7600341030344594502
+    second: mask_wet_11
+  - first:
+      213: -8392056863145150601
+    second: mask_wet_12
+  - first:
+      213: -7981989367506079091
+    second: mask_wet_13
+  - first:
+      213: 1157299337632548480
+    second: mask_wet_14
+  - first:
+      213: -4725880474468933482
+    second: mask_wet_15
+  - first:
+      213: 2135160599691194826
+    second: mask_wet_16
+  - first:
+      213: 464494735361772158
+    second: mask_wet_17
+  - first:
+      213: 4504737829372747839
+    second: mask_wet_18
+  - first:
+      213: -982071986264805667
+    second: mask_wet_19
+  - first:
+      213: 1998263118474197204
+    second: mask_wet_20
+  - first:
+      213: -1885456917353260669
+    second: mask_wet_21
+  - first:
+      213: 1992803324829546298
+    second: mask_wet_22
+  - first:
+      213: 3971084712846278356
+    second: mask_wet_23
+  - first:
+      213: 7474973051068693223
+    second: mask_wet_24
+  - first:
+      213: -3140945920356130298
+    second: mask_wet_25
+  - first:
+      213: -156380174240333881
+    second: mask_wet_26
+  - first:
+      213: 8925033027074636666
+    second: mask_wet_27
+  - first:
+      213: -5056870564125358080
+    second: mask_wet_28
+  - first:
+      213: 2492998421644442424
+    second: mask_wet_29
+  - first:
+      213: -8360839690719495273
+    second: mask_wet_30
+  - first:
+      213: -5067996090534000012
+    second: mask_wet_31
+  - first:
+      213: 1120502930863635823
+    second: mask_wet_32
+  - first:
+      213: 5242402621572250300
+    second: mask_wet_33
+  - first:
+      213: -2149648607625713931
+    second: mask_wet_34
+  - first:
+      213: 1913910772489545515
+    second: mask_wet_35
+  - first:
+      213: 5593619273557537396
+    second: mask_wet_36
+  - first:
+      213: 1659745064104985059
+    second: mask_wet_37
+  - first:
+      213: 1088229324608543138
+    second: mask_wet_38
+  - first:
+      213: -3203768914501040441
+    second: mask_wet_39
+  - first:
+      213: -3672807143355702214
+    second: mask_wet_40
+  - first:
+      213: 3389661059775809803
+    second: mask_wet_41
+  - first:
+      213: -5274644270358294107
+    second: mask_wet_42
+  - first:
+      213: 8712708491593938899
+    second: mask_wet_43
+  - first:
+      213: 7048587845270195267
+    second: mask_wet_44
+  - first:
+      213: -7980445170584880540
+    second: mask_wet_45
+  - first:
+      213: -3651138544473937966
+    second: mask_wet_46
+  - first:
+      213: 554890956970441275
+    second: mask_wet_47
+  - first:
+      213: 740865030630285139
+    second: mask_wet_48
+  - first:
+      213: -1152702309794953395
+    second: mask_wet_49
+  - first:
+      213: 4960019412506788654
+    second: mask_wet_50
+  - first:
+      213: 8837209657832401948
+    second: mask_wet_51
+  - first:
+      213: -2004057541259055468
+    second: mask_wet_52
+  - first:
+      213: -986029453425614928
+    second: mask_wet_53
+  - first:
+      213: -883632942539718237
+    second: mask_wet_54
+  - first:
+      213: 431577294619467958
+    second: mask_wet_55
+  - first:
+      213: -3769768901979287764
+    second: mask_wet_56
+  - first:
+      213: -5655496518256171878
+    second: mask_wet_57
+  - first:
+      213: 2997777815528649435
+    second: mask_wet_58
+  - first:
+      213: -5387573521047253111
+    second: mask_wet_59
+  - first:
+      213: -5495817213776506634
+    second: mask_wet_60
+  - first:
+      213: -6735586278144797106
+    second: mask_wet_61
+  - first:
+      213: -8302658336840318164
+    second: mask_wet_62
+  - first:
+      213: 8721652253414934311
+    second: mask_wet_63
+  - first:
+      213: -5268370309079524305
+    second: mask_wet_64
+  - first:
+      213: 497252441289047855
+    second: mask_wet_65
+  - first:
+      213: -3113791097340803299
+    second: mask_wet_66
+  - first:
+      213: 6039287922822268222
+    second: mask_wet_67
+  - first:
+      213: -4598323635849756305
+    second: mask_wet_68
+  - first:
+      213: -5276515915019542121
+    second: mask_wet_69
+  - first:
+      213: 7751001039417032643
+    second: mask_wet_70
+  - first:
+      213: 1457265758907106426
+    second: mask_wet_71
+  - first:
+      213: 2367666488542636029
+    second: mask_wet_72
+  - first:
+      213: -3903365673566979864
+    second: mask_wet_73
+  - first:
+      213: 8683254842372139157
+    second: mask_wet_74
+  - first:
+      213: -9048511462917086956
+    second: mask_wet_75
+  - first:
+      213: -6521463347184449083
+    second: mask_wet_76
+  - first:
+      213: -2058977333977131689
+    second: mask_wet_77
+  - first:
+      213: 6500393412508918619
+    second: mask_wet_78
+  - first:
+      213: -6246976287656965253
+    second: mask_wet_79
+  - first:
+      213: 6736719294618219029
+    second: mask_wet_80
+  - first:
+      213: -1976539279686019579
+    second: mask_wet_81
+  - first:
+      213: 5250839389182049193
+    second: mask_wet_82
+  - first:
+      213: 1566656083115603403
+    second: mask_wet_83
+  - first:
+      213: -3177226601788785681
+    second: mask_wet_84
+  - first:
+      213: 1662401764575269733
+    second: mask_wet_85
+  - first:
+      213: 4018318151248773664
+    second: mask_wet_86
+  - first:
+      213: -6559748029832121984
+    second: mask_wet_87
+  - first:
+      213: 4772343567274229115
+    second: mask_wet_88
+  - first:
+      213: -8855072264959162385
+    second: mask_wet_89
+  - first:
+      213: 7814605865916629468
+    second: mask_wet_90
+  - first:
+      213: 653853107769206644
+    second: mask_wet_91
+  - first:
+      213: 7390161249380637507
+    second: mask_wet_92
+  - first:
+      213: -8750406357748385466
+    second: mask_wet_93
+  - first:
+      213: -4957801174639987645
+    second: mask_wet_94
+  - first:
+      213: 262277021478010710
+    second: mask_wet_95
+  - first:
+      213: 6212986403423408625
+    second: mask_wet_96
+  - first:
+      213: -2112366566807418927
+    second: mask_wet_97
+  - first:
+      213: -3219804733574044497
+    second: mask_wet_98
+  - first:
+      213: -3022019280288799152
+    second: mask_wet_99
+  - first:
+      213: -896407266844271216
+    second: mask_wet_100
+  - first:
+      213: 8151101080539489538
+    second: mask_wet_101
+  - first:
+      213: 6127884360880162085
+    second: mask_wet_102
+  - first:
+      213: 4186162714336821974
+    second: mask_wet_103
+  - first:
+      213: 5119079558507401687
+    second: mask_wet_104
+  - first:
+      213: 9016863975314488844
+    second: mask_wet_105
+  - first:
+      213: 174314792697728614
+    second: mask_wet_106
+  - first:
+      213: -8770333596431286523
+    second: mask_wet_107
+  - first:
+      213: 1249310615538921259
+    second: mask_wet_108
+  - first:
+      213: 3644719460807016480
+    second: mask_wet_109
+  - first:
+      213: -7949395853225728458
+    second: mask_wet_110
+  - first:
+      213: 6913160491965796928
+    second: mask_wet_111
+  - first:
+      213: -7942474400885444224
+    second: mask_wet_112
+  - first:
+      213: 1871885836969923616
+    second: mask_wet_113
+  - first:
+      213: 7395105356596654596
+    second: mask_wet_114
+  - first:
+      213: 7215858038284253694
+    second: mask_wet_115
+  - first:
+      213: -4623353777904912102
+    second: mask_wet_116
+  - first:
+      213: 4809252203020519285
+    second: mask_wet_117
+  - first:
+      213: -5353874533091975527
+    second: mask_wet_118
+  - first:
+      213: -1415357081271625801
+    second: mask_wet_119
+  - first:
+      213: -1871471381426717321
+    second: mask_wet_120
+  - first:
+      213: -3217010619098632901
+    second: mask_wet_121
+  - first:
+      213: -7694052736854135585
+    second: mask_wet_122
+  - first:
+      213: -336199392921926347
+    second: mask_wet_123
+  - first:
+      213: 7546045828656196277
+    second: mask_wet_124
+  - first:
+      213: 2761118018640554422
+    second: mask_wet_125
+  - first:
+      213: -6895702221723542027
+    second: mask_wet_126
+  - first:
+      213: -3176379707250597293
+    second: mask_wet_127
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0, y: 1}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mask_wet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 161
+        width: 107
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd9a163459b5f9c0800000000000000
+      internalID: -3894002531455820333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 191
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749ab6cba48a34720800000000000000
+      internalID: 2829290029861022023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_2
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 188
+        width: 47
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e85ef3407792df0800000000000000
+      internalID: -204501447933063624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_3
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 174
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056cede4976c960d0800000000000000
+      internalID: -3428991416949356976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_4
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 178
+        width: 56
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d545bdfb03cd160800000000000000
+      internalID: 7051564717131980067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_5
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 181
+        width: 75
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdc11093490ee230800000000000000
+      internalID: 3669880932138077625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_6
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 168
+        width: 71
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f325210abaef6a0800000000000000
+      internalID: -6413500115338510489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_7
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 161
+        width: 138
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb79c5e8cfaf7a80800000000000000
+      internalID: -8466855497049736230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_8
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 195
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbaca60151058fc0800000000000000
+      internalID: -3493384488439993417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_9
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 188
+        width: 81
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4996cb664a02a70800000000000000
+      internalID: 8800214433036604632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_10
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 177
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1b8b7cf4a1aa970800000000000000
+      internalID: 8766848554585600502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_11
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 177
+        width: 94
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644148516e5d97960800000000000000
+      internalID: 7600341030344594502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_12
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 188
+        width: 50
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777ba59febc698b80800000000000000
+      internalID: -8392056863145150601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_13
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 173
+        width: 91
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82fadce5f64a3190800000000000000
+      internalID: -7981989367506079091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_14
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 187
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086026ead9d8f0010800000000000000
+      internalID: 1157299337632548480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_15
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 193
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690235c4fbc4a6eb0800000000000000
+      internalID: -4725880474468933482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_16
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 184
+        width: 110
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1f00bb04d91ad10800000000000000
+      internalID: 2135160599691194826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_17
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 192
+        width: 26
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a07453087327600800000000000000
+      internalID: 464494735361772158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_18
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 191
+        width: 31
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30e60e403b048e30800000000000000
+      internalID: 4504737829372747839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_19
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 188
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddee2d25bbafe52f0800000000000000
+      internalID: -982071986264805667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_20
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 188
+        width: 71
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d83b6018b14bbb10800000000000000
+      internalID: 1998263118474197204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_21
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 188
+        width: 40
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3891bd95ce285d5e0800000000000000
+      internalID: -1885456917353260669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_22
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 194
+        width: 68
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37beabc01cd7ab10800000000000000
+      internalID: 1992803324829546298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_23
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 194
+        width: 38
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4debf22b1802c1730800000000000000
+      internalID: 3971084712846278356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_24
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 176
+        width: 159
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea3196c2607cb760800000000000000
+      internalID: 7474973051068693223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_25
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 194
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602e57ea35e1964d0800000000000000
+      internalID: -3140945920356130298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_26
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 193
+        width: 58
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfbd706f0d64ddf0800000000000000
+      internalID: -156380174240333881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_27
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 192
+        width: 106
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bb96350461cdb70800000000000000
+      internalID: 8925033027074636666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_28
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 192
+        width: 65
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008cd2ea30362d9b0800000000000000
+      internalID: -5056870564125358080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_29
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 185
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bf9b32bd8e89220800000000000000
+      internalID: 2492998421644442424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_30
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 192
+        width: 57
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b7da2599458fb80800000000000000
+      internalID: -8360839690719495273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_31
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 195
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a07a4386cdaa9b0800000000000000
+      internalID: -5067996090534000012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_32
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 188
+        width: 56
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d39eb9a73dc8f00800000000000000
+      internalID: 1120502930863635823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_33
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 188
+        width: 72
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbaf36ca861c0c840800000000000000
+      internalID: 5242402621572250300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_34
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 179
+        width: 50
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f66e8e0bf9ea22e0800000000000000
+      internalID: -2149648607625713931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_35
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 177
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27680e05b39f8a10800000000000000
+      internalID: 1913910772489545515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_36
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 177
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472fc21d71780ad40800000000000000
+      internalID: 5593619273557537396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_37
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 187
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e18fa39759980710800000000000000
+      internalID: 1659745064104985059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_38
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 183
+        width: 51
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a994771eca2a1f00800000000000000
+      internalID: 1088229324608543138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_39
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 178
+        width: 47
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c60ab4852de983d0800000000000000
+      internalID: -3203768914501040441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_40
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 181
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3424cbcc51970dc0800000000000000
+      internalID: -3672807143355702214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_41
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 179
+        width: 34
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0949e056ce7a0f20800000000000000
+      internalID: 3389661059775809803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_42
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 188
+        width: 68
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a19ebc7bf2bcc6b0800000000000000
+      internalID: -5274644270358294107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_43
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 183
+        width: 46
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d77cf01632c9e870800000000000000
+      internalID: 8712708491593938899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_44
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 177
+        width: 68
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c477ddc4d91d160800000000000000
+      internalID: 7048587845270195267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_45
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 184
+        width: 237
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a7ec94663cf3190800000000000000
+      internalID: -7980445170584880540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_46
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 182
+        width: 48
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7e4ee96dc845dc0800000000000000
+      internalID: -3651138544473937966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_47
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 177
+        width: 63
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3abc4ba26e53b700800000000000000
+      internalID: 554890956970441275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_48
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 185
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f1a31f1d4184a00800000000000000
+      internalID: 740865030630285139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_49
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 180
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4746e44b57c000f0800000000000000
+      internalID: -1152702309794953395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_50
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 185
+        width: 70
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e234289506785d440800000000000000
+      internalID: 4960019412506788654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_51
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 177
+        width: 68
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c60ccbc5314aa70800000000000000
+      internalID: 8837209657832401948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_52
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 178
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49eafcfb8482034e0800000000000000
+      internalID: -2004057541259055468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_53
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 177
+        width: 65
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf5e72bf6be052f0800000000000000
+      internalID: -986029453425614928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_54
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 178
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1461c3584bcb3f0800000000000000
+      internalID: -883632942539718237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_55
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 176
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0eaea43454df500800000000000000
+      internalID: 431577294619467958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_56
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fc53028271fabc0800000000000000
+      internalID: -3769768901979287764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_57
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 176
+        width: 123
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94e1e871e3a381b0800000000000000
+      internalID: -5655496518256171878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_58
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 178
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2b1225a0f3a9920800000000000000
+      internalID: 2997777815528649435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_59
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 161
+        width: 51
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f8dac5d6e7b35b0800000000000000
+      internalID: -5387573521047253111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_60
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 179
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0df56bc5feab3b0800000000000000
+      internalID: -5495817213776506634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_61
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 179
+        width: 27
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e461f2977f36682a0800000000000000
+      internalID: -6735586278144797106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_62
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 161
+        width: 462
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2382356b3807cc80800000000000000
+      internalID: -8302658336840318164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_63
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 177
+        width: 92
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7274843e388890970800000000000000
+      internalID: 8721652253414934311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_64
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 180
+        width: 54
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c991eed1df2e6b0800000000000000
+      internalID: -5268370309079524305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_65
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 178
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fbab6f57896e600800000000000000
+      internalID: 497252441289047855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_66
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 176
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d174a3a9e7799c4d0800000000000000
+      internalID: -3113791097340803299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_67
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 162
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35c0284e5cdfc350800000000000000
+      internalID: 6039287922822268222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_68
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 177
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6184e224097f20c0800000000000000
+      internalID: -4598323635849756305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_69
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 162
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791a0914bbc06c6b0800000000000000
+      internalID: -5276515915019542121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_70
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 162
+        width: 58
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfb228f066119b60800000000000000
+      internalID: 7751001039417032643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_71
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 167
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a748ffe9c7f393410800000000000000
+      internalID: 1457265758907106426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_72
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 163
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df72e2c7024abd020800000000000000
+      internalID: 2367666488542636029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_73
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 162
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8369ec99574d9c0800000000000000
+      internalID: -3903365673566979864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_74
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 168
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59828c5f54e118870800000000000000
+      internalID: 8683254842372139157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_75
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 161
+        width: 50
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411e6caf3ca3d6280800000000000000
+      internalID: -9048511462917086956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_76
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 161
+        width: 82
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9475f43ab1f75a0800000000000000
+      internalID: -6521463347184449083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_77
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 165
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75556bf060b0d63e0800000000000000
+      internalID: -2058977333977131689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_78
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 161
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5322ec3e59063a50800000000000000
+      internalID: 6500393412508918619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_79
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 162
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b0bed0a284e49a0800000000000000
+      internalID: -6246976287656965253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_80
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 161
+        width: 136
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5123d3b7182ad7d50800000000000000
+      internalID: 6736719294618219029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_81
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 162
+        width: 84
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50655bd4ffbe194e0800000000000000
+      internalID: -1976539279686019579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_82
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 173
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab33d4ba9abed840800000000000000
+      internalID: 5250839389182049193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_83
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 162
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc57f473861edb510800000000000000
+      internalID: 1566656083115603403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_84
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 162
+        width: 85
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb35754d3938e3d0800000000000000
+      internalID: -3177226601788785681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_85
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 162
+        width: 42
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563dd7bd899021710800000000000000
+      internalID: 1662401764575269733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_86
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 161
+        width: 38
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02200bf811fe3c730800000000000000
+      internalID: 4018318151248773664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_87
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 166
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081b9c10ce717f4a0800000000000000
+      internalID: -6559748029832121984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_88
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 148
+        width: 43
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d30818035ca3240800000000000000
+      internalID: 4772343567274229115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_89
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 145
+        width: 86
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe702b2f0b67c1580800000000000000
+      internalID: -8855072264959162385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_90
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 162
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd105a9a1ae037c60800000000000000
+      internalID: 7814605865916629468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_91
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 163
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4776edfefe3f21900800000000000000
+      internalID: 653853107769206644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_92
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 163
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b903660802f8660800000000000000
+      internalID: 7390161249380637507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_93
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 156
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649761e77cf409680800000000000000
+      internalID: -8750406357748385466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_94
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 165
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344b196691a523bb0800000000000000
+      internalID: -4957801174639987645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_95
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 163
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fb1f9bf8bc3a300800000000000000
+      internalID: 262277021478010710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_96
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 162
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f152625736f83650800000000000000
+      internalID: 6212986403423408625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_97
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 162
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7480e9ccd5fa2e0800000000000000
+      internalID: -2112366566807418927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_98
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 163
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4a23177a4f053d0800000000000000
+      internalID: -3219804733574044497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_99
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 161
+        width: 22
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0562106d971af06d0800000000000000
+      internalID: -3022019280288799152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 145
+        width: 113
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d1ba517525f83f0800000000000000
+      internalID: -896407266844271216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_101
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 147
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205ebd11f378e1170800000000000000
+      internalID: 8151101080539489538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_102
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 145
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5250feafb5e9a0550800000000000000
+      internalID: 6127884360880162085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_103
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 149
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d208083fcc381a30800000000000000
+      internalID: 4186162714336821974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_104
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 145
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d11cc58cbf9a0740800000000000000
+      internalID: 5119079558507401687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_105
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 151
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ef2ac1306522d70800000000000000
+      internalID: 9016863975314488844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_106
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 145
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e08d1616a4b6200800000000000000
+      internalID: 174314792697728614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_107
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 148
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ff90faf04894680800000000000000
+      internalID: -8770333596431286523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_108
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 145
+        width: 155
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f625db261765110800000000000000
+      internalID: 1249310615538921259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_109
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 145
+        width: 47
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0200b5ff905a49230800000000000000
+      internalID: 3644719460807016480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_110
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 145
+        width: 118
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6366485d6921ea190800000000000000
+      internalID: -7949395853225728458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_111
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 145
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042d2e607da70ff50800000000000000
+      internalID: 6913160491965796928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_112
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 155
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081f6990d99a6c190800000000000000
+      internalID: -7942474400885444224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_113
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 148
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0245da440464af910800000000000000
+      internalID: 1871885836969923616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_114
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 145
+        width: 162
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40238801421b0a660800000000000000
+      internalID: 7395105356596654596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_115
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 149
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9749197a0e32460800000000000000
+      internalID: 7215858038284253694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_116
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 145
+        width: 110
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a19740d0c3c86dfb0800000000000000
+      internalID: -4623353777904912102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_117
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 145
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5778d4ce565edb240800000000000000
+      internalID: 4809252203020519285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_118
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 145
+        width: 90
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99eda0b6a7733b5b0800000000000000
+      internalID: -5353874533091975527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_119
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 145
+        width: 155
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b79874cb34ab5ce0800000000000000
+      internalID: -1415357081271625801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_120
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 145
+        width: 130
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d30cea1b23706e0800000000000000
+      internalID: -1871471381426717321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_121
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 145
+        width: 86
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d67f9e2e1ea53d0800000000000000
+      internalID: -3217010619098632901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_122
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 145
+        width: 77
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdcefa8fccb393590800000000000000
+      internalID: -7694052736854135585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_123
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 152
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535cf23fe64955bf0800000000000000
+      internalID: -336199392921926347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_124
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 145
+        width: 122
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5baeed353b0f8b860800000000000000
+      internalID: 7546045828656196277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_125
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 145
+        width: 67
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9200c7536715620800000000000000
+      internalID: 2761118018640554422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_126
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 145
+        width: 41
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fddb454d5b8d40a0800000000000000
+      internalID: -6895702221723542027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mask_wet_127
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 145
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352a1954c7b3be3d0800000000000000
+      internalID: -3176379707250597293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mask_wet_0: -3894002531455820333
+      mask_wet_1: 2829290029861022023
+      mask_wet_10: 8766848554585600502
+      mask_wet_100: -896407266844271216
+      mask_wet_101: 8151101080539489538
+      mask_wet_102: 6127884360880162085
+      mask_wet_103: 4186162714336821974
+      mask_wet_104: 5119079558507401687
+      mask_wet_105: 9016863975314488844
+      mask_wet_106: 174314792697728614
+      mask_wet_107: -8770333596431286523
+      mask_wet_108: 1249310615538921259
+      mask_wet_109: 3644719460807016480
+      mask_wet_11: 7600341030344594502
+      mask_wet_110: -7949395853225728458
+      mask_wet_111: 6913160491965796928
+      mask_wet_112: -7942474400885444224
+      mask_wet_113: 1871885836969923616
+      mask_wet_114: 7395105356596654596
+      mask_wet_115: 7215858038284253694
+      mask_wet_116: -4623353777904912102
+      mask_wet_117: 4809252203020519285
+      mask_wet_118: -5353874533091975527
+      mask_wet_119: -1415357081271625801
+      mask_wet_12: -8392056863145150601
+      mask_wet_120: -1871471381426717321
+      mask_wet_121: -3217010619098632901
+      mask_wet_122: -7694052736854135585
+      mask_wet_123: -336199392921926347
+      mask_wet_124: 7546045828656196277
+      mask_wet_125: 2761118018640554422
+      mask_wet_126: -6895702221723542027
+      mask_wet_127: -3176379707250597293
+      mask_wet_13: -7981989367506079091
+      mask_wet_14: 1157299337632548480
+      mask_wet_15: -4725880474468933482
+      mask_wet_16: 2135160599691194826
+      mask_wet_17: 464494735361772158
+      mask_wet_18: 4504737829372747839
+      mask_wet_19: -982071986264805667
+      mask_wet_2: -204501447933063624
+      mask_wet_20: 1998263118474197204
+      mask_wet_21: -1885456917353260669
+      mask_wet_22: 1992803324829546298
+      mask_wet_23: 3971084712846278356
+      mask_wet_24: 7474973051068693223
+      mask_wet_25: -3140945920356130298
+      mask_wet_26: -156380174240333881
+      mask_wet_27: 8925033027074636666
+      mask_wet_28: -5056870564125358080
+      mask_wet_29: 2492998421644442424
+      mask_wet_3: -3428991416949356976
+      mask_wet_30: -8360839690719495273
+      mask_wet_31: -5067996090534000012
+      mask_wet_32: 1120502930863635823
+      mask_wet_33: 5242402621572250300
+      mask_wet_34: -2149648607625713931
+      mask_wet_35: 1913910772489545515
+      mask_wet_36: 5593619273557537396
+      mask_wet_37: 1659745064104985059
+      mask_wet_38: 1088229324608543138
+      mask_wet_39: -3203768914501040441
+      mask_wet_4: 7051564717131980067
+      mask_wet_40: -3672807143355702214
+      mask_wet_41: 3389661059775809803
+      mask_wet_42: -5274644270358294107
+      mask_wet_43: 8712708491593938899
+      mask_wet_44: 7048587845270195267
+      mask_wet_45: -7980445170584880540
+      mask_wet_46: -3651138544473937966
+      mask_wet_47: 554890956970441275
+      mask_wet_48: 740865030630285139
+      mask_wet_49: -1152702309794953395
+      mask_wet_5: 3669880932138077625
+      mask_wet_50: 4960019412506788654
+      mask_wet_51: 8837209657832401948
+      mask_wet_52: -2004057541259055468
+      mask_wet_53: -986029453425614928
+      mask_wet_54: -883632942539718237
+      mask_wet_55: 431577294619467958
+      mask_wet_56: -3769768901979287764
+      mask_wet_57: -5655496518256171878
+      mask_wet_58: 2997777815528649435
+      mask_wet_59: -5387573521047253111
+      mask_wet_6: -6413500115338510489
+      mask_wet_60: -5495817213776506634
+      mask_wet_61: -6735586278144797106
+      mask_wet_62: -8302658336840318164
+      mask_wet_63: 8721652253414934311
+      mask_wet_64: -5268370309079524305
+      mask_wet_65: 497252441289047855
+      mask_wet_66: -3113791097340803299
+      mask_wet_67: 6039287922822268222
+      mask_wet_68: -4598323635849756305
+      mask_wet_69: -5276515915019542121
+      mask_wet_7: -8466855497049736230
+      mask_wet_70: 7751001039417032643
+      mask_wet_71: 1457265758907106426
+      mask_wet_72: 2367666488542636029
+      mask_wet_73: -3903365673566979864
+      mask_wet_74: 8683254842372139157
+      mask_wet_75: -9048511462917086956
+      mask_wet_76: -6521463347184449083
+      mask_wet_77: -2058977333977131689
+      mask_wet_78: 6500393412508918619
+      mask_wet_79: -6246976287656965253
+      mask_wet_8: -3493384488439993417
+      mask_wet_80: 6736719294618219029
+      mask_wet_81: -1976539279686019579
+      mask_wet_82: 5250839389182049193
+      mask_wet_83: 1566656083115603403
+      mask_wet_84: -3177226601788785681
+      mask_wet_85: 1662401764575269733
+      mask_wet_86: 4018318151248773664
+      mask_wet_87: -6559748029832121984
+      mask_wet_88: 4772343567274229115
+      mask_wet_89: -8855072264959162385
+      mask_wet_9: 8800214433036604632
+      mask_wet_90: 7814605865916629468
+      mask_wet_91: 653853107769206644
+      mask_wet_92: 7390161249380637507
+      mask_wet_93: -8750406357748385466
+      mask_wet_94: -4957801174639987645
+      mask_wet_95: 262277021478010710
+      mask_wet_96: 6212986403423408625
+      mask_wet_97: -2112366566807418927
+      mask_wet_98: -3219804733574044497
+      mask_wet_99: -3022019280288799152
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

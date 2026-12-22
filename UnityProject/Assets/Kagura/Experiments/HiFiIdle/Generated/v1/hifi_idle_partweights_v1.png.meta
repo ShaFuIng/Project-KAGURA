@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: 64eabd5c3545ae5408265bd9d26d7d7c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4629408756746674839
+    second: hifi_idle_partweights_v1_0
+  - first:
+      213: -6446229843785345580
+    second: hifi_idle_partweights_v1_1
+  - first:
+      213: 5390140367333393756
+    second: hifi_idle_partweights_v1_2
+  - first:
+      213: -8166242605699818376
+    second: hifi_idle_partweights_v1_3
+  - first:
+      213: -3931165450458955065
+    second: hifi_idle_partweights_v1_4
+  - first:
+      213: -30602832755022301
+    second: hifi_idle_partweights_v1_5
+  - first:
+      213: -8677261161212565872
+    second: hifi_idle_partweights_v1_6
+  - first:
+      213: 2804543187906898764
+    second: hifi_idle_partweights_v1_7
+  - first:
+      213: 4393420093772973802
+    second: hifi_idle_partweights_v1_8
+  - first:
+      213: 1960281988517904555
+    second: hifi_idle_partweights_v1_9
+  - first:
+      213: -2576208445239046474
+    second: hifi_idle_partweights_v1_10
+  - first:
+      213: 1442227095152606318
+    second: hifi_idle_partweights_v1_11
+  - first:
+      213: 3898835178187459190
+    second: hifi_idle_partweights_v1_12
+  - first:
+      213: -8806339291362187970
+    second: hifi_idle_partweights_v1_13
+  - first:
+      213: 4707440601464275470
+    second: hifi_idle_partweights_v1_14
+  - first:
+      213: -4522943879326943856
+    second: hifi_idle_partweights_v1_15
+  - first:
+      213: -6021936409313584053
+    second: hifi_idle_partweights_v1_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_0
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 272
+        width: 251
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792e7f19cb6fe3040800000000000000
+      internalID: 4629408756746674839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_1
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 902
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d517a45c146a86a0800000000000000
+      internalID: -6446229843785345580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_2
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 888
+        width: 78
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55866c1b10adca40800000000000000
+      internalID: 5390140367333393756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_3
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 329
+        width: 248
+        height: 699
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c1a91ed9dabae80800000000000000
+      internalID: -8166242605699818376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_4
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 750
+        width: 104
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c20b1cd9d1b179c0800000000000000
+      internalID: -3931165450458955065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_5
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 886
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3262480c2e6439ff0800000000000000
+      internalID: -30602832755022301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_6
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 669
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096a1aea2fc249780800000000000000
+      internalID: -8677261161212565872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_7
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 635
+        width: 86
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bae689b2dbbe620800000000000000
+      internalID: 2804543187906898764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_8
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 598
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6c6664c4098fc30800000000000000
+      internalID: 4393420093772973802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_9
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 487
+        width: 22
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0c4312512543b10800000000000000
+      internalID: 1960281988517904555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_10
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 433
+        width: 59
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be4a2281187f3cd0800000000000000
+      internalID: -2576208445239046474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_11
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 465
+        width: 103
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cb30cd6e1d30410800000000000000
+      internalID: 1442227095152606318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_12
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 204
+        width: 134
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a09a900f17b1630800000000000000
+      internalID: 3898835178187459190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_13
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 382
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35aace821999c580800000000000000
+      internalID: -8806339291362187970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_14
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 164
+        width: 89
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0287833940345140800000000000000
+      internalID: 4707440601464275470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_15
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 235
+        width: 48
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095b0bd51864b31c0800000000000000
+      internalID: -4522943879326943856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_idle_partweights_v1_16
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 229
+        width: 59
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c5fd6cdb8cd6ca0800000000000000
+      internalID: -6021936409313584053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hifi_idle_partweights_v1_0: 4629408756746674839
+      hifi_idle_partweights_v1_1: -6446229843785345580
+      hifi_idle_partweights_v1_10: -2576208445239046474
+      hifi_idle_partweights_v1_11: 1442227095152606318
+      hifi_idle_partweights_v1_12: 3898835178187459190
+      hifi_idle_partweights_v1_13: -8806339291362187970
+      hifi_idle_partweights_v1_14: 4707440601464275470
+      hifi_idle_partweights_v1_15: -4522943879326943856
+      hifi_idle_partweights_v1_16: -6021936409313584053
+      hifi_idle_partweights_v1_2: 5390140367333393756
+      hifi_idle_partweights_v1_3: -8166242605699818376
+      hifi_idle_partweights_v1_4: -3931165450458955065
+      hifi_idle_partweights_v1_5: -30602832755022301
+      hifi_idle_partweights_v1_6: -8677261161212565872
+      hifi_idle_partweights_v1_7: 2804543187906898764
+      hifi_idle_partweights_v1_8: 4393420093772973802
+      hifi_idle_partweights_v1_9: 1960281988517904555
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

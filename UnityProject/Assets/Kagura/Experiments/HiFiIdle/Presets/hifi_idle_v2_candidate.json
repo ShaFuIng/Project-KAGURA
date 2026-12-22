@@ -1,0 +1,22 @@
+{
+    "breathBpm": 16.0,
+    "breathAmplitude": 1.5,
+    "wind": 0.5,
+    "gust": 0.4000000059604645,
+    "inertia": 1.2300000190734863,
+    "chest": 1.5,
+    "shoulders": 1.3969839811325073,
+    "head": 0.6000000238418579,
+    "belt": 1.6037335395812988,
+    "sleeves": 2.0,
+    "hair": 2.0,
+    "tails": 2.0003602504730225,
+    "tassels": 3.0,
+    "talismans": 3.0,
+    "bodySway": 1.840000033378601,
+    "skirt": 1.8037335872650146,
+    "apron": 1.0,
+    "legs": 1.0026493072509766,
+    "loopSync": true,
+    "breathVariation": 0.1
+}

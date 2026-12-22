@@ -1,0 +1,66 @@
+{
+  "asset_id": "zone_c_v001",
+  "approved": true,
+  "canvas": [
+    1632,
+    918
+  ],
+  "origin": "top-left",
+  "source": "ArtSource/Environment/shrine_vfx_refs_v001/C.png",
+  "source_sha256": "98b313d01d324efdcc4ea3813372aefad09a1e3d11d601f4d4f96080acf66984",
+  "layers": [
+    {
+      "file": "zonec_l00_back_v001.png",
+      "sort_order": 0,
+      "position_px": [
+        0,
+        0
+      ],
+      "expected_size": [
+        1632,
+        918
+      ],
+      "opaque": true
+    },
+    {
+      "file": "zonec_l20_front_v001.png",
+      "sort_order": 20,
+      "position_px": [
+        0,
+        0
+      ],
+      "expected_size": [
+        1632,
+        918
+      ]
+    }
+  ],
+  "character_sort_order": 10,
+  "ground_y": 747,
+  "anchors": "anchors_C.json",
+  "view": "view.png",
+  "review_only": "review.png",
+  "files_sha256": {
+    "anchors_C.json": "764db0600beffe598422aebe208ac074c6cc52979a71fa66c003995ed89d3f44",
+    "canopy_points.csv": "1040c9e650947d3eaeffd2bd55e363bb5d080b1bafce88cc4aa1116cdcdf54fa",
+    "layers.json": "bb5625790bf1ed4276452d856ed05ec33db0f515703c3d75ed3c34f9716e5fdf",
+    "mask_canopy.png": "47b00f74299476fa364d74ba2d97d73fcff6b49bf7e73a146eb38e0ae93d1443",
+    "mask_drip.png": "af36007447673f2ed0b77e8d1b2111a9a2db45fa5b767aafa3110df054699007",
+    "mask_eave.png": "1caed403534b2359835837fc7de1d0c26a69b9e1d87f5f432d6e6997fe40184a",
+    "mask_ground.png": "e89ea63e84d935e47d992fada5880de0d09110d4310620430e7ff833af5363a9",
+    "mask_shelter.png": "98559bc58b36a52f283a5c7141a0458f92320b78b55cf03529dbae9d29361969",
+    "mask_wet.png": "ef0c87758ef19216da346d9c592db8ef2ac1aba71af97aa33c32b06ffc90bad8",
+    "review.png": "160003ec9b9dee4afeb8104b4333bd9f2c9f966343baef52825adfebf44e2b42",
+    "view.png": "30c7922d5ed7d1e4bca119909f1d25e569d826ac7850fe07cf64c0df7274e67e",
+    "zonec_l00_back_v001.png": "5daf1d613c2b4f16b53f2b3284317ad05df6b8519daa6b9cd37aeb213fd8a421",
+    "zonec_l20_front_v001.png": "c97cef8af24904922956c2cdfdb29a5bb0329496a28b870dee2865284fede979"
+  },
+  "approval": {
+    "approved_by": "user",
+    "approved_at": "2026-12-16",
+    "quote": "好，C 區神樂廣場正式核准，整理好給 Claude 的交接文件，接著開始製作 D 區森林參道與手水舍給我審查。",
+    "source_manifest": "ArtSource/Environment/zone_C_v001/manifest.json",
+    "source_manifest_sha256": "95e895369254c75f4955e4297e7cc0bec4b0666a10c7ae2949ce8f30d95816a6",
+    "source_anchors_sha256": "b591225397831b0cebfc0fcc83c0c9130c660678083a0e042fbaff827457eb1e"
+  }
+}

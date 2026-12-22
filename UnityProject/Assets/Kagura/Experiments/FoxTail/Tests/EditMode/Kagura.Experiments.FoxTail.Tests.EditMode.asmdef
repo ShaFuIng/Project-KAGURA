@@ -1,0 +1,16 @@
+{
+    "name": "Kagura.Experiments.FoxTail.Tests.EditMode",
+    "references": [
+        "Kagura.Experiments.FoxTail",
+        "Kagura.Experiments.FoxTail.Editor",
+        "Kagura.Experiments.HiFiIdle",
+        "Kagura.Experiments.HiFiIdle.Editor",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": ["Editor"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

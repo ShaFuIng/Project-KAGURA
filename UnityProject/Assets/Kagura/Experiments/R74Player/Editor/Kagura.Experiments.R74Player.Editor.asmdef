@@ -1,0 +1,11 @@
+{
+    "name": "Kagura.Experiments.R74Player.Editor",
+    "rootNamespace": "Kagura.Experiments.R74Player.Editor",
+    "references": [
+        "Kagura.Experiments.R74Player"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}

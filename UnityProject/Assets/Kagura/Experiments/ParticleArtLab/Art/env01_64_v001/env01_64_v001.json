@@ -1,0 +1,264 @@
+{
+  "asset_id": "env01_64_v001",
+  "source": "ArtSource/VFX/env01_sakura_v001/input64.png",
+  "source_sha256": "2656e2d95e9782585ba80406bdfbe3eb9b94b68c7bcfa46cf6ac767ea8db55c2",
+  "method": "particle_cut",
+  "cut_mode": "grid",
+  "particle_kind": "sakura_petal",
+  "frame_size": [
+    64,
+    64
+  ],
+  "fps": null,
+  "loop": false,
+  "frame_files": [
+    "env01_64_v001_f001.png",
+    "env01_64_v001_f002.png",
+    "env01_64_v001_f003.png",
+    "env01_64_v001_f004.png",
+    "env01_64_v001_f005.png",
+    "env01_64_v001_f006.png",
+    "env01_64_v001_f007.png",
+    "env01_64_v001_f008.png"
+  ],
+  "pivot_px": [
+    32,
+    32
+  ],
+  "pixels_per_unit": 100,
+  "approved": true,
+  "notes": "Native 400px atlas cells uniformly resized to 64 px via nearest then centered. Random static variants.",
+  "sheet_file": "env01_64_v001_sheet.png",
+  "sheet_grid_cols_rows": [
+    4,
+    2
+  ],
+  "padding_px": 2,
+  "scale": 1,
+  "key_rgb": null,
+  "key_tolerance": 0,
+  "merge_gap_px": 0,
+  "min_area_px": 12,
+  "unity_import": {
+    "texture_type": "Sprite (2D and UI)",
+    "sprite_mode": "Multiple",
+    "filter": "Point",
+    "mipmaps": false,
+    "compression": "None",
+    "alpha_is_transparency": true
+  },
+  "frames": [
+    {
+      "source_bbox_xyxy_top_left": [
+        8,
+        4,
+        56,
+        60
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        48,
+        56
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        0,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 1940
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        78,
+        4,
+        114,
+        60
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        36,
+        56
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 1145
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        136,
+        9,
+        184,
+        55
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        48,
+        46
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        128,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 1380
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        197,
+        23,
+        251,
+        41
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        54,
+        18
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        192,
+        64,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 545
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        12,
+        68,
+        52,
+        124
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        40,
+        56
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 1066
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        68,
+        78,
+        124,
+        114
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        56,
+        36
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 1312
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        149,
+        66,
+        171,
+        126
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        22,
+        60
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 855
+    },
+    {
+      "source_bbox_xyxy_top_left": [
+        198,
+        75,
+        250,
+        117
+      ],
+      "alpha_island_px": null,
+      "sprite_size": [
+        52,
+        42
+      ],
+      "atlas_rect_xywh_bottom_left": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "partial_alpha_px": 1201
+    }
+  ],
+  "approval": {
+    "quote": "ENV-01 v001 美術審查通過，請將 64×64 版本移入 Approved，保留原圖及 128×128 候選版本，並整理給 Claude 的 Particle Art Lab 交接文件，先以 E 區鳥居、16 px 顯示尺寸作為測試基準。不要修改 UnityProject，暫時不要生成下一批素材。",
+    "approved_by": "user",
+    "approved_at": "2026-12-16",
+    "source_manifest": {
+      "path": "ArtSource/VFX/env01_sakura_v001/px64/env01_64_v001.json",
+      "sha256": "d5208126d2c5387c5a2083303396f1f4d29c421d82ce4a2a892b1fbf99003b70"
+    },
+    "files_sha256": {
+      "env01_64_v001_f001.png": "ffcb1f4a60e973294115edc1465a3af21a2ed665f376fa68343e05f65c5e7ef0",
+      "env01_64_v001_f002.png": "c498be54a8f954a47f5a7faf345616d540bd68a9802df1db1178285bae34d5c4",
+      "env01_64_v001_f003.png": "18dfcfd1332e8b18a9db888989312bcfa40c747e3d7b8fc7c9a43c7503fd8658",
+      "env01_64_v001_f004.png": "c4c97f83b4592d601b81540841e56d75ea50d3ac4b04083055a409f27fbcb619",
+      "env01_64_v001_f005.png": "2038c7c304b4779b3908c03f700f3e8d7faa0a90d97bda367b47fa1aeeb0d3df",
+      "env01_64_v001_f006.png": "c0e50be9296b29ab06babeb683733675aac598cf43a92d4f21344864858661a5",
+      "env01_64_v001_f007.png": "d992848cf9e02d529ac0c42257f8497a4aaa3c20a42f2f9ae348b0bbb03dc4b0",
+      "env01_64_v001_f008.png": "3698a112c42ec0e36f4313b2acddf1e5016cf25698fd532ca405c36b923f2bd7",
+      "env01_64_v001_sheet.png": "2656e2d95e9782585ba80406bdfbe3eb9b94b68c7bcfa46cf6ac767ea8db55c2"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "Kagura.Experiments.HiFiIdle.Tests.PlayMode",
+    "references": [
+        "Kagura.Experiments.HiFiIdle",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "UnityEngine.UI"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll", "DOTween.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

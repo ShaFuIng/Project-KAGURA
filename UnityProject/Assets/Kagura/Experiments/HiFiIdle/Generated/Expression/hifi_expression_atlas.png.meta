@@ -1,0 +1,1482 @@
+fileFormatVersion: 2
+guid: 60d22525396d7a6449cc7cf16adc6187
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8240904370426611672
+    second: hifi_expression_atlas_0
+  - first:
+      213: 5822421109669735582
+    second: hifi_expression_atlas_1
+  - first:
+      213: 75306383709663105
+    second: hifi_expression_atlas_2
+  - first:
+      213: 1260991717029447633
+    second: hifi_expression_atlas_3
+  - first:
+      213: -7802410767671690078
+    second: hifi_expression_atlas_4
+  - first:
+      213: 7957716332182270075
+    second: hifi_expression_atlas_5
+  - first:
+      213: -7028687570678752764
+    second: hifi_expression_atlas_6
+  - first:
+      213: 5110150679572101662
+    second: hifi_expression_atlas_7
+  - first:
+      213: -8227647143873298450
+    second: hifi_expression_atlas_8
+  - first:
+      213: 1880900942301995091
+    second: hifi_expression_atlas_9
+  - first:
+      213: 9052661310075311520
+    second: hifi_expression_atlas_10
+  - first:
+      213: 5102156295668922587
+    second: hifi_expression_atlas_11
+  - first:
+      213: 5821382633047231560
+    second: hifi_expression_atlas_12
+  - first:
+      213: 102512793869904457
+    second: hifi_expression_atlas_13
+  - first:
+      213: 6501356470267644381
+    second: hifi_expression_atlas_14
+  - first:
+      213: -6570264689373101640
+    second: hifi_expression_atlas_15
+  - first:
+      213: -6891633226213357332
+    second: hifi_expression_atlas_16
+  - first:
+      213: -3899286070356755404
+    second: hifi_expression_atlas_17
+  - first:
+      213: 3339533438799656288
+    second: hifi_expression_atlas_18
+  - first:
+      213: 5816391406117712000
+    second: hifi_expression_atlas_19
+  - first:
+      213: 3811575330387447070
+    second: hifi_expression_atlas_20
+  - first:
+      213: -6992702903292141196
+    second: hifi_expression_atlas_21
+  - first:
+      213: 429992741448781705
+    second: hifi_expression_atlas_22
+  - first:
+      213: -3389673985349815146
+    second: hifi_expression_atlas_23
+  - first:
+      213: 4206337011807881356
+    second: hifi_expression_atlas_24
+  - first:
+      213: -1618543067250367041
+    second: hifi_expression_atlas_25
+  - first:
+      213: 7417150952627181003
+    second: hifi_expression_atlas_26
+  - first:
+      213: 3132158787641636987
+    second: hifi_expression_atlas_27
+  - first:
+      213: 492829599263253649
+    second: hifi_expression_atlas_28
+  - first:
+      213: -1203677341369464938
+    second: hifi_expression_atlas_29
+  - first:
+      213: 6940258714011061288
+    second: hifi_expression_atlas_30
+  - first:
+      213: -8103436394812078687
+    second: hifi_expression_atlas_31
+  - first:
+      213: -111331644442750348
+    second: hifi_expression_atlas_32
+  - first:
+      213: 2625046231409806587
+    second: hifi_expression_atlas_33
+  - first:
+      213: -5496844949129158966
+    second: hifi_expression_atlas_34
+  - first:
+      213: 8286576003626830855
+    second: hifi_expression_atlas_35
+  - first:
+      213: 5929460199535583726
+    second: hifi_expression_atlas_36
+  - first:
+      213: -4845287462496580384
+    second: hifi_expression_atlas_37
+  - first:
+      213: -4090648807278919210
+    second: hifi_expression_atlas_38
+  - first:
+      213: 4000400672042639695
+    second: hifi_expression_atlas_39
+  - first:
+      213: -687301466447732530
+    second: hifi_expression_atlas_40
+  - first:
+      213: -3510444923374640154
+    second: hifi_expression_atlas_41
+  - first:
+      213: -4067610457154329495
+    second: hifi_expression_atlas_42
+  - first:
+      213: 3661485444532070897
+    second: hifi_expression_atlas_43
+  - first:
+      213: -2588060827342717630
+    second: hifi_expression_atlas_44
+  - first:
+      213: -8936601616922513995
+    second: hifi_expression_atlas_45
+  - first:
+      213: -8111788880281170016
+    second: hifi_expression_atlas_46
+  - first:
+      213: 6666268800674282857
+    second: hifi_expression_atlas_47
+  - first:
+      213: 7627358394065532363
+    second: hifi_expression_atlas_48
+  - first:
+      213: 3783930641578238170
+    second: hifi_expression_atlas_49
+  - first:
+      213: 5788399833993465582
+    second: hifi_expression_atlas_50
+  - first:
+      213: -8714499190006661141
+    second: hifi_expression_atlas_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hifi_expression_atlas_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 169
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d70e3bdcd29d5270800000000000000
+      internalID: 8240904370426611672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 139
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ca99696256dc050800000000000000
+      internalID: 5822421109669735582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_2
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 169
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f655ac1ca8b0100800000000000000
+      internalID: 75306383709663105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_3
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 139
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7004e1941ff7110800000000000000
+      internalID: 1260991717029447633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_4
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 169
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2acfe39eeb448b390800000000000000
+      internalID: -7802410767671690078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 139
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b707c03a7dc7f6e60800000000000000
+      internalID: 7957716332182270075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_6
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 139
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a5d70e4e5157e90800000000000000
+      internalID: -7028687570678752764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_7
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 139
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1abd94e7f6eae640800000000000000
+      internalID: 5110150679572101662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_8
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 139
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefbc2cb38681dd80800000000000000
+      internalID: -8227647143873298450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_9
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 139
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350ab9b017d4a1a10800000000000000
+      internalID: 1880900942301995091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_10
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 139
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a516fa9f7381ad70800000000000000
+      internalID: 9052661310075311520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_11
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 139
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd87ed75e108ec640800000000000000
+      internalID: 5102156295668922587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_12
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 139
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c886869a4b9c050800000000000000
+      internalID: 5821382633047231560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_13
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 93
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a6c87c7d23c6100800000000000000
+      internalID: 102512793869904457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_14
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 93
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd98d789345793a50800000000000000
+      internalID: 6501356470267644381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_15
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 139
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1cf95631bb1d4a0800000000000000
+      internalID: -6570264689373101640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_16
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 139
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8064d18100c50a0800000000000000
+      internalID: -6891633226213357332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_17
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 139
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cb1c27af3f2e9c0800000000000000
+      internalID: -3899286070356755404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_18
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 139
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065313f08f7685e20800000000000000
+      internalID: 3339533438799656288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_19
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 139
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080f744da29f7b050800000000000000
+      internalID: 5816391406117712000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1dc262819f65e430800000000000000
+      internalID: 3811575330387447070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_21
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471ed6522cde4fe90800000000000000
+      internalID: -6992702903292141196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_22
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 93
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f0d02ce14a7f500800000000000000
+      internalID: 429992741448781705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_23
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69477d6387575f0d0800000000000000
+      internalID: -3389673985349815146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_24
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 93
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c880362e939ef5a30800000000000000
+      internalID: 4206337011807881356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_25
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5eeded7a7c989e0800000000000000
+      internalID: -1618543067250367041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_26
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 93
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc51bc06e730fe660800000000000000
+      internalID: 7417150952627181003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_27
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b787f7d82d9a77b20800000000000000
+      internalID: 3132158787641636987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_28
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 93
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19462eec8e1e6d600800000000000000
+      internalID: 492829599263253649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_29
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6978c7bd5ddab4fe0800000000000000
+      internalID: -1203677341369464938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_30
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 93
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c40f18780c05060800000000000000
+      internalID: 6940258714011061288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_31
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a50143688fca8f80800000000000000
+      internalID: -8103436394812078687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_32
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 93
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472dab09578747ef0800000000000000
+      internalID: -111331644442750348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_33
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcc82ea3a90e6420800000000000000
+      internalID: 2625046231409806587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_34
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 93
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace91cd64a847b3b0800000000000000
+      internalID: -5496844949129158966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_35
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c047c98f4dff270800000000000000
+      internalID: 8286576003626830855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_36
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 93
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1a227c2aca94250800000000000000
+      internalID: 5929460199535583726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_37
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eccc3b69b412ccb0800000000000000
+      internalID: -4845287462496580384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_38
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 93
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1c34d35981b37c0800000000000000
+      internalID: -4090648807278919210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_39
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 47
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41e5585737448730800000000000000
+      internalID: 4000400672042639695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_40
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 93
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec027ce25f63676f0800000000000000
+      internalID: -687301466447732530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_41
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e36eaaf0f4684fc0800000000000000
+      internalID: -3510444923374640154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_42
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964e6a027d1fc87c0800000000000000
+      internalID: -4067610457154329495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_43
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9e897cc9530d230800000000000000
+      internalID: 3661485444532070897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_44
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d3221c36c551cd0800000000000000
+      internalID: -2588060827342717630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_45
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bde6247d20daf380800000000000000
+      internalID: -8936601616922513995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_46
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af80e1ddf22d6f80800000000000000
+      internalID: -8111788880281170016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_47
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96db571a728538c50800000000000000
+      internalID: 6666268800674282857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_48
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5bed44c02d9d960800000000000000
+      internalID: 7627358394065532363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_49
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0acf1ded8338430800000000000000
+      internalID: 3783930641578238170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_50
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee4c131bf6845050800000000000000
+      internalID: 5788399833993465582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hifi_expression_atlas_51
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef39387821ef0780800000000000000
+      internalID: -8714499190006661141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hifi_expression_atlas_0: 8240904370426611672
+      hifi_expression_atlas_1: 5822421109669735582
+      hifi_expression_atlas_10: 9052661310075311520
+      hifi_expression_atlas_11: 5102156295668922587
+      hifi_expression_atlas_12: 5821382633047231560
+      hifi_expression_atlas_13: 102512793869904457
+      hifi_expression_atlas_14: 6501356470267644381
+      hifi_expression_atlas_15: -6570264689373101640
+      hifi_expression_atlas_16: -6891633226213357332
+      hifi_expression_atlas_17: -3899286070356755404
+      hifi_expression_atlas_18: 3339533438799656288
+      hifi_expression_atlas_19: 5816391406117712000
+      hifi_expression_atlas_2: 75306383709663105
+      hifi_expression_atlas_20: 3811575330387447070
+      hifi_expression_atlas_21: -6992702903292141196
+      hifi_expression_atlas_22: 429992741448781705
+      hifi_expression_atlas_23: -3389673985349815146
+      hifi_expression_atlas_24: 4206337011807881356
+      hifi_expression_atlas_25: -1618543067250367041
+      hifi_expression_atlas_26: 7417150952627181003
+      hifi_expression_atlas_27: 3132158787641636987
+      hifi_expression_atlas_28: 492829599263253649
+      hifi_expression_atlas_29: -1203677341369464938
+      hifi_expression_atlas_3: 1260991717029447633
+      hifi_expression_atlas_30: 6940258714011061288
+      hifi_expression_atlas_31: -8103436394812078687
+      hifi_expression_atlas_32: -111331644442750348
+      hifi_expression_atlas_33: 2625046231409806587
+      hifi_expression_atlas_34: -5496844949129158966
+      hifi_expression_atlas_35: 8286576003626830855
+      hifi_expression_atlas_36: 5929460199535583726
+      hifi_expression_atlas_37: -4845287462496580384
+      hifi_expression_atlas_38: -4090648807278919210
+      hifi_expression_atlas_39: 4000400672042639695
+      hifi_expression_atlas_4: -7802410767671690078
+      hifi_expression_atlas_40: -687301466447732530
+      hifi_expression_atlas_41: -3510444923374640154
+      hifi_expression_atlas_42: -4067610457154329495
+      hifi_expression_atlas_43: 3661485444532070897
+      hifi_expression_atlas_44: -2588060827342717630
+      hifi_expression_atlas_45: -8936601616922513995
+      hifi_expression_atlas_46: -8111788880281170016
+      hifi_expression_atlas_47: 6666268800674282857
+      hifi_expression_atlas_48: 7627358394065532363
+      hifi_expression_atlas_49: 3783930641578238170
+      hifi_expression_atlas_5: 7957716332182270075
+      hifi_expression_atlas_50: 5788399833993465582
+      hifi_expression_atlas_51: -8714499190006661141
+      hifi_expression_atlas_6: -7028687570678752764
+      hifi_expression_atlas_7: 5110150679572101662
+      hifi_expression_atlas_8: -8227647143873298450
+      hifi_expression_atlas_9: 1880900942301995091
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

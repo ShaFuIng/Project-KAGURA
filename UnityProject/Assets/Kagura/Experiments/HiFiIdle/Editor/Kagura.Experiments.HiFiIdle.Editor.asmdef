@@ -1,0 +1,13 @@
+{
+    "name": "Kagura.Experiments.HiFiIdle.Editor",
+    "rootNamespace": "Kagura.Experiments.HiFiIdle.EditorTools",
+    "references": [
+        "Kagura.Experiments.HiFiIdle",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.2D.Runtime",
+        "Unity.RenderPipelines.Core.Runtime",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

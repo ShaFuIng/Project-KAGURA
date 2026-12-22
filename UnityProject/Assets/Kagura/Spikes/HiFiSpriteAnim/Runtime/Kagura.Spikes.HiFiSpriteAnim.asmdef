@@ -1,0 +1,9 @@
+{
+    "name": "Kagura.Spikes.HiFiSpriteAnim",
+    "rootNamespace": "Kagura.Spikes.HiFiSpriteAnim",
+    "references": [
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "autoReferenced": false
+}

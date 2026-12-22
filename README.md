@@ -4,6 +4,14 @@
 
 從一張狐神立繪開始，讓九尾隨呼吸起伏，讓山林裡的風、雨與霧在神社石階上交會。
 
+## Unity 專案
+
+[瀏覽 UnityProject](UnityProject/) · [下載整個專案 ZIP](https://github.com/ShaFuIng/Project-KAGURA/archive/refs/heads/main.zip)
+
+1. 安裝 Git 和 Unity **6000.3.24f1**。解壓縮後，在 Unity Hub 加入含有 Assets、Packages 和 ProjectSettings 的 `UnityProject` 資料夾。首次開啟需連網下載套件。
+2. 開啟 [KaguraFinalDemo.unity](UnityProject/Assets/Kagura/Scenes/KaguraFinalDemo.unity)，按 **Play** 進入雨夜神社。
+3. 點一下 Game 視窗，用 **A / D** 左右移動，按 **空白鍵** 開合傘。可從右側工具台切換場景，比較雨、霧與燈光效果。
+
 ## 生成式 AI 專案｜從像素小貓到九尾狐神
 
 **[試玩神樂・月下參道](https://shafuing.github.io/Project-KAGURA/r74/)**　·　[製作過程、Prompt 與驗收規則](genai/)　·　[Unity 動作核心 C#](genai/R74Machine.cs)
@@ -28,6 +36,6 @@
 
 用左右鍵換頁，按 **O** 開啟總覽，按 **D** 看演算法和程式節錄，按 **F** 全螢幕。手機建議橫向觀看。
 
-影片取自 Unity，網格與曲線為瀏覽器內的教學示範。公開內容包含美術設定集、簡報、網頁試玩、動作核心程式與展示媒體。完整 Unity 工程與原始模型未公開。
+影片取自 Unity，網格與曲線為瀏覽器內的教學示範。公開內容包含美術設定集、簡報、網頁試玩、動作核心程式與展示媒體。Unity 專案收錄於 UnityProject 資料夾，原始模型未公開。
 
 美術生成使用 ChatGPT，素材處理、程式開發與測試由 Codex 和 Claude Code 協助。

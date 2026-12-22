@@ -1,0 +1,12 @@
+{
+    "name": "Kagura.Runtime",
+    "rootNamespace": "Kagura",
+    "references": [
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.2D.Runtime",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.InputSystem",
+        "DOTween.Modules"
+    ],
+    "autoReferenced": true
+}

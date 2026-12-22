@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Kagura/Scenes/KaguraFinalDemo.unity
+    guid: 512b9cad286131949aa8e15c20c4c1ad
+  - enabled: 1
+    path: Assets/Kagura/Scenes/KaguraShowcase.unity
+    guid: 272997ea8ec26434c8286b37288b5015
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Kagura/Scenes/KaguraFinalDemo_C.unity
+    guid: 646656e45276c6d4188fcdb8e86af0d6
+  - enabled: 1
+    path: Assets/Kagura/Scenes/KaguraFinalDemo_E.unity
+    guid: 249705e53df638646ab193e4fd3a4b75
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

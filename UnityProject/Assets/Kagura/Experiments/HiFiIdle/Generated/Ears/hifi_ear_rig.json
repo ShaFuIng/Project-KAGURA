@@ -1,0 +1,49 @@
+{
+    "source": "F01 alpha + hand ear regions (HiFiEarBaker)",
+    "width": 1254,
+    "height": 1254,
+    "baseRamp": 0.15000000596046449,
+    "tipRampStart": 0.5,
+    "ears": [
+        {
+            "side": 0,
+            "pivot": {
+                "x": 611.5,
+                "y": 1143.0
+            },
+            "baseA": {
+                "x": 567.0,
+                "y": 1136.0
+            },
+            "baseB": {
+                "x": 656.0,
+                "y": 1150.0
+            },
+            "tip": {
+                "x": 589.0,
+                "y": 1233.0
+            },
+            "outwardSign": 1.0
+        },
+        {
+            "side": 1,
+            "pivot": {
+                "x": 720.5,
+                "y": 1147.0
+            },
+            "baseA": {
+                "x": 699.0,
+                "y": 1172.0
+            },
+            "baseB": {
+                "x": 742.0,
+                "y": 1122.0
+            },
+            "tip": {
+                "x": 763.0,
+                "y": 1219.0
+            },
+            "outwardSign": -1.0
+        }
+    ]
+}

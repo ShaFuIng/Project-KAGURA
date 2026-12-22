@@ -1,0 +1,18 @@
+{
+    "name": "Kagura.Showcase",
+    "rootNamespace": "Kagura.Showcase",
+    "references": [
+        "Kagura.Experiments.HiFiIdle",
+        "Kagura.Experiments.FoxTail",
+        "Kagura.Experiments.ToriiPass",
+        "Kagura.Experiments.ParticleArtLab",
+        "Kagura.Experiments.ParticleArtLab.ReviewR02V007",
+        "Kagura.Experiments.ParticleArtLab.Fog",
+        "Kagura.Experiments.R74Player",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.2D.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "autoReferenced": false
+}

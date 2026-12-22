@@ -1,0 +1,80 @@
+{
+  "asset_id": "zone_f_v001",
+  "approved": true,
+  "canvas": [
+    1632,
+    918
+  ],
+  "origin": "top-left",
+  "source": "ArtSource/Environment/shrine_vfx_refs_v001/F.png",
+  "source_sha256": "4db32e3fdd80d652a2b6565efa9b29cd25e079d38fa87b54f27f3e436d87f14e",
+  "original": "Evidence/Codex/T05/shrine_vfx_refs_v001/F_raw.png",
+  "original_sha256": "33d0d75fb466ba6c7eaaae25ea8f40d7088a001012472aea78b9eaa666b182ed",
+  "original_prompt": "Evidence/Codex/T05/shrine_vfx_refs_v001/F_prompt.txt",
+  "layers": [
+    {
+      "file": "zonef_l00_back_v001.png",
+      "sort_order": 0,
+      "position_px": [
+        0,
+        0
+      ],
+      "expected_size": [
+        1632,
+        918
+      ],
+      "opaque": true
+    },
+    {
+      "file": "zonef_l20_front_v001.png",
+      "sort_order": 20,
+      "position_px": [
+        0,
+        0
+      ],
+      "expected_size": [
+        1632,
+        918
+      ]
+    }
+  ],
+  "character_sort_order": 10,
+  "ground_y": 747,
+  "ground_x": [
+    0,
+    1360
+  ],
+  "anchors": "anchors_F.json",
+  "view": "view.png",
+  "review_only": [
+    "review.png"
+  ],
+  "files_sha256": {
+    "anchors_F.json": "112bdc83872db90bad88dea90a094ba3c95ed965eddcb79ca9cd5b669f930735",
+    "layers.json": "b34b8682ad0b89af50ee24694961729d96c1b143565d33f0f17a95042762e2d5",
+    "mask_ground.png": "86c86b63cd3abc6b7981938f86262ae25700497d0f2da9fb69d048affb3207c0",
+    "mask_lanterns.png": "ee3645aa919ce36bd760e93f21d44fbc78dc6c99da02acd3e05fcf72ab59be77",
+    "mask_mist_far.png": "22a71d705b795460f3ee244ee530880de4602c2c641ca398c6374ecbb069cc67",
+    "mask_mist_near.png": "d71bc111a2a270dc11dd13e79281d2390e5991f6fe07fbf1c926c60c9071bf4e",
+    "mask_paddy.png": "2cbc62ab2aca96281ff7947c3964c473f0255d603da789dbce14ce4f2c7410e5",
+    "mask_steps.png": "24b8f3c29c989de070fc654fbff16612f3019964bf3f6197e22bfb99492a7bfe",
+    "mask_wet.png": "6233be0e7a3386287d4046c0586bdd9ed019921a45bf9b8724de2f714a5ccbb2",
+    "mask_windows.png": "44b101e46c10aa38de1398d36ac436f7c65bdb9473263fc3fd5919f23e92da5d",
+    "review.png": "3d79792e2d8e7eb20a57fd00b595d57c7588e4f6102f5863a0ee23a16dc6909b",
+    "steps.csv": "ff9d8190f5ad6d3f4647ed5efc1796b89c1fe67bc34ff8328c95d9372a437679",
+    "view.png": "fcfdd38acc97d812860879dae3bd0199cb7b43564d5b656c31333dda1bae15b8",
+    "zonef_l00_back_v001.png": "4db32e3fdd80d652a2b6565efa9b29cd25e079d38fa87b54f27f3e436d87f14e",
+    "zonef_l20_front_v001.png": "e7aef8ddcb40cc6cdb60900bfe2b531b3eefb2d0dee41e0613889b84b49aa827",
+    "HANDOFF.md": "61ac6b9a5578f07b2fe858f80ff3ab1589ab97e6baad1f3d430acff062bc2809"
+  },
+  "approval": {
+    "approved_at": "2026-12-17",
+    "approved_by": "user",
+    "quote": "可以我剛剛想到了我unity上的場景是長這樣ㄟ? 是你們兩邊交接進度的時候有哪邊沒有交接好嗎?",
+    "context": "Review of zone F v001 static scenes",
+    "source_manifest": "ArtSource/Environment/zone_F_v001/manifest.json",
+    "source_manifest_sha256": "0eb96ef9463f73d5ec70d8ac2b6682336f12893593d4937e84c1dfba15181d5a"
+  },
+  "approval_scope": "Static scene package only. The anchor export retains its candidate flag.",
+  "front_start_y": 773
+}

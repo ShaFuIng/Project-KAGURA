@@ -1,0 +1,9 @@
+{
+    "name": "Kagura.Experiments.FoxTail",
+    "rootNamespace": "Kagura.Experiments.FoxTail",
+    "references": [
+        "Kagura.Experiments.HiFiIdle",
+        "Unity.InputSystem"
+    ],
+    "autoReferenced": false
+}
